@@ -1,0 +1,57 @@
+# Lo-fi pond: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - LoFi KO Kick.wav by Uberproduktion (https://freesound.org/people/Uberproduktion/sounds/563667/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 2 Snare**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Boom Bap Snare by PastThoughts (https://freesound.org/people/PastThoughts/sounds/676253/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 3 Hat**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - LoFi KO HiHat closed.wav by Uberproduktion (https://freesound.org/people/Uberproduktion/sounds/563669/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 4 Open hat**: cut from 0.006 s for 1.2 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - HiHat_HitO_rr1_Mid.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitO_rr1_Mid.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 5 Rim**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Snare2_stick_v1_rr1_Mid.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_stick_v1_rr1_Mid.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 6 Snap**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Snap lofi.wav by Sami_Kullström (https://freesound.org/people/Sami_Kullstr%C3%B6m/sounds/523178/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Vinyl**: cut from 0.200 s for 6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Vinyl Crackle Analogue 1.wav by HenKonen (https://freesound.org/people/HenKonen/sounds/682193/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Fmaj9**: F2 from FMPiano_E2_vl1.wav (+0.98 st); E3 from FMPiano_E3_vl1.wav (-0.01 st); A3 from FMPiano_G#3_vl1.wav (+0.99 st); C4 from FMPiano_C4_vl1.wav (-0.01 st); G4 from FMPiano_G#4_vl1.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_E2_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E2_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_C4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Dm9**: D2 from FMPiano_C2_vl1.wav (+1.99 st); F3 from FMPiano_E3_vl1.wav (+0.99 st); A3 from FMPiano_G#3_vl1.wav (+0.99 st); C4 from FMPiano_C4_vl1.wav (-0.01 st); E4 from FMPiano_E4_vl1.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_C2_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C2_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_C4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 Gm9**: G2 from FMPiano_G#2_vl1.wav (-1.01 st); F3 from FMPiano_E3_vl1.wav (+0.99 st); Bb3 from FMPiano_G#3_vl1.wav (+1.99 st); D4 from FMPiano_E4_vl1.wav (-2.01 st); A4 from FMPiano_G#4_vl1.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_G#2_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%232_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 C9sus4**: C2 from FMPiano_C2_vl1.wav (-0.01 st); F3 from FMPiano_E3_vl1.wav (+0.99 st); Bb3 from FMPiano_G#3_vl1.wav (+1.99 st); D4 from FMPiano_E4_vl1.wav (-2.01 st); G4 from FMPiano_G#4_vl1.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_C2_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C2_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#4_vl1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass F**: F2 from pizz_f2_ma.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_f2_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 14 Bass C**: C2 from pizz_bb1_ma.wav (+2.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_bb1_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 15 Call**: C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); A4 from Vibes_soft_B3_v2_rr1_Main.wav (-2 st); G4 from Vibes_soft_G3_v2_rr1_Main.wav; A4 from Vibes_soft_B3_v2_rr1_Main.wav (-2 st); F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Vibes_soft_B3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Vibes_soft_E3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 16 Answer**: D5 from Vibes_soft_D4_v2_rr1_Main.wav; C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); A4 from Vibes_soft_G3_v2_rr1_Main.wav (+2 st); C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); G4 from Vibes_soft_G3_v2_rr1_Main.wav; F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Vibes_soft_D4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Vibes_soft_B3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Vibes_soft_E3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

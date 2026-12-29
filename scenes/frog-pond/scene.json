@@ -1,0 +1,10 @@
+{
+  "id": "frog-pond",
+  "name": "Frog pond",
+  "characters": [
+    { "id": "lofi", "name": "Lo-fi pond", "kit": "characters/lofi/kit.json", "look": "night", "icon": "headphones" },
+    { "id": "marimba", "name": "Marimba and water", "kit": "characters/marimba/kit.json", "look": "day", "icon": "marimba" }
+  ],
+  "projects": ["projects/pond-at-night.json"],
+  "sfx": { "croak": "sfx/croak.wav" }
+}

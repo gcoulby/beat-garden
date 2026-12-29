@@ -1,0 +1,18 @@
+[
+  {
+    "file": "croak.wav",
+    "processing": "cut from 0.105 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Frog.ogg",
+        "author": "egomassive",
+        "source": "freesound",
+        "freesound_id": 536759,
+        "url": "https://freesound.org/people/egomassive/sounds/536759/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

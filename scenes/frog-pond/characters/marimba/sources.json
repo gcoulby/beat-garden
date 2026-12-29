@@ -1,0 +1,399 @@
+[
+  {
+    "pad": 1,
+    "file": "01-cajon.wav",
+    "name": "Cajon",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Cajon_hit2_f_rr1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit2_f_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-slap.wav",
+    "name": "Slap",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Cajon_hit1_f_rr1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit1_f_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-cabasa.wav",
+    "name": "Cabasa",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Cabasa1_Hit_rr1_Mid.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Cabasa/Cabasa1_Hit_rr1_Mid.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-drop.wav",
+    "name": "Drop",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Slow Single Water Drop Splash",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792932,
+        "url": "https://freesound.org/people/qubodup/sounds/792932/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-claves.wav",
+    "name": "Claves",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Claves2_Hit_v2_rr1_Mid.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Claves/Claves2_Hit_v2_rr1_Mid.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-bongo.wav",
+    "name": "Bongo",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "BongoH_Hit1_v2_rr1_Mid.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Bongos/BongoH_Hit1_v2_rr1_Mid.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-shaker.wav",
+    "name": "Shaker",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "LShaker_Shake1D_rr2_Mid.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Large/LShaker_Shake1D_rr2_Mid.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-waves.wav",
+    "name": "Waves",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.500 s for 6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "OceanDrum_Sus_2_Mid.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Membranophones/Other%20Membranophones/Ocean%20Drum/OceanDrum_Sus_2_Mid.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-fmaj9.wav",
+    "name": "Fmaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from Marimba_hit_Outrigger_G2_med_01.wav (-1.96 st); A3 from Marimba_hit_Outrigger_B2_med_01.wav (-2 st); C4 from Marimba_hit_Outrigger_B2_med_01.wav (+1 st); E4 from Marimba_hit_Outrigger_F3_med_01.wav (-0.97 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_G2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_B2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_F3_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-dm9.wav",
+    "name": "Dm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from Marimba_hit_Outrigger_C2_med_01.wav (+1.87 st); A3 from Marimba_hit_Outrigger_B2_med_01.wav (-2 st); C4 from Marimba_hit_Outrigger_B2_med_01.wav (+1 st); E4 from Marimba_hit_Outrigger_F3_med_01.wav (-0.97 st); F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_C2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_B2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_F3_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-gm9.wav",
+    "name": "Gm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from Marimba_hit_Outrigger_G2_med_01.wav (+0.04 st); Bb3 from Marimba_hit_Outrigger_B2_med_01.wav (-1 st); D4 from Marimba_hit_Outrigger_B2_med_01.wav (+3 st); F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); A4 from Marimba_hit_Outrigger_C4_med_01.wav (-3.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_G2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_B2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_F3_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_C4_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-c9sus4.wav",
+    "name": "C9sus4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from Marimba_hit_Outrigger_C2_med_01.wav (-0.13 st); G3 from Marimba_hit_Outrigger_G2_med_01.wav (+0.04 st); Bb3 from Marimba_hit_Outrigger_B2_med_01.wav (-1 st); D4 from Marimba_hit_Outrigger_F3_med_01.wav (-2.97 st); F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_C2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_G2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_B2_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_F3_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-low-f.wav",
+    "name": "Low F",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F2 from Marimba_hit_Outrigger_F1_loud_01.wav (-0.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_F1_loud_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-low-c.wav",
+    "name": "Low C",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C2 from Marimba_hit_Outrigger_F1_loud_01.wav (-5.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_F1_loud_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "file": "15-call.wav",
+    "name": "Call",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from Marimba_hit_Outrigger_C4_med_01.wav (-0.03 st); A4 from Marimba_hit_Outrigger_C4_med_01.wav (-3.03 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); A4 from Marimba_hit_Outrigger_C4_med_01.wav (-3.03 st); F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_C4_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_F3_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 16,
+    "file": "16-answer.wav",
+    "name": "Answer",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from Marimba_hit_Outrigger_C4_med_01.wav (+1.97 st); C5 from Marimba_hit_Outrigger_C4_med_01.wav (-0.03 st); A4 from Marimba_hit_Outrigger_C4_med_01.wav (-3.03 st); C5 from Marimba_hit_Outrigger_C4_med_01.wav (-0.03 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Marimba_hit_Outrigger_C4_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "Marimba_hit_Outrigger_F3_med_01.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  }
+]

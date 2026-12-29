@@ -17,7 +17,7 @@ The app must listen to one input per device (prefer `-Master` on USB) or drop du
 |---|---|---|
 | Pads 1–16 | Note on/off **52–67**, ch 10, real note off on release | **Yes**: spectalive says 36–51 |
 | Pad pressure | Channel aftertouch, ch 10 | Not documented. Ignore for now. |
-| Knobs 1–8 | CC 30–37, ch 1, values 0–127 | No |
+| Knobs 1–8 | CC 30–37, ch 1, endless encoders sending an absolute 0–127 counter | No |
 | `<` `>` | CC 25, 26, ch 1, 127 on press, 0 on release | No |
 | Transport 1–3 | CC 27, 28, 29, ch 1, 127 on press, 0 on release | No |
 
@@ -27,7 +27,7 @@ Keep the pad base note configurable. Other banks or modes may shift it.
 
 ## Open questions
 
-- **Knobs:** values rise one step per message from where they were left, and only one knob ever reached 127 in testing. They look like endless knobs with an internal 0–127 counter. If they have no end stops, use the direction of change rather than soft takeover. Otherwise one 0–127 sweep needs several full turns.
+- **Knobs:** endless encoders (confirmed by the owner, 2026-12-29). Each keeps an internal 0–127 counter and steps one per detent. The app follows the direction of change (`v − last`, and a repeated 127 or 0 counts as one more step that way). Soft takeover is not needed and is not used. Knob 7 (CC 36) changes character every 4 detents.
 - **Velocity:** Bluetooth gave velocity 30–127 in the first run. Every hit after that, USB and Bluetooth, was 127. Check for a fixed-velocity setting on the pad.
 - **Latency, USB vs Bluetooth:** not measured yet. The 0 ms figure in the USB report was Master vs Private, so it doesn't count.
 - **Shift and bank buttons:** nothing seen yet.

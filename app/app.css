@@ -1,0 +1,39 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0b2440; user-select: none; -webkit-user-select: none;
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+canvas#pond { position: fixed; inset: 0; display: block; touch-action: none; }
+
+button { font: inherit; border: none; cursor: pointer; color: #fff; background: none; padding: 0; }
+button svg { width: 100%; height: 100%; display: block; }
+
+.round { width: 64px; height: 64px; border-radius: 50%; background: rgba(10, 30, 45, 0.55); box-shadow: 0 4px 14px rgba(0,0,0,.25), inset 0 0 0 3px rgba(255,255,255,.18);
+  padding: 12px; transition: transform .08s ease, background .2s; }
+.round:active { transform: scale(.92); }
+.round.big { width: 84px; height: 84px; padding: 18px; background: #ff8a3d; box-shadow: 0 6px 18px rgba(0,0,0,.3), inset 0 -5px 0 rgba(0,0,0,.15); }
+.round.big.on { background: #3dc6ff; }
+
+#bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 18px; align-items: center; }
+#seqs { display: flex; gap: 10px; }
+.seq { width: 58px; height: 58px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; font-weight: 800; font-size: 26px; color: #12384a;
+  background: #e8f6ff; box-shadow: 0 4px 10px rgba(0,0,0,.25), inset 0 -4px 0 rgba(0,0,0,.12); transition: transform .1s, background .2s; position: relative; }
+.seq::after { content: ""; position: absolute; right: -10px; top: 50%; width: 16px; height: 8px; border-radius: 8px; background: inherit; transform: translateY(-50%) rotate(-12deg); }
+.seq.cur { background: #ffe066; transform: scale(1.12); }
+.seq.pend { animation: pend .35s ease-in-out infinite alternate; }
+@keyframes pend { from { background: #e8f6ff; } to { background: #ffe066; } }
+
+#top { position: fixed; top: 14px; right: 16px; display: flex; gap: 12px; }
+#characters { display: flex; gap: 12px; }
+.char { width: 70px; height: 70px; border-radius: 22px; background: rgba(255,255,255,.82); padding: 10px; box-shadow: 0 4px 12px rgba(0,0,0,.25);
+  opacity: .6; transition: transform .15s, opacity .2s; }
+.char.cur { opacity: 1; transform: scale(1.1); box-shadow: 0 0 0 4px #ffe066, 0 4px 12px rgba(0,0,0,.25); }
+
+#start { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(5, 20, 35, .35); backdrop-filter: blur(2px); transition: opacity .3s; }
+#start.gone { opacity: 0; pointer-events: none; }
+#startBtn { position: relative; width: min(46vmin, 300px); height: min(46vmin, 300px); border-radius: 50%; background: #ff8a3d;
+  box-shadow: 0 12px 40px rgba(0,0,0,.35), inset 0 -10px 0 rgba(0,0,0,.15); animation: breathe 1.6s ease-in-out infinite; }
+#startBtn .frog { position: absolute; inset: 10% 14% 22%; }
+#startBtn .tri { position: absolute; width: 26%; height: 26%; right: 6%; bottom: 6%; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 4px 10px rgba(0,0,0,.2); }
+#startBtn .tri::before { content: ""; margin-left: 12%; border-left: 30px solid #ff8a3d; border-top: 18px solid transparent; border-bottom: 18px solid transparent; }
+#startBtn.loading { animation: wobble .9s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: scale(1.05); } }
+@keyframes wobble { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
