@@ -1,0 +1,15 @@
+{
+  "id": "koi-pond",
+  "name": "Koi pond",
+  "look": "night",
+  "icon": "koi",
+  "characters": [
+    { "id": "lantern", "name": "Lantern light", "kit": "characters/lantern/kit.json", "project": "projects/lantern-light.json", "colour": "#7c8cff" },
+    { "id": "blossom", "name": "Blossom", "kit": "characters/blossom/kit.json", "project": "projects/blossom.json", "colour": "#ff8fab" },
+    { "id": "still", "name": "Still water", "kit": "characters/still/kit.json", "project": "projects/still-water.json", "colour": "#4fc3d9" },
+    { "id": "drops", "name": "Drip drop", "kit": "characters/drops/kit.json", "project": "projects/drip-drop.json", "colour": "#ffd23f" }
+  ],
+  "sfx": {
+    "splash": "sfx/splash.wav"
+  }
+}

@@ -1,0 +1,137 @@
+# Still water: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - k_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 2 Brush**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sn_b_vl6_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/brush/top/sn_b_vl6_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 3 Brush hat**: cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_cl_b_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/cl_brush/cl/ht_cl_b_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 4 Ride**: cut from 0.000 s for 1.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - rd_b_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/ride_22/brush/cl/rd_b_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Side stick**: cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_crossstick_vl12.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 6 Snap**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Snap lofi.wav by Sami_Kullström (https://freesound.org/people/Sami_Kullstr%C3%B6m/sounds/523178/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Creek**: cut from 2.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Creek Ambience by SduggySounds (https://freesound.org/people/SduggySounds/sounds/721616/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 G#m9**: Ab2 from freesound:465915 (-0.97 st); F#3 from freesound:465914 (-2.99 st); B3 from freesound:465914 (+2.01 st); Eb4 from freesound:465913 (-6.01 st); Bb4 from freesound:465913 (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 Emaj9**: E2 from freesound:465915 (-4.97 st); Ab3 from freesound:465914 (-0.99 st); B3 from freesound:465914 (+2.01 st); Eb4 from freesound:465913 (-6.01 st); F#4 from freesound:465913 (-3.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 C#m9**: C#2 from freesound:465915 (-7.97 st); E3 from freesound:465914 (-4.99 st); Ab3 from freesound:465914 (-0.99 st); B3 from freesound:465914 (+2.01 st); Eb4 from freesound:465914 (+6.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 F#6/9**: F#2 from freesound:465915 (-2.97 st); Bb3 from freesound:465914 (+1.01 st); C#4 from freesound:465914 (+4.01 st); Eb4 from freesound:465913 (-6.01 st); Ab4 from freesound:465913 (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass G#**: Ab1 from sneakybass_ab2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_ab2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 14 Bass E**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 B2**: B2 from freesound:465915 (+2.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 C#3**: C#3 from freesound:465915 (+4.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 Eb3**: Eb3 from freesound:465915 (+6.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 F#3**: F#3 from freesound:465914 (-2.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 Ab3**: Ab3 from freesound:465914 (-0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 B3**: B3 from freesound:465914 (+2.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 C#4**: C#4 from freesound:465914 (+4.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 Eb4**: Eb4 from freesound:465914 (+6.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 F#4**: F#4 from freesound:465913 (-3.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 Ab4**: Ab4 from freesound:465913 (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 B4**: B4 from freesound:465913 (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 C#5**: C#5 from freesound:465913 (+3.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 Eb5**: Eb5 from freesound:465913 (+5.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 F#5**: F#5 from freesound:465912 (-3.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 Ab5**: Ab5 from freesound:465912 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 B5**: B5 from freesound:465912 (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 B1**: B1 from sneakybass_b2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 2 C#2**: C#2 from sneakybass_db3_finger_rr1.wav (+0.34 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_db3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_db3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 3 Eb2**: Eb2 from sneakybass_eb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_eb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 4 F#2**: F#2 from sneakybass_gb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 5 Ab2**: Ab2 from sneakybass_ab3_finger_rr1.wav (-0.29 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_ab3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 6 B2**: B2 from sneakybass_b3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 7 C#3**: C#3 from sneakybass_db4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_db4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_db4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 8 Eb3**: Eb3 from sneakybass_eb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_eb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 9 F#3**: F#3 from sneakybass_gb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 10 Ab3**: Ab3 from sneakybass_ab4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_ab4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 11 B3**: B3 from sneakybass_b4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 12 C#4**: C#4 from sneakybass_c5_finger_rr1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 13 Eb3**: Eb3 from sneakybass_eb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_eb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 14 F#3**: F#3 from sneakybass_gb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 15 Ab3**: Ab3 from sneakybass_ab4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_ab4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 16 B3**: B3 from sneakybass_b4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "lead" 1 B3**: B3 from Vibes_soft_C3_v2_rr1_Main.wav (-1.64 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 C#4**: C#4 from Vibes_soft_C3_v2_rr1_Main.wav (+0.36 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 Eb4**: Eb4 from Vibes_soft_E3_v2_rr1_Main.wav (-0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_E3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 F#4**: F#4 from Vibes_soft_G3_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 Ab4**: Ab4 from Vibes_soft_G3_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 B4**: B4 from Vibes_soft_B3_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_B3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 C#5**: C#5 from Vibes_soft_D4_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_D4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 Eb5**: Eb5 from Vibes_soft_D4_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_D4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 F#5**: F#5 from Vibes_soft_F4_v2_rr1_Main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_F4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 Ab5**: Ab5 from Vibes_soft_A4_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_A4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 B5**: B5 from Vibes_soft_C5_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 C#6**: C#6 from Vibes_soft_C5_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 Eb6**: Eb6 from Vibes_soft_E5_v2_rr1_Main.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_E5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 F#6**: F#6 from Vibes_soft_E5_v2_rr1_Main.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_E5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 Ab6**: Ab6 from Vibes_soft_E5_v2_rr1_Main.wav (+3.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_E5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 B6**: B6 from Vibes_soft_E5_v2_rr1_Main.wav (+6.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_E5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

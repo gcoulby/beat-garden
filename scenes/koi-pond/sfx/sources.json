@@ -1,0 +1,18 @@
+[
+  {
+    "file": "splash.wav",
+    "processing": "cut from 0.000 s for 1.2 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Tiny Splash",
+        "author": "dslrguide",
+        "source": "freesound",
+        "freesound_id": 321490,
+        "url": "https://freesound.org/people/dslrguide/sounds/321490/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

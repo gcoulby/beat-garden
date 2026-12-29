@@ -1,0 +1,146 @@
+# Lantern light: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_kick_snoff_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_center_vl30.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_closed_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_open_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 5 Plink**: cut from 0.000 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fine Water Drop by qubodup (https://freesound.org/people/qubodup/sounds/792927/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Drop**: cut from 0.214 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Water_drop_9.wav by deleted_user_2104797 (https://freesound.org/people/deleted_user_2104797/sounds/166325/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Stream**: cut from 1.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Trickling water by Clagnar (https://freesound.org/people/Clagnar/sounds/551124/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 G#m9**: Ab3 from G#2_f_1.wav (-0.46 st); B3 from B2_f_1.wav (-0.48 st); Eb4 from D#3_f_1.wav (-0.33 st); F#4 from F#3_f_1.wav (-0.14 st); Bb4 from B3_f_1.wav (-1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - G#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - B2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - D#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - F#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - B3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B3_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Emaj9**: E3 from D#2_f_1.wav (+0.49 st); Ab3 from G#2_f_1.wav (-0.46 st); B3 from B2_f_1.wav (-0.48 st); Eb4 from D#3_f_1.wav (-0.33 st); F#4 from F#3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - D#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - G#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - B2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - D#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - F#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 C#m9**: C#3 from C#2_f_1.wav (-0.46 st); E3 from D#2_f_1.wav (+0.49 st); Ab3 from G#2_f_1.wav (-0.46 st); B3 from B2_f_1.wav (-0.48 st); Eb4 from D#3_f_1.wav (-0.33 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - C#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - D#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - G#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - B2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - D#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 F#6/9**: F#3 from F#2_f_1.wav (-0.37 st); Bb3 from B2_f_1.wav (-1.48 st); C#4 from C#3_f_1.wav (-0.7 st); Eb4 from D#3_f_1.wav (-0.33 st); Ab4 from G#3_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - F#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - B2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - C#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - D#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - G#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass G#**: Ab1 from sneakybass_ab2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_ab2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 14 Bass E**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 B2**: B2 from B1_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B1_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B1_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 C#3**: C#3 from C#2_f_1.wav (-0.46 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 Eb3**: Eb3 from D#2_f_1.wav (-0.51 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - D#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 F#3**: F#3 from F#2_f_1.wav (-0.37 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 Ab3**: Ab3 from G#2_f_1.wav (-0.46 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G#2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 B3**: B3 from B2_f_1.wav (-0.48 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 C#4**: C#4 from C#3_f_1.wav (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 Eb4**: Eb4 from D#3_f_1.wav (-0.33 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - D#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 F#4**: F#4 from F#3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 Ab4**: Ab4 from G#3_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 B4**: B4 from B3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B3_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 C#5**: C#5 from C#4_f_1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 Eb5**: Eb5 from D#4_f_1.wav (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - D#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 F#5**: F#5 from F#4_f_1.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 Ab5**: Ab5 from G#4_f_1.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 B5**: B5 from B4_f_1.wav (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B4_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 B1**: B1 from sneakybass_b2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 2 C#2**: C#2 from sneakybass_db3_finger_rr1.wav (+0.34 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_db3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_db3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 3 Eb2**: Eb2 from sneakybass_eb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_eb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 4 F#2**: F#2 from sneakybass_gb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 5 Ab2**: Ab2 from sneakybass_ab3_finger_rr1.wav (-0.29 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_ab3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 6 B2**: B2 from sneakybass_b3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 7 C#3**: C#3 from sneakybass_db4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_db4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_db4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 8 Eb3**: Eb3 from sneakybass_eb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_eb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 9 F#3**: F#3 from sneakybass_gb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 10 Ab3**: Ab3 from sneakybass_ab4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_ab4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 11 B3**: B3 from sneakybass_b4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 12 C#4**: C#4 from sneakybass_c5_finger_rr1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 13 Eb3**: Eb3 from sneakybass_eb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_eb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 14 F#3**: F#3 from sneakybass_gb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 15 Ab3**: Ab3 from sneakybass_ab4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_ab4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 16 B3**: B3 from sneakybass_b4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "lead" 1 B3**: B3 from B2_f_1.wav (-0.48 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B2_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 C#4**: C#4 from C#3_f_1.wav (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 Eb4**: Eb4 from D#3_f_1.wav (-0.33 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - D#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 F#4**: F#4 from F#3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 Ab4**: Ab4 from G#3_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G#3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%233_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 B4**: B4 from B3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B3_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 C#5**: C#5 from C#4_f_1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 Eb5**: Eb5 from D#4_f_1.wav (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - D#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 F#5**: F#5 from F#4_f_1.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 Ab5**: Ab5 from G#4_f_1.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 B4**: B4 from B3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B3_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B3_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 C#5**: C#5 from C#4_f_1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 Eb5**: Eb5 from D#4_f_1.wav (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - D#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 F#5**: F#5 from F#4_f_1.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 Ab5**: Ab5 from G#4_f_1.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G#4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%234_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 B5**: B5 from B4_f_1.wav (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - B4_f_1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B4_f_1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

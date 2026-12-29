@@ -1,0 +1,1343 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_kick_snoff_vl4_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_center_vl30.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_closed_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_open_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-bubbles.wav",
+    "name": "Bubbles",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.040 s for 0.9 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Bubbles Rise.wav",
+        "author": "mosaichorse",
+        "source": "freesound",
+        "freesound_id": 486885,
+        "url": "https://freesound.org/people/mosaichorse/sounds/486885/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-splash.wav",
+    "name": "Splash",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Tiny Splash",
+        "author": "dslrguide",
+        "source": "freesound",
+        "freesound_id": 321490,
+        "url": "https://freesound.org/people/dslrguide/sounds/321490/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-shaker.wav",
+    "name": "Shaker",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Mid_ShakerDouble_Down_rr1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-stream.wav",
+    "name": "Stream",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 6.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Trickling water",
+        "author": "Clagnar",
+        "source": "freesound",
+        "freesound_id": 551124,
+        "url": "https://freesound.org/people/Clagnar/sounds/551124/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-g-m9.wav",
+    "name": "G#m9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from G#2_f_1.wav (-0.46 st); B3 from B2_f_1.wav (-0.48 st); Eb4 from D#3_f_1.wav (-0.33 st); F#4 from F#3_f_1.wav (-0.14 st); Bb4 from B3_f_1.wav (-1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "G#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "B2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "D#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "F#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "B3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B3_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-emaj9.wav",
+    "name": "Emaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from D#2_f_1.wav (+0.49 st); Ab3 from G#2_f_1.wav (-0.46 st); B3 from B2_f_1.wav (-0.48 st); Eb4 from D#3_f_1.wav (-0.33 st); F#4 from F#3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "D#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "G#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "B2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "D#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "F#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-c-m9.wav",
+    "name": "C#m9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from C#2_f_1.wav (-0.46 st); E3 from D#2_f_1.wav (+0.49 st); Ab3 from G#2_f_1.wav (-0.46 st); B3 from B2_f_1.wav (-0.48 st); Eb4 from D#3_f_1.wav (-0.33 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "C#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "D#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "G#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "B2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "D#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-f-6-9.wav",
+    "name": "F#6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from F#2_f_1.wav (-0.37 st); Bb3 from B2_f_1.wav (-1.48 st); C#4 from C#3_f_1.wav (-0.7 st); Eb4 from D#3_f_1.wav (-0.33 st); Ab4 from G#3_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "F#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "B2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "C#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "D#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "G#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-g-.wav",
+    "name": "Bass G#",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab1 from sneakybass_ab2_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_ab2_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_ab2_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-e.wav",
+    "name": "Bass E",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from sneakybass_e3_pluck_rr1.wav (+0.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_e3_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_e3_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from B1_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "B1_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B1_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from C#2_f_1.wav (-0.46 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from D#2_f_1.wav (-0.51 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "D#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from F#2_f_1.wav (-0.37 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from G#2_f_1.wav (-0.46 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G#2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from B2_f_1.wav (-0.48 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "B2_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B2_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from C#3_f_1.wav (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from D#3_f_1.wav (-0.33 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "D#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-fs4.wav",
+    "name": "F#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from F#3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from G#3_f_1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G#3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%233_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from B3_f_1.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "B3_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B3_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from C#4_f_1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C#4_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%234_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from D#4_f_1.wav (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "D#4_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/D%234_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from F#4_f_1.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#4_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%234_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from G#4_f_1.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G#4_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%234_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from B4_f_1.wav (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "B4_f_1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Dan%20Tranh/Normal/B4_f_1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-b1.wav",
+    "name": "B1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B1 from sneakybass_b2_pluck_rr1.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_b2_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_b2_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-cs2.wav",
+    "name": "C#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#2 from sneakybass_db3_pluck_rr1.wav (+0.25 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_db3_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_db3_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-eb2.wav",
+    "name": "Eb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb2 from sneakybass_eb3_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_eb3_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_eb3_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-fs2.wav",
+    "name": "F#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from sneakybass_gb3_pluck_rr1.wav (-0.08 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_gb3_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_gb3_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-ab2.wav",
+    "name": "Ab2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from sneakybass_ab3_pluck_rr1.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_ab3_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_ab3_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from sneakybass_b3_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_b3_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_b3_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from sneakybass_db4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_db4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_db4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from sneakybass_eb4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_eb4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_eb4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from sneakybass_gb4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_gb4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_gb4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from sneakybass_ab4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_ab4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_ab4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from sneakybass_b4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_b4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_b4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from sneakybass_c5_pluck_rr1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_c5_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from sneakybass_eb4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_eb4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_eb4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from sneakybass_gb4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_gb4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_gb4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from sneakybass_ab4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_ab4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_ab4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from sneakybass_b4_pluck_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_b4_pluck_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/pluck/sneakybass_b4_pluck_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from freesound:166321 (-9.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Water_drop_5.wav",
+        "author": "deleted_user_2104797",
+        "source": "freesound",
+        "freesound_id": 166321,
+        "url": "https://freesound.org/people/deleted_user_2104797/sounds/166321/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from freesound:166321 (-7.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Water_drop_5.wav",
+        "author": "deleted_user_2104797",
+        "source": "freesound",
+        "freesound_id": 166321,
+        "url": "https://freesound.org/people/deleted_user_2104797/sounds/166321/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from freesound:166321 (-5.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Water_drop_5.wav",
+        "author": "deleted_user_2104797",
+        "source": "freesound",
+        "freesound_id": 166321,
+        "url": "https://freesound.org/people/deleted_user_2104797/sounds/166321/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-fs4.wav",
+    "name": "F#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from freesound:166321 (-2.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Water_drop_5.wav",
+        "author": "deleted_user_2104797",
+        "source": "freesound",
+        "freesound_id": 166321,
+        "url": "https://freesound.org/people/deleted_user_2104797/sounds/166321/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:166321 (-0.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Water_drop_5.wav",
+        "author": "deleted_user_2104797",
+        "source": "freesound",
+        "freesound_id": 166321,
+        "url": "https://freesound.org/people/deleted_user_2104797/sounds/166321/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:792927 (-1.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:792927 (+0.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:792927 (+2.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:792927 (+5.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:792927 (+7.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:792927 (+10.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from freesound:792927 (+12.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:792927 (+2.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:792927 (+5.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:792927 (+7.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:792927 (+10.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fine Water Drop",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 792927,
+        "url": "https://freesound.org/people/qubodup/sounds/792927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

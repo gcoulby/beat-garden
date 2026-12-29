@@ -169,6 +169,8 @@ async function loadInstrument(name, def) {
     const offset = def.pitchOffset ?? +best[0];
     log(`  instrument ${name}: ${samples.length} samples; pitch check offsets ${JSON.stringify(counts)} → using ${offset >= 0 ? '+' : ''}${offset}`);
     for (const s of samples) s.midi = s.nominal + offset;
+    // tunes: { 'C#3': 61.7 } sets the measured pitch of one note (by its file name) that sits off its name.
+    for (const [n, m] of Object.entries(def.tunes || {})) for (const s of samples) if (s.nominal === D.noteToMidi(n)) s.tuned = m;
     const layers = [...new Set(samples.map(s => s.layer))].sort((a, b) => a - b);
     return { name, def, samples, layers };
   })();

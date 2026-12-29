@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js` and `app/den.js` draw each scene.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js` and `app/koi.js` draw each scene.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -84,6 +84,17 @@ All sounds are CC0. Each kit's `CREDITS.md` lists every source file and how its 
 | 4 Night calls (the extra) | Virtuosity lo-fi; an owl hoot, twig, leaves, night wood | folk harp | double bass, pizz | two tuned owl hoots | 86 |
 
 CC0 fox calls on Freesound were too poor to use (one noisy bark), so the extra is owls. She can record her own fox yip onto a pad with the mic. Build the kits with `node tools/kit-builder/build.mjs scenes/fox-den/recipe.mjs`.
+
+**Koi pond** (key G# minor / B major pentatonic, the tuning the zither was sampled in). Seen from above at dusk: 16 smooth stones glow under the water in their pads' colours. A hit sends ripples out at once, and the nearest koi glides over and circles that stone (never two on one stone), so over a beat the five koi swim the pattern. Paper lanterns float round the edge and glow on the beat, and blossom petals fall and float. Left alone, the koi slow down and one now and then flicks its tail with a quiet splash.
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | BPM |
+|---|---|---|---|---|---|
+| 1 Lantern light | Virtuosity lo-fi; plink, drop, shaker, stream | Dan Tranh zither (koto-style) | Sneakybass | zither | 78 |
+| 2 Blossom | Big Rusty Drums; claves, drop, tambourine, wind chimes | marimba | double bass, pizz | hand chimes | 96 |
+| 3 Still water | Big Rusty brushes; side stick, snap, shaker, creek | Pianet electric piano | Sneakybass | vibes | 70 |
+| 4 Drip drop (the extra) | Virtuosity lo-fi; bubbles, splash, shaker, stream | zither | Sneakybass, plucked | tuned water drops | 88 |
+
+Build the kits with `node tools/kit-builder/build.mjs scenes/koi-pond/recipe.mjs`. A recipe can set the measured pitch of one note that sits off its name (`tunes: { 'C#3': 61.7 }`); the zither needs it for one string.
 
 Tap a scene picture (top left) to change scene. The beat keeps playing in the new scene, with that scene's last sound and its own beat. Each scene remembers its sound and her edits, and her pad banks belong to the scene. The other scenes load in the background after start, so changing is quick. `<` `>` change the sound, not the scene.
 

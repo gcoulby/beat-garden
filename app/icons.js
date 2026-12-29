@@ -2,6 +2,12 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Scene: the koi pond (a white and red koi seen from above, in a ring of water)
+  koi: svg('<circle cx="42" cy="42" r="38" fill="#2a4f6a"/><circle cx="42" cy="42" r="30" fill="none" stroke="#8fd3ff" stroke-opacity="0.35" stroke-width="2"/>'
+    + '<path d="M26 22 C34 14 50 14 56 24 C62 34 58 48 50 58 L46 64 L54 76 L42 70 L32 76 L38 64 L34 58 C26 48 20 32 26 22 Z" fill="#fbf4ea"/>'
+    + '<ellipse cx="40" cy="26" rx="10" ry="7" fill="#e8462e"/><ellipse cx="46" cy="44" rx="7" ry="9" fill="#e8462e"/><ellipse cx="36" cy="54" rx="5" ry="4" fill="#e8462e"/>'
+    + '<ellipse cx="24" cy="38" rx="8" ry="3.5" fill="#fbf4ea" fill-opacity="0.7" transform="rotate(-35 24 38)"/><ellipse cx="58" cy="38" rx="8" ry="3.5" fill="#fbf4ea" fill-opacity="0.7" transform="rotate(35 58 38)"/>'
+    + '<circle cx="34" cy="20" r="2" fill="#1b1b22"/><circle cx="48" cy="20" r="2" fill="#1b1b22"/>', '0 0 84 84'),
   // Scene: the fox den (a fox face under a little moon)
   fox: svg('<circle cx="70" cy="14" r="8" fill="#fff3d1"/>'
     + '<path d="M14 18 L22 50 L38 34 Z M70 18 L62 50 L46 34 Z" fill="#e8742c"/>'
