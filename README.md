@@ -47,6 +47,25 @@ Then open, in Chrome or Edge:
 | Replace a pad's sound | drop an audio file on a lily pad | – | – |
 | Record into the sequence (overdub) | red record button | Enter | transport CC 28 |
 | Pad bank | dots on the right | `-` / `=` | Shift+15 / Shift+16, then hit a pad (the screen follows) |
+| Demo project | top-left pictures | – | – |
+| Keys mode: off → keys → bass → lead | piano button | `K` | – (home bank only) |
+
+### Projects
+
+Four demo beats ship in the frog pond. Each picks its character and tempo when chosen, keeps playing if the beat was playing, and keeps her own copy of any changes:
+
+| Picture | Project | Character | BPM |
+|---|---|---|---|
+| moon | Pond at night | lo-fi | 80 |
+| rain | Rainy day | lo-fi | 72 |
+| record | Boom bap | boom bap | 90 |
+| sun | Sunny pond | marimba | 100 |
+
+### Keys mode
+
+The piano button turns all 16 pads into one sound in F major pentatonic, with pad 1 lowest. It cycles keys, bass, lead and back to the kit. Each character has its own three sets, for example the boom bap character has upright piano, upright bass and tenor sax. Beats can use keys notes too: the new demos play their bass lines from the bass set. Pads 15 and 16 in each kit are live phrases: short melodies played from the lead set that follow the tempo. The panel shows them as note blocks instead of a waveform.
+
+Each character kit is 12–15 MB. The boom bap drums are provisional Freesound CC0 picks; alternates are listed in a comment in `scenes/frog-pond/recipe.mjs`.
 
 ### Pad banks
 

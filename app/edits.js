@@ -91,7 +91,8 @@ export class Edits {
   /** Turn knob `param` on pad i by `delta` detents. Returns true if anything changed. */
   turn(kit, i, param, delta) {
     const p = kit.byPad[i];
-    if (!p?.buffer || !delta) return false;
+    const trim = param === 'start' || param === 'end';
+    if (!delta || !p || (!p.buffer && !(p.phrase && !trim))) return false;   // live phrases: no trim, the rest works
     let v;
     if (param === 'start' || param === 'end') {
       const d = p.buffer.duration;

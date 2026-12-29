@@ -2,9 +2,35 @@
   "id": "frog-pond",
   "name": "Frog pond",
   "characters": [
-    { "id": "lofi", "name": "Lo-fi pond", "kit": "characters/lofi/kit.json", "look": "night", "icon": "headphones" },
-    { "id": "marimba", "name": "Marimba and water", "kit": "characters/marimba/kit.json", "look": "day", "icon": "marimba" }
+    {
+      "id": "lofi",
+      "name": "Lo-fi pond",
+      "kit": "characters/lofi/kit.json",
+      "look": "night",
+      "icon": "headphones"
+    },
+    {
+      "id": "marimba",
+      "name": "Marimba and water",
+      "kit": "characters/marimba/kit.json",
+      "look": "day",
+      "icon": "marimba"
+    },
+    {
+      "id": "boombap",
+      "name": "Boom bap pond",
+      "kit": "characters/boombap/kit.json",
+      "look": "dusk",
+      "icon": "boombox"
+    }
   ],
-  "projects": ["projects/pond-at-night.json"],
-  "sfx": { "croak": "sfx/croak.wav" }
+  "projects": [
+    "projects/pond-at-night.json",
+    "projects/rainy-day.json",
+    "projects/boom-bap.json",
+    "projects/sunny-pond.json"
+  ],
+  "sfx": {
+    "croak": "sfx/croak.wav"
+  }
 }

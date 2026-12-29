@@ -46,12 +46,101 @@ Every source below is CC0. Pads were rendered by tools/kit-builder from these fi
   - pizz_f2_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
 - **Pad 14 Bass C**: C2 from pizz_bb1_ma.wav (+2.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
   - pizz_bb1_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
-- **Pad 15 Call**: C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); A4 from Vibes_soft_B3_v2_rr1_Main.wav (-2 st); G4 from Vibes_soft_G3_v2_rr1_Main.wav; A4 from Vibes_soft_B3_v2_rr1_Main.wav (-2 st); F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
-  - Vibes_soft_B3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
-  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 F3**: F3 from FMPiano_E3_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 G3**: G3 from FMPiano_G#3_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 A3**: A3 from FMPiano_G#3_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 C4**: C4 from FMPiano_C4_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 D4**: D4 from FMPiano_C4_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 F4**: F4 from FMPiano_E4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 G4**: G4 from FMPiano_G#4_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 A4**: A4 from FMPiano_G#4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 C5**: C5 from FMPiano_C5_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 D5**: D5 from FMPiano_C5_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 F5**: F5 from FMPiano_E5_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E5_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 G5**: G5 from FMPiano_G#5_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 A5**: A5 from FMPiano_G#5_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 C6**: C6 from FMPiano_C6_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C6_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C6_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 D6**: D6 from FMPiano_C6_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C6_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C6_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 F6**: F6 from FMPiano_E6_vl2.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E6_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E6_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 F1**: F1 from pizz_eb1_ma.wav (+2.38 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_eb1_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_eb1_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 2 G1**: G1 from pizz_g1_ma.wav (-0.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g1_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g1_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 3 A1**: A1 from pizz_bb1_ma.wav (-0.82 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 4 C2**: C2 from pizz_bb1_ma.wav (+2.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 5 D2**: D2 from pizz_d2_ma.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_d2_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 6 F2**: F2 from pizz_f2_ma.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 7 G2**: G2 from pizz_f2_ma.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 8 A2**: A2 from pizz_a2_ma.wav (-0.17 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a2_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 9 C3**: C3 from pizz_c3_ma.wav (-0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 10 D3**: D3 from pizz_c3_ma.wav (+1.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 11 F3**: F3 from pizz_e3_ma.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 12 G3**: G3 from pizz_g3_ma.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 13 A3**: A3 from pizz_a3_ma.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 14 C4**: C4 from pizz_a3_ma.wav (+2.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 15 D3**: D3 from pizz_c3_ma.wav (+1.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 16 F3**: F3 from pizz_e3_ma.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_ma.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_ma.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "lead" 1 F3**: F3 from Vibes_soft_F2_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_F2_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F2_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 G3**: G3 from Vibes_soft_F2_v2_rr1_Main.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_F2_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F2_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 A3**: A3 from Vibes_soft_A2_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_A2_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A2_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 C4**: C4 from Vibes_soft_C3_v2_rr1_Main.wav (-0.64 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 D4**: D4 from Vibes_soft_C3_v2_rr1_Main.wav (+1.36 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 F4**: F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
   - Vibes_soft_E3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
-- **Pad 16 Answer**: D5 from Vibes_soft_D4_v2_rr1_Main.wav; C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); A4 from Vibes_soft_G3_v2_rr1_Main.wav (+2 st); C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); G4 from Vibes_soft_G3_v2_rr1_Main.wav; F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+- **Keys "lead" 7 G4**: G4 from Vibes_soft_G3_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 A4**: A4 from Vibes_soft_G3_v2_rr1_Main.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 C5**: C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_B3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 D5**: D5 from Vibes_soft_D4_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
   - Vibes_soft_D4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
-  - Vibes_soft_B3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
-  - Vibes_soft_G3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
-  - Vibes_soft_E3_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 F5**: F5 from Vibes_soft_F4_v2_rr1_Main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_F4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 G5**: G5 from Vibes_soft_F4_v2_rr1_Main.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_F4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 A5**: A5 from Vibes_soft_A4_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_A4_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 C6**: C6 from Vibes_soft_C5_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 D6**: D6 from Vibes_soft_C5_v2_rr1_Main.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_C5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 F6**: F6 from Vibes_soft_E5_v2_rr1_Main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Vibes_soft_E5_v2_rr1_Main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

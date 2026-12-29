@@ -1,0 +1,146 @@
+# Boom bap pond: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Kick 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561259/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 2 Snare**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Snare 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561507/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 3 Hat**: cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Hat 7.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561244/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - HiHat_HitO_rr1_Mid.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hi-Hat%20Cymbal/HiHat_HitO_rr1_Mid.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 5 Side stick**: cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - acoustic side stick.wav by KEVOY (https://freesound.org/people/KEVOY/sounds/82280/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Clap**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Hip Hop Clap by ToxicFilmzSRsounds (https://freesound.org/people/ToxicFilmzSRsounds/sounds/448221/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Tambourine**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Tambourine_Single_Hit_1.wav by radiopassiveboy (https://freesound.org/people/radiopassiveboy/sounds/219266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Vinyl**: cut from 2.400 s for 6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Vinyl Crackle Analogue 1.wav by HenKonen (https://freesound.org/people/HenKonen/sounds/682193/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Fmaj9**: F2 from Player_vl1_rr1_F1.wav (-0.04 st); E3 from Player_vl1_rr1_F2.wav (-1.01 st); A3 from Player_vl1_rr1_A2.wav (-0.03 st); C4 from Player_vl1_rr1_C#3.wav (-1.03 st); G4 from Player_vl1_rr1_G3.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Player_vl1_rr1_F1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_F2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_A2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_C#3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_C%233.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_G3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_G3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Dm9**: D2 from Player_vl1_rr1_C#1.wav (+1.08 st); F3 from Player_vl1_rr1_F2.wav (-0.01 st); A3 from Player_vl1_rr1_A2.wav (-0.03 st); C4 from Player_vl1_rr1_C#3.wav (-1.03 st); E4 from Player_vl1_rr1_D#3.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Player_vl1_rr1_C#1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_C%231.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_F2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_A2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_C#3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_C%233.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_D#3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_D%233.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 Gm9**: G2 from Player_vl1_rr1_G1.wav (+0.04 st); F3 from Player_vl1_rr1_F2.wav (-0.01 st); Bb3 from Player_vl1_rr1_A2.wav (+0.97 st); D4 from Player_vl1_rr1_D#3.wav (-1.04 st); A4 from Player_vl1_rr1_A3.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Player_vl1_rr1_G1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_G1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_F2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_A2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_D#3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_D%233.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_A3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 C9sus4**: C2 from Player_vl1_rr1_B0.wav (+1.07 st); F3 from Player_vl1_rr1_F2.wav (-0.01 st); Bb3 from Player_vl1_rr1_A2.wav (+0.97 st); D4 from Player_vl1_rr1_D#3.wav (-1.04 st); G4 from Player_vl1_rr1_G3.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Player_vl1_rr1_B0.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_B0.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_F2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_A2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_D#3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_D%233.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Player_vl1_rr1_G3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_G3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass F**: F2 from pizz_f2_fa.wav (-0.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 14 Bass C**: C2 from pizz_bb1_fa.wav (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 F3**: F3 from Player_vl1_rr1_F2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_F2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 G3**: G3 from Player_vl1_rr1_G2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_G2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_G2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 A3**: A3 from Player_vl1_rr1_A2.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_A2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 C4**: C4 from Player_vl1_rr1_B2.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_B2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_B2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 D4**: D4 from Player_vl1_rr1_C#3.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_C#3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_C%233.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 F4**: F4 from Player_vl1_rr1_F3.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_F3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 G4**: G4 from Player_vl1_rr1_G3.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_G3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_G3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 A4**: A4 from Player_vl1_rr1_A3.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_A3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 C5**: C5 from Player_vl1_rr1_B3.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_B3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_B3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 D5**: D5 from Player_vl1_rr1_C#4.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_C#4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_C%234.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 F5**: F5 from Player_vl1_rr1_F4.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_F4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 G5**: G5 from Player_vl1_rr1_G4.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_G4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_G4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 A5**: A5 from Player_vl1_rr1_A4.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_A4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_A4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 C6**: C6 from Player_vl1_rr1_B4.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_B4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_B4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 D6**: D6 from Player_vl1_rr1_C#5.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_C#5.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_C%235.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 F6**: F6 from Player_vl1_rr1_F5.wav (-0.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Player_vl1_rr1_F5.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Zithers/Upright%20Piano%2C%20Knight/Sustains/Player_vl1_rr1_F5.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 F1**: F1 from pizz_eb1_fa.wav (+2.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_eb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_eb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 2 G1**: G1 from pizz_g1_fa.wav (-0.28 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 3 A1**: A1 from pizz_bb1_fa.wav (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 4 C2**: C2 from pizz_bb1_fa.wav (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 5 D2**: D2 from pizz_d2_fa.wav (-0.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_d2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 6 F2**: F2 from pizz_f2_fa.wav (-0.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 7 G2**: G2 from pizz_f2_fa.wav (+1.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 8 A2**: A2 from pizz_a2_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 9 C3**: C3 from pizz_c3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 10 D3**: D3 from pizz_c3_fa.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 11 F3**: F3 from pizz_e3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 12 G3**: G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 13 A3**: A3 from pizz_a3_fa.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 14 C4**: C4 from pizz_a3_fa.wav (+2.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 15 D3**: D3 from pizz_c3_fa.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 16 F3**: F3 from pizz_e3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "lead" 1 F2**: F2 from BrettTenor_NV_Main_G#1_vl3_rr1.wav (-3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_G#1_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%231_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 G2**: G2 from BrettTenor_NV_Main_G#1_vl3_rr1.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_G#1_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%231_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 A2**: A2 from BrettTenor_NV_Main_G#1_vl3_rr1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_G#1_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%231_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 C3**: C3 from BrettTenor_NV_Main_C2_vl3_rr1.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_C2_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_C2_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 D3**: D3 from BrettTenor_NV_Main_D2_vl3_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_D2_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_D2_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 F3**: F3 from BrettTenor_NV_Main_E2_vl3_rr1.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_E2_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 G3**: G3 from BrettTenor_NV_Main_F#2_vl3_rr1.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_F#2_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_F%232_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 A3**: A3 from BrettTenor_NV_Main_G#2_vl3_rr1.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_G#2_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%232_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 C4**: C4 from BrettTenor_NV_Main_C3_vl3_rr1.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_C3_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_C3_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 D4**: D4 from BrettTenor_NV_Main_D3_vl3_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_D3_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 F4**: F4 from BrettTenor_NV_Main_E3_vl3_rr1.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_E3_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_E3_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 G4**: G4 from BrettTenor_NV_Main_F#3_vl3_rr1.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_F#3_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_F%233_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 A4**: A4 from BrettTenor_NV_Main_G#3_vl3_rr1.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_G#3_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%233_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 C5**: C5 from BrettTenor_NV_Main_C4_vl3_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_C4_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_C4_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 D5**: D5 from BrettTenor_NV_Main_D4_vl3_rr1.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_D4_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_D4_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 F5**: F5 from BrettTenor_NV_Main_E4_vl3_rr1.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - BrettTenor_NV_Main_E4_vl3_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_E4_vl3_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

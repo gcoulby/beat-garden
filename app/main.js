@@ -1,6 +1,6 @@
 // Her app. Opens on the demo project; one press to play.
 import { Engine } from './engine.js';
-import { Sequencer } from './sequencer.js';
+import { Sequencer, muteKey } from './sequencer.js';
 import { Pond } from './pond.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
@@ -30,19 +30,19 @@ const K = Object.fromEntries(KNOBS.map((k, i) => [k.id, i]));
 const engine = new Engine();
 const pond = new Pond($('#pond'), { onCroak: () => croak && engine.playBuffer(croak, 0.12) });
 const mic = new Mic(engine.ctx);
-let scene, project, edits, beat, kits = [], charIndex = 0, croak = null, ready = false, wantStart = false;
+let scene, project, projects = [], projIndex = 0, edits, beat, kits = [], charIndex = 0, croak = null, ready = false, wantStart = false;
 let mode = 'play', sel = 0, bpm = 80, swing = 0.5;
 const visualQueue = [];
 const liveQueue = [];
 const started = () => $('#start').classList.contains('gone');
 
-// Pad banks: the home bank holds the character's kit. The SK12's other banks (Shift+16 / Shift+15)
-// are spaces for her own sounds, shared by all characters of the scene.
+// What the pads play ("view"): the home bank (0, the character's kit), one of the SK12's other banks
+// (−3…+3, spaces for her own sounds, shared by all characters), or in keys mode a keys set of the
+// character ("keys", "bass", "lead": one sound across the 16 pads, F major pentatonic).
 const bankKits = {};
-let bank = 0;
-const kitFor = b => (b ? bankKits[b] : kits[charIndex]);
+let bank = 0, keysSlot = null;
+const kitFor = b => (typeof b === 'string' ? kits[charIndex]?.setKits?.[b] : b ? bankKits[b] : kits[charIndex]);
 const kit = () => kitFor(bank);
-const muteKey = (b, i) => b * 16 + i + 1;          // home bank: 1-16, as before
 // The SK12's own bank colours, low to high.
 const BANK_COLOURS = { '-3': '#a8f0f4', '-2': '#ffd83d', '-1': '#ee4fd6', 0: '#3b7bff', 1: '#3fcf68', 2: '#ff4646', 3: '#0f8f9c' };
 
@@ -61,24 +61,22 @@ const seq = new Sequencer(engine, {
 // ------------------------------------------------------------------ loading
 async function load() {
   scene = await (await fetch(SCENE + 'scene.json')).json();
-  project = await (await fetch(SCENE + scene.projects[0])).json();
-  beat = new Beat(project, scene.id);
-  await beat.load();
-  seq.load(project, beat.sequences);
+  projects = await Promise.all(scene.projects.map(async u => (await fetch(SCENE + u)).json()));
+  projIndex = Math.max(0, projects.findIndex(p => p.name === localStorage.getItem('pond-project')));
   edits = new Edits(engine, scene.id);
   const saved = localStorage.getItem('pond-character');
-  const startChar = scene.characters.findIndex(c => c.id === (saved || project.character));
+  const startChar = scene.characters.findIndex(c => c.id === (saved || projects[projIndex].character));
   charIndex = Math.max(0, startChar);
   buildCharacterButtons();
-  buildSeqButtons();
+  buildProjectButtons();
   kits = await Promise.all(scene.characters.map(c => engine.loadKit(SCENE + c.kit)));
   await Promise.all(kits.map((k, i) => edits.attach(k, scene.characters[i].id)));
+  await Promise.all(kits.flatMap((k, i) => Object.entries(k.setKits).map(([slot, sk]) => edits.attach(sk, `${scene.characters[i].id}/${slot}`))));
+  await loadProject(projIndex, { keepCharacter: true });
   for (let b = BANK_MIN; b <= BANK_MAX; b++) if (b) bankKits[b] = emptyBank(b);
   await Promise.all(Object.entries(bankKits).map(([b, k]) => edits.attach(k, `bank${b}`)));
   buildBankDots();
   croak = await engine.loadBuffer(SCENE + scene.sfx.croak).catch(() => null);
-  setTempo(+localStorage.getItem(tempoKey()) || project.bpm, false);
-  setSwing(+localStorage.getItem(swingKey()) || (project.swing ?? 0.5), false);
   setCharacter(charIndex);
   setSelected(0);
   ready = true;
@@ -95,6 +93,36 @@ function begin() {
     $('#start').classList.add('gone');
     setPlaying(true);
   }
+}
+
+// ------------------------------------------------------------------ projects (demo beats, each with her own copy)
+async function loadProject(k, { keepCharacter = false } = {}) {
+  projIndex = (k + projects.length) % projects.length;
+  project = projects[projIndex];
+  const wasPlaying = seq.playing;
+  if (wasPlaying) seq.stop();
+  if (typeof setRecording === 'function') setRecording(false);
+  beat = new Beat(project, scene.id);
+  await beat.load();
+  seq.load(project, beat.sequences);
+  seq.muted.clear();
+  setTempo(+localStorage.getItem(tempoKey()) || project.bpm, false);
+  setSwing(+localStorage.getItem(swingKey()) || (project.swing ?? 0.5), false);
+  if (!keepCharacter) {
+    const c = scene.characters.findIndex(ch => ch.id === project.character);
+    if (c >= 0 && kits.length) setCharacter(c);
+  }
+  localStorage.setItem('pond-project', project.name);
+  buildSeqButtons();
+  renderProjectButtons();
+  if (wasPlaying) setPlaying(true);
+}
+function buildProjectButtons() {
+  $('#projects').innerHTML = projects.map((p, i) => `<button class="proj" data-i="${i}" aria-label="${p.name}">${ICONS[p.icon] || ICONS.frog}</button>`).join('');
+  $('#projects').querySelectorAll('.proj').forEach(b => b.addEventListener('click', () => { pond.touch(); if (+b.dataset.i !== projIndex) loadProject(+b.dataset.i); }));
+}
+function renderProjectButtons() {
+  document.querySelectorAll('#projects .proj').forEach(b => b.classList.toggle('cur', +b.dataset.i === projIndex));
 }
 
 // ------------------------------------------------------------------ transport, sequences, mode, character
@@ -142,7 +170,9 @@ function buildCharacterButtons() {
 function setCharacter(i) {
   charIndex = (i + scene.characters.length) % scene.characters.length;
   const c = scene.characters[charIndex];
-  if (kits[charIndex] && !bank) { pond.setPads(kit()); refreshOwn(); }
+  if (kits[charIndex] && typeof bank !== 'number') { if (!kit()) { keysSlot = null; bank = 0; pond.bank = 0; } }
+  if (kits[charIndex] && (bank === 0 || typeof bank === 'string')) { pond.setPads(kit()); refreshOwn(); }
+  renderKeysBtn();
   pond.setLook(c.look);
   localStorage.setItem('pond-character', c.id);
   document.querySelectorAll('.char').forEach(b => b.classList.toggle('cur', +b.dataset.i === charIndex));
@@ -207,15 +237,40 @@ function tint(hex, k) {
 }
 function setBank(b) {
   b = Math.max(BANK_MIN, Math.min(BANK_MAX, b));
-  if (b === bank || !ready) return;
-  bank = b;
-  pond.bank = b;
-  pond.setPads(kit());
-  pond.bumpScene();
-  refreshOwn();
-  setSelected(sel);
-  renderBankDots();
+  keysSlot = null;
+  setView(b);
 }
+/** Keys mode: null (off) or a keys set of the character. Applies to the home bank. */
+function setKeys(slot) {
+  if (!ready) return;
+  keysSlot = slot && kits[charIndex].setKits[slot] ? slot : null;
+  setView(keysSlot || 0);
+}
+function cycleKeys() {
+  const slots = Object.keys(kits[charIndex]?.setKits || {});
+  const k = keysSlot ? slots.indexOf(keysSlot) + 1 : 0;
+  setKeys(k < slots.length ? slots[k] : null);
+}
+function setView(v) {
+  if (!ready) return;
+  if (v !== bank) {
+    bank = v;
+    pond.bank = v;
+    pond.setPads(kit());
+    pond.bumpScene();
+    refreshOwn();
+    setSelected(sel);
+  }
+  renderBankDots();
+  renderKeysBtn();
+}
+function renderKeysBtn() {
+  const b = $('#keysBtn');
+  const sk = keysSlot && kits[charIndex]?.setKits?.[keysSlot];
+  b.innerHTML = sk ? (ICONS[sk.icon] || ICONS.piano) : ICONS.piano;
+  b.classList.toggle('on', !!sk);
+}
+$('#keysBtn').addEventListener('click', () => { pond.touch(); cycleKeys(); });
 function buildBankDots() {
   const el = $('#banks');
   el.innerHTML = '';
@@ -233,7 +288,7 @@ function buildBankDots() {
 function renderBankDots() {
   document.querySelectorAll('#banks .bank').forEach(d => {
     const b = +d.dataset.b;
-    d.classList.toggle('cur', b === bank);
+    d.classList.toggle('cur', b === (typeof bank === 'string' ? 0 : bank));
     d.classList.toggle('has', !!b && [...Array(16).keys()].some(i => edits.ownSound(bankKits[b], i)));
   });
 }
@@ -258,14 +313,14 @@ function refreshPanel() {
   const p = kit()?.byPad[sel];
   if (!p || !edits) return;
   panel.show({
-    buffer: p.buffer, start: p.start, end: p.end, colour: p.colour,
+    buffer: p.buffer, start: p.start, end: p.end, colour: p.colour, phrase: !p.buffer && p.phrase ? p.phrase : null,
     knobs: knobStates(), canUndo: edits.canUndo(kit(), sel), hasEdit: edits.has(kit(), sel), bpm,
   });
 }
 
 function refreshOwn() {
   pond.own = new Set([...Array(16).keys()].filter(i => edits.ownSound(kit(), i)));
-  pond.empty = new Set([...Array(16).keys()].filter(i => !kit().byPad[i]?.buffer));
+  pond.empty = new Set([...Array(16).keys()].filter(i => !kit().byPad[i]?.buffer && !kit().byPad[i]?.phrase));
   renderBankDots();
 }
 
@@ -352,7 +407,9 @@ $('#recTools .orig').addEventListener('click', () => { recSnapped.delete(seq.cur
 // ------------------------------------------------------------------ pads (sound first, then pictures)
 function pressPad(i, vel = 1, padBank = bank) {
   if (!ready) return;
-  if (padBank !== bank) setBank(padBank);     // the SK12 changed bank: follow it
+  // The SK12 says which bank it is on; keys mode applies to its home bank.
+  const view = padBank === 0 && keysSlot ? keysSlot : padBank;
+  if (view !== bank) { if (typeof padBank === 'number' && padBank !== 0) keysSlot = null; setView(view); }
   if (sampling) { if (sampling.pad < 0) takeOn(i); return; }
   if (mode === 'mute') {
     seq.toggleMute(muteKey(bank, i));
@@ -474,8 +531,9 @@ addEventListener('keydown', e => {
   else if (k === 'arrowleft') setCharacter(charIndex - 1);
   else if (e.code >= 'Digit5' && e.code <= 'Digit8') selectSequence('ABCD'[+e.code.slice(5) - 5]);
   else if (k === 'enter') { pond.touch(); setRecording(!recording); e.preventDefault(); }
-  else if (k === '=' || k === '+') setBank(bank + 1);
-  else if (k === '-') setBank(bank - 1);
+  else if (k === '=' || k === '+') setBank((typeof bank === 'string' ? 0 : bank) + 1);
+  else if (k === '-') setBank((typeof bank === 'string' ? 0 : bank) - 1);
+  else if (k === 'k') { pond.touch(); cycleKeys(); }
   else if (k === 'm') setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]);
   else if (k === 'escape') { if (sampling) cancelSampling(); else setMode('play'); }
 });
@@ -537,4 +595,4 @@ requestAnimationFrame(frame);
 load().catch(e => { console.error(e); $('#startBtn').classList.remove('loading'); });
 
 // Hook for the automated browser test only.
-if (location.hash === '#test') window.__t = { pond, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders, get beat() { return beat; }, get bank() { return bank; }, setBank, bankKits, pressPad, get recording() { return recording; } };
+if (location.hash === '#test') window.__t = { pond, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders, get beat() { return beat; }, loadProject, get project() { return project; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, bankKits, pressPad, get recording() { return recording; } };

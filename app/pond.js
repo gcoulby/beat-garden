@@ -1,6 +1,7 @@
 // Frog pond: a picture you play. 16 lily pads (pad 1 bottom left), frogs that hop to what plays,
 // ripples, splashes, reeds that sway with the beat, fireflies at night and sparkles by day.
 // All art is drawn here; nothing is copied from anywhere.
+import { muteKey } from './sequencer.js';
 
 const TAU = Math.PI * 2;
 const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
@@ -20,6 +21,7 @@ const LOOKS = {
 };
 const FROG_COLOURS = [hexRgb('#5fcf5a'), hexRgb('#3fbf9f'), hexRgb('#b6d94c'), hexRgb('#57b4e8')];
 const ROLE_PRIORITY = { melody: 0, chord: 1, bass: 2, kick: 3, snare: 4, rim: 5, snap: 6, openhat: 7, texture: 8, hat: 9, shaker: 10 };
+
 
 export class Pond {
   constructor(canvas, opts = {}) {
@@ -67,7 +69,7 @@ export class Pond {
     for (let i = 0; i < 16; i++) { const p = kit.byPad[i]; this.colours[i] = p?.colour || '#7bd389'; this.roles[i] = p?.role || ''; }
     this.buildSprites();
   }
-  setLook(look) { this.lookTarget = look === 'day' ? 1 : 0; }
+  setLook(look) { this.lookTarget = look === 'day' ? 1 : look === 'dusk' ? 0.45 : 0; }
   setPlaying(p) { this.playing = p; if (p) this.fly = null; }
   touch() { this.lastInput = performance.now() / 1000; }
   bumpScene() { this.bump = 1; }
@@ -297,7 +299,7 @@ export class Pond {
     this.pads.forEach((p, i) => {
       this.flash[i] *= Math.exp(-dt * 5);
       this.bob[i] *= Math.exp(-dt * 7);
-      const muted = this.muted.has(this.bank * 16 + i + 1);
+      const muted = this.muted.has(muteKey(this.bank, i));
       const empty = this.empty.has(i);
       const dimmed = seqMode && i > 3;
       const spr = this.sprites[i][muted ? 1 : 0];

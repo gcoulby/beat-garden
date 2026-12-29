@@ -169,26 +169,594 @@
     {
       "pad": 15,
       "name": "Call",
-      "file": "15-call.wav",
       "colour": "#c77dff",
-      "start": 0,
-      "end": 3.6385,
-      "pitch": 0,
-      "volume": 0.2197,
+      "volume": 0.7079,
       "choke": "melody",
-      "role": "melody"
+      "role": "melody",
+      "phrase": {
+        "set": "lead",
+        "events": [
+          [
+            0,
+            72,
+            0.7
+          ],
+          [
+            0.5,
+            69,
+            0.55
+          ],
+          [
+            1,
+            67,
+            0.6
+          ],
+          [
+            1.5,
+            69,
+            0.5
+          ],
+          [
+            2.5,
+            65,
+            0.7,
+            1.5
+          ]
+        ],
+        "holdBeats": 1.5,
+        "release": 0.8,
+        "vel": 0.6
+      }
     },
     {
       "pad": 16,
       "name": "Answer",
-      "file": "16-answer.wav",
       "colour": "#e0aaff",
-      "start": 0,
-      "end": 4.1924,
-      "pitch": 0,
-      "volume": 0.2242,
+      "volume": 0.7079,
       "choke": "melody",
-      "role": "melody"
+      "role": "melody",
+      "phrase": {
+        "set": "lead",
+        "events": [
+          [
+            0,
+            74,
+            0.7
+          ],
+          [
+            0.5,
+            72,
+            0.55
+          ],
+          [
+            1,
+            69,
+            0.6
+          ],
+          [
+            2,
+            72,
+            0.6
+          ],
+          [
+            2.75,
+            67,
+            0.55
+          ],
+          [
+            3.25,
+            65,
+            0.6,
+            1.5
+          ]
+        ],
+        "holdBeats": 1.5,
+        "release": 0.8,
+        "vel": 0.6
+      }
     }
-  ]
+  ],
+  "sets": {
+    "keys": {
+      "name": "Marimba",
+      "icon": "marimba",
+      "scale": "F major pentatonic",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "F3",
+          "note": 53,
+          "file": "keys/keys-01-f3.wav",
+          "colour": "#259d75",
+          "start": 0,
+          "end": 2.2887,
+          "volume": 0.3425
+        },
+        {
+          "pad": 2,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/keys-02-g3.wav",
+          "colour": "#27a67b",
+          "start": 0,
+          "end": 2.2787,
+          "volume": 0.3425
+        },
+        {
+          "pad": 3,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/keys-03-a3.wav",
+          "colour": "#29af82",
+          "start": 0,
+          "end": 2.2668,
+          "volume": 0.3425
+        },
+        {
+          "pad": 4,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/keys-04-c4.wav",
+          "colour": "#2bb789",
+          "start": 0,
+          "end": 2.2312,
+          "volume": 0.3425
+        },
+        {
+          "pad": 5,
+          "name": "D4",
+          "note": 62,
+          "file": "keys/keys-05-d4.wav",
+          "colour": "#2dc08f",
+          "start": 0,
+          "end": 2.2073,
+          "volume": 0.3425
+        },
+        {
+          "pad": 6,
+          "name": "F4",
+          "note": 65,
+          "file": "keys/keys-06-f4.wav",
+          "colour": "#2fc996",
+          "start": 0,
+          "end": 2.2037,
+          "volume": 0.3425
+        },
+        {
+          "pad": 7,
+          "name": "G4",
+          "note": 67,
+          "file": "keys/keys-07-g4.wav",
+          "colour": "#34cf9b",
+          "start": 0,
+          "end": 2.1674,
+          "volume": 0.3425
+        },
+        {
+          "pad": 8,
+          "name": "A4",
+          "note": 69,
+          "file": "keys/keys-08-a4.wav",
+          "colour": "#3dd1a0",
+          "start": 0,
+          "end": 2.1003,
+          "volume": 0.3425
+        },
+        {
+          "pad": 9,
+          "name": "C5",
+          "note": 72,
+          "file": "keys/keys-09-c5.wav",
+          "colour": "#45d3a4",
+          "start": 0,
+          "end": 2.0166,
+          "volume": 0.3425
+        },
+        {
+          "pad": 10,
+          "name": "D5",
+          "note": 74,
+          "file": "keys/keys-10-d5.wav",
+          "colour": "#4ed6a8",
+          "start": 0,
+          "end": 1.9433,
+          "volume": 0.3425
+        },
+        {
+          "pad": 11,
+          "name": "F5",
+          "note": 77,
+          "file": "keys/keys-11-f5.wav",
+          "colour": "#57d8ad",
+          "start": 0,
+          "end": 1.4052,
+          "volume": 0.3425
+        },
+        {
+          "pad": 12,
+          "name": "G5",
+          "note": 79,
+          "file": "keys/keys-12-g5.wav",
+          "colour": "#60dab1",
+          "start": 0,
+          "end": 1.2574,
+          "volume": 0.3425
+        },
+        {
+          "pad": 13,
+          "name": "A5",
+          "note": 81,
+          "file": "keys/keys-13-a5.wav",
+          "colour": "#69dcb5",
+          "start": 0,
+          "end": 1.1256,
+          "volume": 0.3425
+        },
+        {
+          "pad": 14,
+          "name": "C6",
+          "note": 84,
+          "file": "keys/keys-14-c6.wav",
+          "colour": "#71deba",
+          "start": 0,
+          "end": 1.2406,
+          "volume": 0.3425
+        },
+        {
+          "pad": 15,
+          "name": "D6",
+          "note": 86,
+          "file": "keys/keys-15-d6.wav",
+          "colour": "#7ae0be",
+          "start": 0,
+          "end": 1.1107,
+          "volume": 0.3425
+        },
+        {
+          "pad": 16,
+          "name": "F6",
+          "note": 89,
+          "file": "keys/keys-16-f6.wav",
+          "colour": "#83e2c2",
+          "start": 0,
+          "end": 1.3573,
+          "volume": 0.3425
+        }
+      ]
+    },
+    "bass": {
+      "name": "Low marimba",
+      "icon": "bass",
+      "scale": "F major pentatonic",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "F2",
+          "note": 41,
+          "file": "keys/bass-01-f2.wav",
+          "colour": "#25439d",
+          "start": 0,
+          "end": 2.259,
+          "volume": 0.4126
+        },
+        {
+          "pad": 2,
+          "name": "G2",
+          "note": 43,
+          "file": "keys/bass-02-g2.wav",
+          "colour": "#2747a6",
+          "start": 0,
+          "end": 2.2441,
+          "volume": 0.4126
+        },
+        {
+          "pad": 3,
+          "name": "A2",
+          "note": 45,
+          "file": "keys/bass-03-a2.wav",
+          "colour": "#294aaf",
+          "start": 0,
+          "end": 2.2628,
+          "volume": 0.4126
+        },
+        {
+          "pad": 4,
+          "name": "C3",
+          "note": 48,
+          "file": "keys/bass-04-c3.wav",
+          "colour": "#2b4eb7",
+          "start": 0,
+          "end": 2.253,
+          "volume": 0.4126
+        },
+        {
+          "pad": 5,
+          "name": "D3",
+          "note": 50,
+          "file": "keys/bass-05-d3.wav",
+          "colour": "#2d52c0",
+          "start": 0,
+          "end": 2.2424,
+          "volume": 0.4126
+        },
+        {
+          "pad": 6,
+          "name": "F3",
+          "note": 53,
+          "file": "keys/bass-06-f3.wav",
+          "colour": "#2f56c9",
+          "start": 0,
+          "end": 2.2509,
+          "volume": 0.4126
+        },
+        {
+          "pad": 7,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/bass-07-g3.wav",
+          "colour": "#345bcf",
+          "start": 0,
+          "end": 2.2345,
+          "volume": 0.4126
+        },
+        {
+          "pad": 8,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/bass-08-a3.wav",
+          "colour": "#3d62d1",
+          "start": 0,
+          "end": 2.2182,
+          "volume": 0.4126
+        },
+        {
+          "pad": 9,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/bass-09-c4.wav",
+          "colour": "#4569d3",
+          "start": 0,
+          "end": 2.2329,
+          "volume": 0.4126
+        },
+        {
+          "pad": 10,
+          "name": "D4",
+          "note": 62,
+          "file": "keys/bass-10-d4.wav",
+          "colour": "#4e70d6",
+          "start": 0,
+          "end": 2.2088,
+          "volume": 0.4126
+        },
+        {
+          "pad": 11,
+          "name": "F4",
+          "note": 65,
+          "file": "keys/bass-11-f4.wav",
+          "colour": "#5777d8",
+          "start": 0,
+          "end": 2.1819,
+          "volume": 0.4126
+        },
+        {
+          "pad": 12,
+          "name": "G4",
+          "note": 67,
+          "file": "keys/bass-12-g4.wav",
+          "colour": "#607eda",
+          "start": 0,
+          "end": 2.142,
+          "volume": 0.4126
+        },
+        {
+          "pad": 13,
+          "name": "A4",
+          "note": 69,
+          "file": "keys/bass-13-a4.wav",
+          "colour": "#6985dc",
+          "start": 0,
+          "end": 2.0299,
+          "volume": 0.4126
+        },
+        {
+          "pad": 14,
+          "name": "C5",
+          "note": 72,
+          "file": "keys/bass-14-c5.wav",
+          "colour": "#718dde",
+          "start": 0,
+          "end": 1.9129,
+          "volume": 0.4126
+        },
+        {
+          "pad": 15,
+          "name": "D5",
+          "note": 74,
+          "file": "keys/bass-15-d5.wav",
+          "colour": "#7a94e0",
+          "start": 0,
+          "end": 1.7829,
+          "volume": 0.4126
+        },
+        {
+          "pad": 16,
+          "name": "F5",
+          "note": 77,
+          "file": "keys/bass-16-f5.wav",
+          "colour": "#839be2",
+          "start": 0,
+          "end": 1.3867,
+          "volume": 0.4126
+        }
+      ]
+    },
+    "lead": {
+      "name": "Vibes",
+      "icon": "lead",
+      "scale": "F major pentatonic",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "F3",
+          "note": 53,
+          "file": "keys/lead-01-f3.wav",
+          "colour": "#75259d",
+          "start": 0,
+          "end": 2.6034,
+          "volume": 0.2112
+        },
+        {
+          "pad": 2,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/lead-02-g3.wav",
+          "colour": "#7b27a6",
+          "start": 0,
+          "end": 2.5898,
+          "volume": 0.2112
+        },
+        {
+          "pad": 3,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/lead-03-a3.wav",
+          "colour": "#8229af",
+          "start": 0,
+          "end": 2.884,
+          "volume": 0.2112
+        },
+        {
+          "pad": 4,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/lead-04-c4.wav",
+          "colour": "#892bb7",
+          "start": 0,
+          "end": 2.9851,
+          "volume": 0.2112
+        },
+        {
+          "pad": 5,
+          "name": "D4",
+          "note": 62,
+          "file": "keys/lead-05-d4.wav",
+          "colour": "#8f2dc0",
+          "start": 0,
+          "end": 2.9759,
+          "volume": 0.2112
+        },
+        {
+          "pad": 6,
+          "name": "F4",
+          "note": 65,
+          "file": "keys/lead-06-f4.wav",
+          "colour": "#962fc9",
+          "start": 0,
+          "end": 2.9871,
+          "volume": 0.2112
+        },
+        {
+          "pad": 7,
+          "name": "G4",
+          "note": 67,
+          "file": "keys/lead-07-g4.wav",
+          "colour": "#9b34cf",
+          "start": 0,
+          "end": 2.9957,
+          "volume": 0.2112
+        },
+        {
+          "pad": 8,
+          "name": "A4",
+          "note": 69,
+          "file": "keys/lead-08-a4.wav",
+          "colour": "#a03dd1",
+          "start": 0,
+          "end": 2.9925,
+          "volume": 0.2112
+        },
+        {
+          "pad": 9,
+          "name": "C5",
+          "note": 72,
+          "file": "keys/lead-09-c5.wav",
+          "colour": "#a445d3",
+          "start": 0,
+          "end": 2.9793,
+          "volume": 0.2112
+        },
+        {
+          "pad": 10,
+          "name": "D5",
+          "note": 74,
+          "file": "keys/lead-10-d5.wav",
+          "colour": "#a84ed6",
+          "start": 0,
+          "end": 2.9734,
+          "volume": 0.2112
+        },
+        {
+          "pad": 11,
+          "name": "F5",
+          "note": 77,
+          "file": "keys/lead-11-f5.wav",
+          "colour": "#ad57d8",
+          "start": 0,
+          "end": 2.9647,
+          "volume": 0.2112
+        },
+        {
+          "pad": 12,
+          "name": "G5",
+          "note": 79,
+          "file": "keys/lead-12-g5.wav",
+          "colour": "#b160da",
+          "start": 0,
+          "end": 2.9542,
+          "volume": 0.2112
+        },
+        {
+          "pad": 13,
+          "name": "A5",
+          "note": 81,
+          "file": "keys/lead-13-a5.wav",
+          "colour": "#b569dc",
+          "start": 0,
+          "end": 2.9647,
+          "volume": 0.2112
+        },
+        {
+          "pad": 14,
+          "name": "C6",
+          "note": 84,
+          "file": "keys/lead-14-c6.wav",
+          "colour": "#ba71de",
+          "start": 0,
+          "end": 2.833,
+          "volume": 0.2112
+        },
+        {
+          "pad": 15,
+          "name": "D6",
+          "note": 86,
+          "file": "keys/lead-15-d6.wav",
+          "colour": "#be7ae0",
+          "start": 0,
+          "end": 2.7865,
+          "volume": 0.2112
+        },
+        {
+          "pad": 16,
+          "name": "F6",
+          "note": 89,
+          "file": "keys/lead-16-f6.wav",
+          "colour": "#c283e2",
+          "start": 0,
+          "end": 2.8679,
+          "volume": 0.2112
+        }
+      ]
+    }
+  }
 }

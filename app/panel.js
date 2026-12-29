@@ -139,6 +139,26 @@ export class Panel {
     this.dirty = true;
   }
 
+  /** A live phrase has no audio: show its notes as blocks (time across, pitch up). */
+  drawPhrase(g, w, h, s) {
+    const ev = s.phrase.events || [];
+    if (!ev.length) return;
+    const hold = s.phrase.holdBeats || 1;
+    const end = Math.max(...ev.map(e => e[0] + (e[3] ?? hold)));
+    const lo = Math.min(...ev.map(e => e[1])), hi = Math.max(...ev.map(e => e[1]));
+    const span = Math.max(1, end), rows = Math.max(1, hi - lo);
+    const pad = 6, bh = Math.max(6, (h - pad * 2) / (rows + 2));
+    g.fillStyle = s.colour || '#7bd389';
+    for (const [b, note, vel = 0.7, len = hold] of ev) {
+      const x = pad + b / span * (w - pad * 2);
+      const bw = Math.max(6, len / span * (w - pad * 2) - 3);
+      const y = h - pad - bh - (note - lo) / rows * (h - pad * 2 - bh);
+      g.globalAlpha = 0.55 + 0.45 * vel;
+      g.beginPath(); g.roundRect(x, y, bw, bh, bh / 2); g.fill();
+    }
+    g.globalAlpha = 1;
+  }
+
   /** Flash a dial when its knob is turned on the pad. */
   poke(k) {
     const d = this.dials[k];
@@ -159,6 +179,7 @@ export class Panel {
     g.setTransform(dpr, 0, 0, dpr, 0, 0);
     g.clearRect(0, 0, w, h);
     const s = this.state, buf = s.buffer;
+    if (!buf && s.phrase) { this.drawPhrase(g, w, h, s); return; }
     if (!buf) return;
     const pk = this.peaksFor(buf, Math.round(w));
     const x0 = s.start / buf.duration * w, x1 = s.end / buf.duration * w;

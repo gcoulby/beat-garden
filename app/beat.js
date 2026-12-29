@@ -11,13 +11,16 @@ const UNDO_MAX = 30;
 export function stepsFromTracks(def, spb) {
   const bars = def.bars || 1;
   const steps = [...Array(bars * spb)].map(() => []);
-  for (const [pad, str] of Object.entries(def.tracks || {})) {
+  for (const [key, str] of Object.entries(def.tracks || {})) {
+    // "5" is pad 5 of the home bank; "bass:5" is pad 5 of the bass keys set; "1:5" pad 5 of bank +1.
+    const [where, padNo] = key.includes(':') ? key.split(':') : [null, key];
+    const pad = +padNo, bank = where == null ? 0 : (isNaN(+where) ? where : +where);
     const parts = str.trim().split(/\s+/);
     parts.forEach((b, bi) => {
       if (b.length !== spb) console.warn(`pad ${pad}: bar ${bi + 1} has ${b.length} steps`);
       for (let s = 0; s < spb; s++) {
         const v = VEL[b[s]];
-        if (v && bi < bars) steps[bi * spb + s].push({ pad: +pad - 1, vel: v, nudge: 0 });
+        if (v && bi < bars) steps[bi * spb + s].push({ pad: pad - 1, vel: v, nudge: 0, ...(bank ? { bank } : {}) });
       }
     });
   }

@@ -7,6 +7,9 @@ const LOOKAHEAD = 0.15;   // seconds scheduled ahead
 const TICK_MS = 20;
 const LOG_STEPS = 64;
 
+/** Mute id for pad i (0-based) of a bank (number, 0 = home) or keys set ("bass"). Home: 1-16. */
+export const muteKey = (b, i) => (typeof b === 'string' ? `${b}:${i + 1}` : (b || 0) * 16 + i + 1);
+
 export class Sequencer {
   constructor(engine, { getKit, onHits, onBar }) {
     this.engine = engine;
@@ -102,7 +105,7 @@ export class Sequencer {
   fire(h, t, out) {
     if (h.skip) { h.skip = false; return; }               // just recorded: she already heard it live
     const b = h.bank || 0;
-    if (this.muted.has(b * 16 + h.pad + 1)) return;
+    if (this.muted.has(muteKey(b, h.pad))) return;
     out.voices.push(this.engine.play(this.getKit(b), h.pad, t, h.vel));
     out.pads.push(h.pad); out.vels.push(h.vel); out.banks.push(b);
   }

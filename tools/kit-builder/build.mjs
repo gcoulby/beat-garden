@@ -240,6 +240,19 @@ async function renderPad(pad, recipe) {
   return { audio: out, credits, notes };
 }
 
+/** count notes of a scale (semitone offsets from the root) upwards from `low`. */
+function scaleNotes(low, scale, count) {
+  const out = [];
+  for (let oct = 0; out.length < count; oct++) for (const s of scale) { const n = low + oct * 12 + s; if (out.length < count) out.push(n); }
+  return out;
+}
+/** A colour ramp for a keys set: darker low notes, lighter high ones. */
+function setColour(hue, k) {
+  const l = 0.38 + 0.32 * (k / 15), s = 0.62;
+  const f = n => { const kk = (n + hue / 30) % 12, a = s * Math.min(l, 1 - l); return Math.round(255 * (l - a * Math.max(-1, Math.min(kk - 3, 9 - kk, 1)))).toString(16).padStart(2, '0'); };
+  return `#${f(0)}${f(8)}${f(4)}`;
+}
+
 const NOTE_NAMES = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'];
 const midiName = n => NOTE_NAMES[n % 12] + (Math.floor(n / 12) - 1);
 
@@ -255,8 +268,19 @@ async function buildCharacter(recipe, ch, baseDir) {
   log(`\n== ${ch.id}: ${ch.name}`);
   const pads = [], sources = [];
   const gains = [];
+  const live = [];
   for (const pad of ch.pads) {
     const t0 = Date.now();
+    if (pad.render.type === 'live-phrase') {
+      // Played note by note from a keys set by the app, at whatever tempo is playing.
+      const r = pad.render;
+      live.push(pad);
+      pads.push({ pad: pad.pad, name: pad.name, colour: pad.colour, volume: +D.dbToGain(pad.mixDb || 0).toFixed(4), ...(pad.choke ? { choke: pad.choke } : {}), role: pad.role,
+        phrase: { set: r.set, events: r.events, holdBeats: r.holdBeats ?? 1, release: r.release ?? 0.4, vel: r.vel ?? 0.7 } });
+      sources.push({ pad: pad.pad, name: pad.name, made_by: 'kit-builder', processing: `phrase played live from the "${r.set}" keys set`, sources: [] });
+      log(`  pad ${String(pad.pad).padStart(2)} ${pad.name.padEnd(14)} live phrase from ${r.set}`);
+      continue;
+    }
     const { audio, credits, notes } = await renderPad(pad, recipe);
     const file = `${String(pad.pad).padStart(2, '0')}-${pad.name.toLowerCase().replace(/[^\w]+/g, '-')}.wav`;
     fs.writeFileSync(path.join(dir, file), D.writeWav16(audio));
@@ -267,13 +291,40 @@ async function buildCharacter(recipe, ch, baseDir) {
     log(`  pad ${String(pad.pad).padStart(2)} ${pad.name.padEnd(14)} ${D.dur(audio).toFixed(2)} s  ${an.lufs.toFixed(1)} LUFS  ${((Date.now() - t0) / 1000).toFixed(1)} s`);
   }
   const gMax = Math.max(...gains);
-  pads.forEach((p, i) => { p.volume = +(gains[i] / gMax).toFixed(4); });
+  let gi = 0;
+  pads.forEach(p => { if (!p.phrase) p.volume = +(gains[gi++] / gMax).toFixed(4); });
   const kit = { name: ch.name, key: recipe.key, bpm: recipe.bpm, makeup_db: +(20 * Math.log10(gMax)).toFixed(2), pads };
+  // Keys sets: 16 notes of a scale, one sound across the pads (keys mode, and live phrases).
+  if (ch.sets) {
+    kit.sets = {};
+    fs.mkdirSync(path.join(dir, 'keys'), { recursive: true });
+    for (const [slot, set] of Object.entries(ch.sets)) {
+      // Notes past the instrument's comfortable top (maxNote) drop an octave rather than being stretched.
+      const notes = scaleNotes(set.low, recipe.scale || [0, 2, 4, 7, 9], 16).map(n => (set.maxNote && n > set.maxNote ? n - 12 : n));
+      const setPads = [], lufs = [];
+      log(`  set ${slot}: ${set.name} (${set.inst}) ${midiName(notes[0])}–${midiName(notes[15])}`);
+      for (let k = 0; k < 16; k++) {
+        const render = { type: 'note', inst: set.inst, note: notes[k], vel: set.vel ?? 0.6, hold: set.hold ?? 1.6, release: set.release ?? 0.5, stereo: false, lowpass: set.lowpass, highpass: set.highpass };
+        const { audio, credits, notes: how } = await renderPad({ pad: k + 1, render }, recipe);
+        const file = `keys/${slot}-${String(k + 1).padStart(2, '0')}-${midiName(notes[k]).replace('#', 's').toLowerCase()}.wav`;
+        fs.writeFileSync(path.join(dir, file), D.writeWav16(audio));
+        lufs.push(analyse(asBuffer(audio)).lufs);
+        setPads.push({ pad: k + 1, name: midiName(notes[k]), note: notes[k], file, colour: setColour(set.hue ?? 200, k), start: 0, end: +D.dur(audio).toFixed(4) });
+        sources.push({ set: slot, pad: k + 1, file, name: midiName(notes[k]), made_by: 'kit-builder from the sources listed', processing: how.join('; ') + '; peak-normalised to -1 dBFS; 48 kHz 16-bit mono', sources: credits });
+      }
+      // One level for the whole set, so a tune stays even from pad to pad.
+      const median = [...lufs].sort((a, b) => a - b)[8];
+      const vol = +(matchGain(median) * D.dbToGain(set.mixDb || 0) / gMax).toFixed(4);
+      setPads.forEach(p => { p.volume = vol; });
+      kit.sets[slot] = { name: set.name, icon: set.icon, scale: recipe.scaleName || 'pentatonic', pads: setPads };
+    }
+  }
+  for (const p of live) if (!kit.sets?.[p.render.set]) throw new Error(`pad ${p.pad}: live phrase needs keys set "${p.render.set}"`);
   fs.writeFileSync(path.join(dir, 'kit.json'), JSON.stringify(kit, null, 2) + '\n');
   fs.writeFileSync(path.join(dir, 'sources.json'), JSON.stringify(sources, null, 2) + '\n');
   const lines = [`# ${ch.name}: sources and licences`, '', 'Every source below is CC0. Pads were rendered by tools/kit-builder from these files.', ''];
   for (const s of sources) {
-    lines.push(`- **Pad ${s.pad} ${s.name}**: ${s.processing}`);
+    lines.push(s.set ? `- **Keys "${s.set}" ${s.pad} ${s.name}**: ${s.processing}` : `- **Pad ${s.pad} ${s.name}**: ${s.processing}`);
     for (const c of s.sources) lines.push(`  - ${c.title} by ${c.author} (${c.url}): ${c.licence}, ${c.quality}. ${c.licence_check}`);
   }
   fs.writeFileSync(path.join(dir, 'CREDITS.md'), lines.join('\n') + '\n');
