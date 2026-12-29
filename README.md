@@ -22,7 +22,9 @@ Then open, in Chrome or Edge:
 
 - `lib/`: shared modules: SK12 MIDI input with duplicate filtering, audio decode and WAV/AIFF, loudness, zip, IndexedDB.
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
-- `scenes/frog-pond/`: `scene.json`, the characters (built kits), and projects (the demo beats).
+- `scenes/index.json`: the scenes, in order.
+- `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads). `app/pond.js` and `app/shop.js` draw each scene.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -42,34 +44,69 @@ Then open, in Chrome or Edge:
 | Play / stop | orange button | Space | transport CC 27 (a guess, to be checked) |
 | Sequence A–D (changes at the end of the bar) | tadpoles | `5 6 7 8` | in seq mode, pads 1–4 |
 | Mode: play → mute → seq | round button | `M`, Esc for play | – |
-| Character | top-right pictures | ← → | `<` `>` |
+| Sound (kit + its beat, changes at the end of the bar) | numbers top right | ← → | `<` `>` |
 | Sample: hold, hit a pad, make a noise, let go | mic button, then tap a pad, tap again to stop | hold Shift + pad key | hold transport CC 29 (a guess) + pad |
 | Replace a pad's sound | drop an audio file on a lily pad | – | – |
 | Record into the sequence (overdub) | red record button | Enter | transport CC 28 |
 | Pad bank | dots on the right | `-` / `=` | Shift+15 / Shift+16, then hit a pad (the screen follows) |
-| Demo project | top-left pictures | – | – |
+| Grown-up settings | hold the scene picture (top left) 1.5 s | – | – |
 | Keys mode: off → keys → bass → lead | piano button | `K` | – (home bank only) |
 
-### Projects
+### Scenes and sounds (as on h1: presets and algorithms)
 
-Four demo beats ship in the frog pond. Each picks its character and tempo when chosen, keeps playing if the beat was playing, and keeps her own copy of any changes:
+A **scene** is the world and its look (the frog pond, top left). A **sound** is a kit plus its own beat, A to D (the numbers, top right). Picking a sound while the beat plays waits for the end of the bar (the number pulses), then the new kit and beat start together. Each sound keeps her own copy of its beat, edits, tempo and swing.
 
-| Picture | Project | Character | BPM |
+| Sound | Kit | Beat | BPM |
 |---|---|---|---|
-| moon | Pond at night | lo-fi | 80 |
-| rain | Rainy day | lo-fi | 72 |
-| record | Boom bap | boom bap | 90 |
-| sun | Sunny pond | marimba | 100 |
+| 1 | lo-fi | Pond at night | 80 |
+| 2 | lo-fi (same samples, its own pads and edits) | Rainy day | 72 |
+| 3 | boom bap | Boom bap | 90 |
+| 4 | marimba | Sunny pond | 100 |
+
+**Cat's record shop** (key A minor / C major pentatonic). Sixteen record sleeves stand in four crates. A hit pops the sleeve and slides its record out. The shop cat hops over and paws it, and kittens join when several pads play at once. Rain runs down the window, the turntable spins while the beat plays, and the string lights pulse on the beat. Left alone, the cat blinks, yawns, washes or meows quietly, never while music plays.
+
+| Sound | Drums | Chords | Bass | Lead (keys mode) | BPM |
+|---|---|---|---|---|---|
+| 1 Crate digger | Virtuosity Drums, lo-fi mic | Osiris piano | Sneakybass | alto sax (Weresax) | 90 |
+| 2 Soul shop | Big Rusty Drums | guitar (Emilyguitar) | Sneakybass, plucked | guitar | 96 |
+| 3 Rainy window | Big Rusty brushes, rain | Osiris piano, soft | Sneakybass | vibes | 74 |
+| 4 Meow mix (the extra) | Virtuosity lo-fi, mews and a purr | guitar | Sneakybass | five tuned meows | 88 |
+
+All sounds are CC0. Each kit's `CREDITS.md` lists every source file and how its licence was checked. Build them with `node tools/kit-builder/build.mjs scenes/record-shop/recipe.mjs`. The beats come from a small composing script; their notes are all in the scale.
+
+Tap a scene picture (top left) to change scene. The beat keeps playing in the new scene, with that scene's last sound and its own beat. Each scene remembers its sound and her edits, and her pad banks belong to the scene. The other scenes load in the background after start, so changing is quick. `<` `>` change the sound, not the scene.
+
+Downloaded kits are added after a scene's own sounds (5, 6, …). A kit with no `scene` in `kits.json` appears in every scene.
+
+### Grown-up settings
+
+Hold a scene picture for 1.5 s (a ring fills). It has three parts:
+
+- **Backup**: saves everything she has made (own sounds, trims, beats, tempos, chosen sound) as one zip. **Restore** replaces it all from such a file, after asking first. Downloaded kits are not in the backup; download them again.
+- **Storage**: asks the browser to keep her stuff (persistent storage) and shows how much space it uses.
+- **Download kits**: enter the address of a `kits.json` and press Check. Then download, update (when `version` goes up) or remove each kit. Kits are kept in IndexedDB `pad-sampler-kits`, and her edits stay apart in `pad-sampler-mine`. Updating or removing a kit never touches them, and they come back if a removed kit is downloaded again.
+
+The `kits.json` format (each `url` is relative to the list; `scene` and `colour` are optional):
+
+```json
+{ "kits": [{ "id": "night-keys", "name": "Night keys", "version": 1, "url": "night-keys.zip", "scene": "frog-pond", "colour": "#b48cff" }] }
+```
+
+Make a kit zip from a built kit folder, optionally with its beat:
+
+    node tools/kit-builder/pack.mjs scenes/frog-pond/characters/boombap out/boombap.zip scenes/frog-pond/projects/boom-bap.json
+
+Host the zips and `kits.json` in our GitHub repo (GitHub Pages or raw.githubusercontent.com both send CORS headers). `tools/serve.py` also sends CORS headers, for trying a list locally.
 
 ### Keys mode
 
-The piano button turns all 16 pads into one sound in F major pentatonic, with pad 1 lowest. It cycles keys, bass, lead and back to the kit. Each character has its own three sets, for example the boom bap character has upright piano, upright bass and tenor sax. Beats can use keys notes too: the new demos play their bass lines from the bass set. Pads 15 and 16 in each kit are live phrases: short melodies played from the lead set that follow the tempo. The panel shows them as note blocks instead of a waveform.
+The piano button turns all 16 pads into one sound in F major pentatonic, with pad 1 lowest. It cycles keys, bass, lead and back to the kit. Each kit has its own three sets, for example the boom bap kit has upright piano, upright bass and tenor sax. Beats can use keys notes too: the new demos play their bass lines from the bass set. Pads 15 and 16 in each kit are live phrases: short melodies played from the lead set that follow the tempo. The panel shows them as note blocks instead of a waveform.
 
-Each character kit is 12–15 MB. The boom bap drums are provisional Freesound CC0 picks; alternates are listed in a comment in `scenes/frog-pond/recipe.mjs`.
+Each kit is 12–15 MB. The boom bap drums are provisional Freesound CC0 picks; alternates are listed in a comment in `scenes/frog-pond/recipe.mjs`.
 
 ### Pad banks
 
-The home bank (middle dot) holds the character's kit. The three banks above and three below start empty: ghost lily pads with a little mic. They're for her own sounds (sampled with the mic or dropped files) and are shared by all characters in the scene. Hits from any bank can be recorded into sequences and play back from there, whatever bank is on screen. A dot with a heart is a bank holding her sounds.
+The home bank (middle dot) holds the character's kit. The three banks above and three below start empty: ghost lily pads with a little mic. They're for her own sounds (sampled with the mic or dropped files) and are shared by all sounds in the scene. Hits from any bank can be recorded into sequences and play back from there, whatever bank is on screen. A dot with a heart is a bank holding her sounds.
 
 ### Recording
 
@@ -92,7 +129,7 @@ The panel on the left matches the SK12: two knobs across, four high, knob 1 bott
 | 7 | volume of the selected pad, −24 to +6 dB |
 | 8 | filter of the selected pad: left darker (low-pass), right thinner (high-pass) |
 
-Yellow dials (1, 2) affect the whole beat. Pad-coloured dials affect the selected pad, which is the last one played. Character is on `<` `>` and the top-right pictures.
+Yellow dials (1, 2) affect the whole beat. Pad-coloured dials affect the selected pad, which is the last one played. The sound is on `<` `>` and the numbers top right.
 
 - Mouse: drag a dial up or down (the cursor hides and keeps turning past the screen edge; Esc gets it back), or scroll. Double-click a dial to put that setting back.
 - When the beat is stopped, turning a pad knob plays the pad so she hears the change.

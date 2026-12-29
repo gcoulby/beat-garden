@@ -2,16 +2,18 @@
 import { Engine } from './engine.js';
 import { Sequencer, muteKey } from './sequencer.js';
 import { Pond } from './pond.js';
+import { SceneView } from './scene-view.js';
+import { Shop } from './shop.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
 import { Beat } from './beat.js';
 import { Mic, autoSettings } from './mic.js';
 import { ICONS } from './icons.js';
+import { longPress, openSettings, addDownloadedSounds } from './settings.js';
 import { connectSK12, Encoders, BANK_MIN, BANK_MAX } from '../lib/sk12-midi.js';
 import { decodeAudio, encodeWav, AUDIO_EXT } from '../lib/audio-file.js';
 
 const $ = s => document.querySelector(s);
-const SCENE = 'scenes/frog-pond/';
 const TEMPO_MIN = 50, TEMPO_MAX = 140, SWING_MIN = 0.5, SWING_MAX = 0.75;
 
 // The SK12's 8 knobs, two across and four high, knob 1 bottom left. Each always does the same thing.
@@ -28,9 +30,12 @@ const PAD_KNOBS = new Set(['pitch', 'echo', 'start', 'end', 'level', 'filter']);
 const K = Object.fromEntries(KNOBS.map((k, i) => [k.id, i]));
 
 const engine = new Engine();
-const pond = new Pond($('#pond'), { onCroak: () => croak && engine.playBuffer(croak, 0.12) });
 const mic = new Mic(engine.ctx);
-let scene, project, projects = [], projIndex = 0, edits, beat, kits = [], charIndex = 0, croak = null, ready = false, wantStart = false;
+let scene, project, projects = [], edits, beat, pendingChar = null, kits = [], charIndex = 0, idleSfx = null, ready = false, wantStart = false;
+// Scenes (h1's presets): each has its own picture. The view is swapped when the scene changes.
+const VIEWS = { 'frog-pond': Pond, 'record-shop': Shop };
+let view = new SceneView($('#pond')), sceneInfo = [], switching = null;   // an empty view until the first scene loads
+const sceneCache = new Map();
 let mode = 'play', sel = 0, bpm = 80, swing = 0.5;
 const visualQueue = [];
 const liveQueue = [];
@@ -39,7 +44,7 @@ const started = () => $('#start').classList.contains('gone');
 // What the pads play ("view"): the home bank (0, the character's kit), one of the SK12's other banks
 // (−3…+3, spaces for her own sounds, shared by all characters), or in keys mode a keys set of the
 // character ("keys", "bass", "lead": one sound across the 16 pads, F major pentatonic).
-const bankKits = {};
+let bankKits = {};
 let bank = 0, keysSlot = null;
 const kitFor = b => (typeof b === 'string' ? kits[charIndex]?.setKits?.[b] : b ? bankKits[b] : kits[charIndex]);
 const kit = () => kitFor(bank);
@@ -60,28 +65,88 @@ const seq = new Sequencer(engine, {
 
 // ------------------------------------------------------------------ loading
 async function load() {
-  scene = await (await fetch(SCENE + 'scene.json')).json();
-  projects = await Promise.all(scene.projects.map(async u => (await fetch(SCENE + u)).json()));
-  projIndex = Math.max(0, projects.findIndex(p => p.name === localStorage.getItem('pond-project')));
-  edits = new Edits(engine, scene.id);
-  const saved = localStorage.getItem('pond-character');
-  const startChar = scene.characters.findIndex(c => c.id === (saved || projects[projIndex].character));
-  charIndex = Math.max(0, startChar);
-  buildCharacterButtons();
-  buildProjectButtons();
-  kits = await Promise.all(scene.characters.map(c => engine.loadKit(SCENE + c.kit)));
-  await Promise.all(kits.map((k, i) => edits.attach(k, scene.characters[i].id)));
-  await Promise.all(kits.flatMap((k, i) => Object.entries(k.setKits).map(([slot, sk]) => edits.attach(sk, `${scene.characters[i].id}/${slot}`))));
-  await loadProject(projIndex, { keepCharacter: true });
-  for (let b = BANK_MIN; b <= BANK_MAX; b++) if (b) bankKits[b] = emptyBank(b);
-  await Promise.all(Object.entries(bankKits).map(([b, k]) => edits.attach(k, `bank${b}`)));
-  buildBankDots();
-  croak = await engine.loadBuffer(SCENE + scene.sfx.croak).catch(() => null);
-  setCharacter(charIndex);
-  setSelected(0);
+  const ids = (await (await fetch('scenes/index.json')).json()).scenes;
+  sceneInfo = await Promise.all(ids.map(async id => { const j = await (await fetch(`scenes/${id}/scene.json`)).json(); return { id, name: j.name, icon: j.icon }; }));
+  const want = localStorage.getItem('pad-scene');
+  buildSceneButtons();
+  await activateScene(await loadScene(ids.includes(want) ? want : ids[0]));
   ready = true;
   $('#startBtn').classList.remove('loading');
   if (wantStart) begin();
+  // Get the other scenes ready in the background, so changing scene is one quick press.
+  setTimeout(() => { for (const { id } of sceneInfo) loadScene(id).catch(e => console.warn('scene', id, e)); }, 2500);
+}
+
+/** Everything a scene needs, loaded and decoded once: its sounds (kits + beats), her edits, her banks. */
+function loadScene(id) {
+  if (!sceneCache.has(id)) sceneCache.set(id, (async () => {
+    const dir = `scenes/${id}/`;
+    const sc = await (await fetch(dir + 'scene.json')).json();
+    await addDownloadedSounds(sc, engine);
+    const projs = await Promise.all(sc.characters.map(c => c.projectData || fetch(dir + c.project).then(r => r.json())));
+    const ed = new Edits(engine, sc.id);
+    // Sounds that share a kit file share its decoded audio, but each keeps its own pads and edits.
+    const loaded = new Map();
+    const ks = await Promise.all(sc.characters.map(async c => {
+      if (c.kitData) return c.kitData();
+      if (!loaded.has(c.kit)) loaded.set(c.kit, engine.loadKit(dir + c.kit));
+      return cloneKit(await loaded.get(c.kit));
+    }));
+    await Promise.all(ks.map((k, i) => ed.attach(k, sc.characters[i].id)));
+    await Promise.all(ks.flatMap((k, i) => Object.entries(k.setKits).map(([slot, sk]) => ed.attach(sk, `${sc.characters[i].id}/${slot}`))));
+    const banks = {};
+    for (let b = BANK_MIN; b <= BANK_MAX; b++) if (b) banks[b] = emptyBank(b);
+    await Promise.all(Object.entries(banks).map(([b, k]) => ed.attach(k, `bank${b}`)));
+    const sfx = Object.values(sc.sfx || {})[0];
+    return { scene: sc, projects: projs, edits: ed, kits: ks, bankKits: banks, sfx: sfx ? await engine.loadBuffer(dir + sfx).catch(() => null) : null };
+  })().catch(e => { sceneCache.delete(id); throw e; }));
+  return sceneCache.get(id);
+}
+
+const soundKey = id => `pad-sound:${id}`;
+/** Make a loaded scene the one on screen. If the beat was playing, it carries on in the new scene. */
+async function activateScene(e) {
+  const wasPlaying = seq.playing;
+  if (seq.playing) setPlaying(false);
+  if (sampling) cancelSampling();
+  ({ scene, projects, edits, kits, bankKits } = e);
+  idleSfx = e.sfx;
+  const old = view;
+  view = new VIEWS[scene.id]($('#pond'), { onIdleSound: () => idleSfx && engine.playBuffer(idleSfx, 0.12) });
+  view.takeOver(old); old.destroy();
+  view.muted = seq.muted;
+  view.setLook(scene.look);
+  const saved = localStorage.getItem(soundKey(scene.id)) ?? (scene.id === 'frog-pond' ? localStorage.getItem('pond-character') : null);
+  charIndex = Math.max(0, scene.characters.findIndex(c => c.id === saved));
+  pendingChar = null; keysSlot = null; bank = 0; view.bank = 0;
+  buildCharacterButtons();
+  buildBankDots();
+  renderSceneButtons();
+  const b = new Beat(projects[charIndex], scene.id);
+  await b.load();
+  seq.swap(projects[charIndex], b.sequences, () => applySound(charIndex, b));   // stopped: applies now
+  setSelected(Math.min(sel, 15));
+  localStorage.setItem('pad-scene', scene.id);
+  if (wasPlaying) setPlaying(true);
+}
+
+async function switchScene(id) {
+  if (!ready || id === scene.id || switching === id) return;
+  switching = id;
+  renderSceneButtons();
+  try {
+    const e = await loadScene(id);
+    if (switching !== id) return;          // she picked another meanwhile
+    await activateScene(e);
+  } catch (err) { console.warn('could not open scene', id, err); }
+  finally { if (switching === id) switching = null; renderSceneButtons(); }
+}
+
+/** A copy of a loaded kit with its own pad list, sharing the decoded audio. */
+function cloneKit(k) {
+  const c = { ...k, byPad: k.byPad.map(p => p && { ...p }), setKits: {} };
+  for (const [slot, sk] of Object.entries(k.setKits || {})) c.setKits[slot] = { ...sk, byPad: sk.byPad.map(p => p && { ...p }), parent: c };
+  return c;
 }
 
 // ------------------------------------------------------------------ start (one big button, once)
@@ -95,46 +160,16 @@ function begin() {
   }
 }
 
-// ------------------------------------------------------------------ projects (demo beats, each with her own copy)
-async function loadProject(k, { keepCharacter = false } = {}) {
-  projIndex = (k + projects.length) % projects.length;
-  project = projects[projIndex];
-  const wasPlaying = seq.playing;
-  if (wasPlaying) seq.stop();
-  if (typeof setRecording === 'function') setRecording(false);
-  beat = new Beat(project, scene.id);
-  await beat.load();
-  seq.load(project, beat.sequences);
-  seq.muted.clear();
-  setTempo(+localStorage.getItem(tempoKey()) || project.bpm, false);
-  setSwing(+localStorage.getItem(swingKey()) || (project.swing ?? 0.5), false);
-  if (!keepCharacter) {
-    const c = scene.characters.findIndex(ch => ch.id === project.character);
-    if (c >= 0 && kits.length) setCharacter(c);
-  }
-  localStorage.setItem('pond-project', project.name);
-  buildSeqButtons();
-  renderProjectButtons();
-  if (wasPlaying) setPlaying(true);
-}
-function buildProjectButtons() {
-  $('#projects').innerHTML = projects.map((p, i) => `<button class="proj" data-i="${i}" aria-label="${p.name}">${ICONS[p.icon] || ICONS.frog}</button>`).join('');
-  $('#projects').querySelectorAll('.proj').forEach(b => b.addEventListener('click', () => { pond.touch(); if (+b.dataset.i !== projIndex) loadProject(+b.dataset.i); }));
-}
-function renderProjectButtons() {
-  document.querySelectorAll('#projects .proj').forEach(b => b.classList.toggle('cur', +b.dataset.i === projIndex));
-}
-
 // ------------------------------------------------------------------ transport, sequences, mode, character
 function setPlaying(on) {
   if (on) { engine.resume(); seq.start(); } else { seq.stop(); setRecording(false); }
-  pond.setPlaying(on);
+  view.setPlaying(on);
   $('#playBtn').innerHTML = on ? ICONS.stop : ICONS.play;
   $('#playBtn').classList.toggle('on', on);
   renderSeqButtons();
 }
 $('#playBtn').innerHTML = ICONS.play;
-$('#playBtn').addEventListener('click', () => { pond.touch(); setPlaying(!seq.playing); });
+$('#playBtn').addEventListener('click', () => { view.touch(); setPlaying(!seq.playing); });
 
 function buildSeqButtons() {
   $('#seqs').innerHTML = Object.keys(project.sequences).map(id => `<button class="seq" data-seq="${id}">${id}</button>`).join('');
@@ -142,7 +177,7 @@ function buildSeqButtons() {
   renderSeqButtons();
 }
 function selectSequence(id) {
-  pond.touch();
+  view.touch();
   seq.select(id);
   renderSeqButtons();
 }
@@ -153,30 +188,74 @@ function renderSeqButtons() {
     b.classList.toggle('mine', !!beat?.mine.has(b.dataset.seq));
   });
   renderRecTools();
-  pond.seq = { current: seq.current, pending: seq.pending };
+  view.seq = { current: seq.current, pending: seq.pending };
 }
 
 const MODES = ['play', 'mute', 'seq'];
 const MODE_ICON = { play: ICONS.tap, mute: ICONS.mute, seq: ICONS.seq };
-function setMode(m) { mode = m; pond.mode = m; $('#modeBtn').innerHTML = MODE_ICON[m]; }
+function setMode(m) { mode = m; view.mode = m; $('#modeBtn').innerHTML = MODE_ICON[m]; }
 $('#modeBtn').addEventListener('click', () => setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]));
 setMode('play');
-pond.muted = seq.muted;   // shared Set, 1-based pads
 
+// A sound (h1's "algorithm"): a kit and its own beat, A to D. The scene keeps its look.
+// Chosen while playing, the new sound and beat start together at the next bar.
 function buildCharacterButtons() {
-  $('#characters').innerHTML = scene.characters.map((c, i) => `<button class="char" data-i="${i}" aria-label="${c.name}">${ICONS[c.icon] || ''}</button>`).join('');
-  $('#characters').querySelectorAll('.char').forEach(b => b.addEventListener('click', () => { pond.touch(); setCharacter(+b.dataset.i); }));
+  $('#characters').innerHTML = scene.characters.map((c, i) =>
+    `<button class="char" data-i="${i}" style="--c:${c.colour || '#7bd389'}" aria-label="${c.name}">${i + 1}</button>`).join('');
+  $('#characters').querySelectorAll('.char').forEach(b => b.addEventListener('click', () => { view.touch(); setCharacter(+b.dataset.i); }));
 }
-function setCharacter(i) {
-  charIndex = (i + scene.characters.length) % scene.characters.length;
-  const c = scene.characters[charIndex];
-  if (kits[charIndex] && typeof bank !== 'number') { if (!kit()) { keysSlot = null; bank = 0; pond.bank = 0; } }
-  if (kits[charIndex] && (bank === 0 || typeof bank === 'string')) { pond.setPads(kit()); refreshOwn(); }
+async function setCharacter(i) {
+  if (!ready) return;
+  const n = scene.characters.length, k = ((i % n) + n) % n;
+  if (k === (pendingChar ?? charIndex)) return;
+  pendingChar = k;
+  renderCharButtons();
+  setRecording(false);
+  const b = new Beat(projects[k], scene.id);
+  await b.load();
+  if (pendingChar !== k) return;            // she picked another one meanwhile
+  seq.swap(projects[k], b.sequences, () => applySound(k, b));
+}
+function applySound(k, b) {
+  charIndex = k;
+  pendingChar = null;
+  project = projects[k];
+  beat = b;
+  seq.muted.clear();
+  setTempo(+localStorage.getItem(tempoKey()) || project.bpm, false);
+  setSwing(+localStorage.getItem(swingKey()) || (project.swing ?? 0.5), false);
+  if (typeof bank === 'string' && !kit()) { keysSlot = null; bank = 0; view.bank = 0; }
+  if (bank === 0 || typeof bank === 'string') { view.setPads(kit()); refreshOwn(); }
+  view.bumpScene();
   renderKeysBtn();
-  pond.setLook(c.look);
-  localStorage.setItem('pond-character', c.id);
-  document.querySelectorAll('.char').forEach(b => b.classList.toggle('cur', +b.dataset.i === charIndex));
+  localStorage.setItem(soundKey(scene.id), scene.characters[k].id);
+  view.setAccent?.(scene.characters[k].colour);
+  buildSeqButtons();
+  renderCharButtons();
   refreshPanel();
+}
+function renderCharButtons() {
+  document.querySelectorAll('.char').forEach(b => {
+    b.classList.toggle('cur', +b.dataset.i === charIndex);
+    b.classList.toggle('next', +b.dataset.i === pendingChar);
+  });
+}
+
+// Scenes (h1's "presets"): the world and its look. Tap a picture to go there; a long press on the
+// scene pictures opens grown-up settings.
+let longPressAt = -Infinity;
+function buildSceneButtons() {
+  $('#scenes').innerHTML = sceneInfo.map(sc => `<button class="scene" data-id="${sc.id}" aria-label="${sc.name}">${ICONS[sc.icon] || ICONS.frog}<i class="hold"></i></button>`).join('');
+  $('#scenes').querySelectorAll('.scene').forEach(b => {
+    longPress(b, 1500, () => { longPressAt = performance.now(); openSettings({ onClose: changed => { if (changed) location.reload(); } }); });
+    b.addEventListener('click', () => { if (performance.now() - longPressAt < 800) return; view?.touch(); switchScene(b.dataset.id); });
+  });
+}
+function renderSceneButtons() {
+  document.querySelectorAll('#scenes .scene').forEach(b => {
+    b.classList.toggle('cur', b.dataset.id === scene?.id);
+    b.classList.toggle('loading', b.dataset.id === switching);
+  });
 }
 
 const tempoKey = () => `pond-tempo:${scene.id}:${project.name}`;
@@ -184,7 +263,7 @@ function setTempo(b, save = true) {
   bpm = Math.max(TEMPO_MIN, Math.min(TEMPO_MAX, Math.round(b)));
   seq.bpm = bpm;
   engine.setTempo(bpm);
-  if (save) { if (bpm === project.bpm) localStorage.removeItem(tempoKey()); else localStorage.setItem(tempoKey(), String(bpm)); }
+  if (save && project) { if (bpm === project.bpm) localStorage.removeItem(tempoKey()); else localStorage.setItem(tempoKey(), String(bpm)); }
   refreshPanel();
 }
 
@@ -192,7 +271,7 @@ const swingKey = () => `pond-swing:${scene.id}:${project.name}`;
 function setSwing(v, save = true) {
   swing = Math.max(SWING_MIN, Math.min(SWING_MAX, Math.round(v * 100) / 100));
   seq.swing = swing;
-  if (save) { if (swing === (project.swing ?? 0.5)) localStorage.removeItem(swingKey()); else localStorage.setItem(swingKey(), String(swing)); }
+  if (save && project) { if (swing === (project.swing ?? 0.5)) localStorage.removeItem(swingKey()); else localStorage.setItem(swingKey(), String(swing)); }
   refreshPanel();
 }
 
@@ -220,7 +299,7 @@ const panel = new Panel($('#panel'), {
 
 function setSelected(i) {
   sel = i;
-  pond.selected = i;
+  view.selected = i;
   refreshPanel();
 }
 
@@ -255,9 +334,9 @@ function setView(v) {
   if (!ready) return;
   if (v !== bank) {
     bank = v;
-    pond.bank = v;
-    pond.setPads(kit());
-    pond.bumpScene();
+    view.bank = v;
+    view.setPads(kit());
+    view.bumpScene();
     refreshOwn();
     setSelected(sel);
   }
@@ -270,7 +349,7 @@ function renderKeysBtn() {
   b.innerHTML = sk ? (ICONS[sk.icon] || ICONS.piano) : ICONS.piano;
   b.classList.toggle('on', !!sk);
 }
-$('#keysBtn').addEventListener('click', () => { pond.touch(); cycleKeys(); });
+$('#keysBtn').addEventListener('click', () => { view.touch(); cycleKeys(); });
 function buildBankDots() {
   const el = $('#banks');
   el.innerHTML = '';
@@ -280,7 +359,7 @@ function buildBankDots() {
     d.dataset.b = b;
     d.setAttribute('aria-label', b ? `Bank ${b > 0 ? '+' : ''}${b}` : 'Home bank');
     d.style.setProperty('--c', BANK_COLOURS[b]);
-    d.addEventListener('click', () => { pond.touch(); setBank(b); });
+    d.addEventListener('click', () => { view.touch(); setBank(b); });
     el.append(d);
   }
   renderBankDots();
@@ -319,14 +398,14 @@ function refreshPanel() {
 }
 
 function refreshOwn() {
-  pond.own = new Set([...Array(16).keys()].filter(i => edits.ownSound(kit(), i)));
-  pond.empty = new Set([...Array(16).keys()].filter(i => !kit().byPad[i]?.buffer && !kit().byPad[i]?.phrase));
+  view.own = new Set([...Array(16).keys()].filter(i => edits.ownSound(kit(), i)));
+  view.empty = new Set([...Array(16).keys()].filter(i => !kit().byPad[i]?.buffer && !kit().byPad[i]?.phrase));
   renderBankDots();
 }
 
 function turnKnob(k, d) {
   if (!ready || !d) return;
-  pond.touch();
+  view.touch();
   const id = KNOBS[k].id;
   if (PAD_KNOBS.has(id)) {
     if (edits.turn(kit(), sel, id, d)) afterEdit(true);   // heard straight away when the beat is stopped
@@ -391,7 +470,7 @@ function renderRecTools() {
   t.querySelector('.orig').disabled = !beat.mine.has(seq.current);
 }
 $('#recBtn').innerHTML = ICONS.rec;
-$('#recBtn').addEventListener('click', () => { pond.touch(); setRecording(!recording); });
+$('#recBtn').addEventListener('click', () => { view.touch(); setRecording(!recording); });
 $('#recTools').innerHTML = `<button class="clear" aria-label="Clear">${ICONS.bin}</button>
   <button class="undo" aria-label="Undo">${ICONS.undo}</button><button class="orig" aria-label="Original beat">${ICONS.star}</button>`;
 // Clear: tap empties the sequence; hold it and hit pads to clear just those pads.
@@ -413,12 +492,12 @@ function pressPad(i, vel = 1, padBank = bank) {
   if (sampling) { if (sampling.pad < 0) takeOn(i); return; }
   if (mode === 'mute') {
     seq.toggleMute(muteKey(bank, i));
-    pond.touch();
-    pond.ripple(i, 0.4);
+    view.touch();
+    view.ripple(i, 0.4);
     return;
   }
   if (mode === 'seq' && i < 4) { selectSequence('ABCD'[i]); return; }
-  if (clearHeld) { clearHeld.used = true; beat.clear(seq.current, i, bank); pond.ripple(i, 0.5); renderSeqButtons(); return; }
+  if (clearHeld) { clearHeld.used = true; beat.clear(seq.current, i, bank); view.ripple(i, 0.5); renderSeqButtons(); return; }
   const v = engine.play(kit(), i, 0, vel);
   if (recording) recordHit(i, vel);
   liveQueue.push(i);
@@ -429,7 +508,7 @@ function pressPad(i, vel = 1, padBank = bank) {
 $('#pond').addEventListener('pointerdown', e => {
   engine.resume();
   if (sampling?.via === 'mouse' && sampling.pad >= 0) { endSampling(); return; }
-  const i = pond.padAt(e.clientX, e.clientY);
+  const i = view.padAt(e.clientX, e.clientY);
   if (i >= 0) pressPad(i, 0.9);
 });
 
@@ -440,8 +519,8 @@ mic.onAutoStop = () => endSampling();
 async function armSampling(via) {
   if (!ready || sampling) return;
   sampling = { via, pad: -1 };
-  pond.sampling = { pad: -1, level: 0 };
-  pond.touch();
+  view.sampling = { pad: -1, level: 0 };
+  view.touch();
   $('#micBtn').classList.add('armed');
   try { await mic.arm(); }
   catch (err) {
@@ -453,28 +532,28 @@ async function armSampling(via) {
 function takeOn(i) {
   sampling.pad = i;
   sampling.kit = kit();
-  pond.sampling.pad = i;
+  view.sampling.pad = i;
   setSelected(i);
   mic.take();
   liveQueue.push(i);     // the frog hops over to listen
   $('#micBtn').classList.add('taking');
 }
 function cancelSampling() {
-  sampling = null; pond.sampling = null;
+  sampling = null; view.sampling = null;
   mic.finish();
   $('#micBtn').classList.remove('armed', 'taking');
 }
 async function endSampling() {
   const s = sampling;
   if (!s) return;
-  sampling = null; pond.sampling = null;
+  sampling = null; view.sampling = null;
   $('#micBtn').classList.remove('armed', 'taking');
   const data = mic.finish();
   if (!data || s.pad < 0) return;
   const buffer = engine.ctx.createBuffer(1, data.length, engine.ctx.sampleRate);
   buffer.copyToChannel(data, 0);
   const auto = autoSettings(buffer, s.kit.gain);
-  if (!auto) { pond.ripple(s.pad, 0.3); return; }   // nothing heard: keep the old sound
+  if (!auto) { view.ripple(s.pad, 0.3); return; }   // nothing heard: keep the old sound
   await edits.setSample(s.kit, s.pad, encodeWav(buffer, 24), { kind: 'mic', name: 'mic.wav' }, buffer, auto);
   afterEdit(false);
   const v = engine.play(s.kit, s.pad, 0, 0.9);
@@ -483,35 +562,35 @@ async function endSampling() {
 }
 
 $('#micBtn').innerHTML = ICONS.mic;
-$('#micBtn').addEventListener('click', () => { pond.touch(); if (sampling) endSampling(); else armSampling('mouse'); });
+$('#micBtn').addEventListener('click', () => { view.touch(); if (sampling) endSampling(); else armSampling('mouse'); });
 
 // ------------------------------------------------------------------ drop a sound file on a pad
 const MAX_FILE = 25e6, MAX_LEN = 20;
 addEventListener('dragover', e => {
   if (!ready || !started()) return;
   e.preventDefault();
-  const i = pond.padAt(e.clientX, e.clientY);
-  pond.dropTarget = i >= 0 ? i : sel;
+  const i = view.padAt(e.clientX, e.clientY);
+  view.dropTarget = i >= 0 ? i : sel;
 });
-addEventListener('dragleave', e => { if (!e.relatedTarget) pond.dropTarget = -1; });
+addEventListener('dragleave', e => { if (!e.relatedTarget) view.dropTarget = -1; });
 addEventListener('drop', async e => {
   e.preventDefault();
-  const i = pond.dropTarget; pond.dropTarget = -1;
+  const i = view.dropTarget; view.dropTarget = -1;
   if (!ready || i < 0) return;
   const f = [...(e.dataTransfer?.files || [])].find(f => AUDIO_EXT.test(f.name) || f.type.startsWith('audio/'));
-  if (!f || f.size > MAX_FILE) { pond.ripple(i, 0.3); return; }
+  if (!f || f.size > MAX_FILE) { view.ripple(i, 0.3); return; }
   try {
     const bytes = new Uint8Array(await f.arrayBuffer());
     const { buffer } = await decodeAudio(engine.ctx, bytes.slice().buffer, f.name);
     const auto = autoSettings(buffer, kit().gain);
-    if (!auto) { pond.ripple(i, 0.3); return; }
+    if (!auto) { view.ripple(i, 0.3); return; }
     auto.end = Math.min(auto.end, auto.start + MAX_LEN);
     await edits.setSample(kit(), i, bytes, { kind: 'file', name: f.name }, buffer, auto);
     setSelected(i);
     afterEdit(false);
     panel.playhead(engine.play(kit(), i, 0, 0.9));
     liveQueue.push(i);
-  } catch (err) { console.warn('could not read', f.name, err); pond.ripple(i, 0.3); }
+  } catch (err) { console.warn('could not read', f.name, err); view.ripple(i, 0.3); }
 });
 
 // ------------------------------------------------------------------ keyboard
@@ -526,14 +605,14 @@ addEventListener('keydown', e => {
   if (!started()) { if (k === ' ' || k === 'enter' || e.code in KEYS) { e.preventDefault(); $('#startBtn').click(); } return; }
   if (e.code in KEYS) { pressPad(KEYS[e.code], 0.9); e.preventDefault(); }
   else if (e.key === 'Shift') armSampling('key');
-  else if (k === ' ') { pond.touch(); setPlaying(!seq.playing); e.preventDefault(); }
-  else if (k === 'arrowright') setCharacter(charIndex + 1);
-  else if (k === 'arrowleft') setCharacter(charIndex - 1);
+  else if (k === ' ') { view.touch(); setPlaying(!seq.playing); e.preventDefault(); }
+  else if (k === 'arrowright') setCharacter((pendingChar ?? charIndex) + 1);
+  else if (k === 'arrowleft') setCharacter((pendingChar ?? charIndex) - 1);
   else if (e.code >= 'Digit5' && e.code <= 'Digit8') selectSequence('ABCD'[+e.code.slice(5) - 5]);
-  else if (k === 'enter') { pond.touch(); setRecording(!recording); e.preventDefault(); }
+  else if (k === 'enter') { view.touch(); setRecording(!recording); e.preventDefault(); }
   else if (k === '=' || k === '+') setBank((typeof bank === 'string' ? 0 : bank) + 1);
   else if (k === '-') setBank((typeof bank === 'string' ? 0 : bank) - 1);
-  else if (k === 'k') { pond.touch(); cycleKeys(); }
+  else if (k === 'k') { view.touch(); cycleKeys(); }
   else if (k === 'm') setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]);
   else if (k === 'escape') { if (sampling) cancelSampling(); else setMode('play'); }
 });
@@ -565,9 +644,9 @@ midi = connectSK12({
     if (!started()) return;
     if (cc === CC_SAMPLE) { if (v >= 64) armSampling('midi'); else if (sampling?.via === 'midi') endSampling(); return; }
     if (v < 64) return;
-    if (cc === CC_PREV || cc === CC_NEXT) { pond.touch(); pond.bumpScene(); setCharacter(charIndex + (cc === CC_NEXT ? 1 : -1)); }
-    else if (cc === CC_PLAY) { pond.touch(); setPlaying(!seq.playing); }
-    else if (cc === CC_RECORD) { pond.touch(); setRecording(!recording); }
+    if (cc === CC_PREV || cc === CC_NEXT) { view.touch(); view.bumpScene(); setCharacter((pendingChar ?? charIndex) + (cc === CC_NEXT ? 1 : -1)); }
+    else if (cc === CC_PLAY) { view.touch(); setPlaying(!seq.playing); }
+    else if (cc === CC_RECORD) { view.touch(); setRecording(!recording); }
   },
 });
 
@@ -576,17 +655,17 @@ let last = performance.now();
 function frame(ms) {
   const now = ms / 1000, dt = Math.min(0.05, (ms - last) / 1000);
   last = ms;
-  if (liveQueue.length) { pond.hit([...new Set(liveQueue.splice(0))], true); }
+  if (liveQueue.length) { view.hit([...new Set(liveQueue.splice(0))], true); }
   const heard = engine.now - engine.latency;
   while (visualQueue.length && visualQueue[0].t <= heard) {
     const ev = visualQueue.shift();
-    if (ev.pads) { const here = ev.pads.filter((p, k) => ev.banks[k] === bank); if (here.length) pond.hit(here, false); }
-    else pond.beat(ev.beat);
+    if (ev.pads) { const here = ev.pads.filter((p, k) => ev.banks[k] === bank); if (here.length) view.hit(here, false); }
+    else view.beat(ev.beat);
   }
   if (!seq.playing) visualQueue.length = 0;
-  else if (seq.pending !== pond.seq.pending || seq.current !== pond.seq.current) renderSeqButtons();
-  if (pond.sampling) pond.sampling.level = mic.level;
-  pond.frame(now, dt);
+  else if (seq.pending !== view.seq.pending || seq.current !== view.seq.current) renderSeqButtons();
+  if (view.sampling) view.sampling.level = mic.level;
+  view.frame(now, dt);
   panel.frame(heard);
   requestAnimationFrame(frame);
 }
@@ -595,4 +674,4 @@ requestAnimationFrame(frame);
 load().catch(e => { console.error(e); $('#startBtn').classList.remove('loading'); });
 
 // Hook for the automated browser test only.
-if (location.hash === '#test') window.__t = { pond, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders, get beat() { return beat; }, loadProject, get project() { return project; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, bankKits, pressPad, get recording() { return recording; } };
+if (location.hash === '#test') window.__t = { get pond() { return view; }, get scene() { return scene; }, switchScene, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders, get beat() { return beat; }, get project() { return project; }, get charIndex() { return charIndex; }, get pendingChar() { return pendingChar; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, get bankKits() { return bankKits; }, pressPad, get recording() { return recording; } };

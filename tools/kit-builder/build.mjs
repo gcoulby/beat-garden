@@ -140,7 +140,7 @@ async function loadInstrument(name, def) {
     const samples = [];
     if (def.freesound) {
       // A handful of Freesound notes: [{ id, note }]
-      for (const s of def.freesound) samples.push({ src: { freesound: s.id }, path: `freesound:${s.id}`, nominal: D.noteToMidi(s.note), layer: 1, rr: 0 });
+      for (const s of def.freesound) samples.push({ src: { freesound: s.id }, path: `freesound:${s.id}`, nominal: D.noteToMidi(s.note), layer: 1, rr: 0, ...(s.tune ? { tuned: s.tune } : {}) });   // tune: measured MIDI pitch, for sounds that glide
     } else {
       const tree = await repoTree(def.repo, def.branch || 'master');
       for (const x of tree.tree) {
@@ -163,7 +163,10 @@ async function loadInstrument(name, def) {
     const counts = {};
     for (const o of offsets) counts[o] = (counts[o] || 0) + 1;
     const best = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
-    const offset = def.pitchOffset ?? (best ? +best[0] : 0);
+    // Trust a measured offset only when at least 3 readings agree; otherwise the recipe must say.
+    if (def.pitchOffset == null && (!best || best[1] < 3 || best[1] < offsets.length / 2))
+      throw new Error(`instrument ${name}: pitch check inconclusive ${JSON.stringify(counts)}; measure the samples and set pitchOffset`);
+    const offset = def.pitchOffset ?? +best[0];
     log(`  instrument ${name}: ${samples.length} samples; pitch check offsets ${JSON.stringify(counts)} → using ${offset >= 0 ? '+' : ''}${offset}`);
     for (const s of samples) s.midi = s.nominal + offset;
     const layers = [...new Set(samples.map(s => s.layer))].sort((a, b) => a - b);

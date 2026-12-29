@@ -1,19 +1,8 @@
 // Frog pond: a picture you play. 16 lily pads (pad 1 bottom left), frogs that hop to what plays,
 // ripples, splashes, reeds that sway with the beat, fireflies at night and sparkles by day.
 // All art is drawn here; nothing is copied from anywhere.
-import { muteKey } from './sequencer.js';
 
-const TAU = Math.PI * 2;
-const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
-const lerp = (a, b, t) => a + (b - a) * t;
-const easeOut = t => 1 - (1 - t) ** 3;
-
-function hexRgb(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
-const rgb = ([r, g, b], a = 1) => `rgba(${r | 0},${g | 0},${b | 0},${a})`;
-const mix = (a, b, t) => [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)];
-const shade = (c, k) => k >= 0 ? mix(c, [255, 255, 255], k) : mix(c, [0, 0, 0], -k);
-
-function rand(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+import { SceneView, TAU, clamp, lerp, easeOut, hexRgb, rgb, mix, shade, rand } from './scene-view.js';
 
 const LOOKS = {
   night: { top: hexRgb('#0b2440'), bottom: hexRgb('#10404f'), light: hexRgb('#9fd8ff'), lightA: 0.05, reed: hexRgb('#1f5a3a'), reedTip: hexRgb('#5a3b22'), stone: hexRgb('#2c3a46'), padDim: -0.22 },
@@ -23,35 +12,18 @@ const FROG_COLOURS = [hexRgb('#5fcf5a'), hexRgb('#3fbf9f'), hexRgb('#b6d94c'), h
 const ROLE_PRIORITY = { melody: 0, chord: 1, bass: 2, kick: 3, snare: 4, rim: 5, snap: 6, openhat: 7, texture: 8, hat: 9, shaker: 10 };
 
 
-export class Pond {
+export class Pond extends SceneView {
   constructor(canvas, opts = {}) {
-    this.canvas = canvas;
-    this.g = canvas.getContext('2d');
-    this.onCroak = opts.onCroak;
-    this.colours = Array(16).fill('#7bd389');
-    this.roles = Array(16).fill('');
+    super(canvas, opts);
+    this.onCroak = opts.onIdleSound;
     this.lookT = 0;              // 0 night … 1 day (animated)
     this.lookTarget = 0;
-    this.flash = new Float32Array(16);
     this.bob = new Float32Array(16);
-    this.muted = new Set();
-    this.mode = 'play';
-    this.selected = -1;
-    this.seq = { current: 'A', pending: null };
-    this.playing = false;
-    this.pulse = 0;
     this.ripples = [];
     this.drops = [];
     this.frogs = [];
-    this.lastInput = performance.now() / 1000;
     this.fly = null;
     this.nextIdle = 6;
-    this.bump = 0;
-    this.sampling = null;        // { pad: -1 armed | i taking, level }
-    this.own = new Set();        // pads (0-based) holding her own sound
-    this.empty = new Set();      // pads with no sound yet (her banks)
-    this.bank = 0;
-    this.dropTarget = -1;
     const r = rand(7);
     this.jitter = [...Array(16)].map(() => ({ dx: (r() - 0.5) * 0.12, dy: (r() - 0.5) * 0.12, rot: r() * TAU, s: 0.92 + r() * 0.12 }));
     this.fireflies = [...Array(26)].map(() => ({ x: r(), y: r(), p: r() * TAU, sp: 0.2 + r() * 0.5 }));
@@ -60,44 +32,21 @@ export class Pond {
     this.patches = [...Array(9)].map(() => ({ x: r(), y: r(), r: 0.15 + r() * 0.25, vx: (r() - 0.5) * 0.01, vy: (r() - 0.5) * 0.01 }));
     this.decor = [...Array(7)].map(() => ({ u: r(), v: r(), r: 0.5 + r() * 0.6, rot: r() * TAU, flower: r() > 0.5 }));
     this.frogs.push(this.makeFrog(0, true));
-    this.resize();
-    addEventListener('resize', () => this.resize());
+    this.start();
   }
 
   // ------------------------------------------------------------------ setup
-  setPads(kit) {
-    for (let i = 0; i < 16; i++) { const p = kit.byPad[i]; this.colours[i] = p?.colour || '#7bd389'; this.roles[i] = p?.role || ''; }
-    this.buildSprites();
-  }
+  padsChanged() { this.buildSprites(); }
   setLook(look) { this.lookTarget = look === 'day' ? 1 : look === 'dusk' ? 0.45 : 0; }
   setPlaying(p) { this.playing = p; if (p) this.fly = null; }
-  touch() { this.lastInput = performance.now() / 1000; }
-  bumpScene() { this.bump = 1; }
 
-  resize() {
-    const dpr = Math.min(2, devicePixelRatio || 1);
-    const w = innerWidth, h = innerHeight;
-    this.canvas.width = Math.round(w * dpr); this.canvas.height = Math.round(h * dpr);
-    this.canvas.style.width = w + 'px'; this.canvas.style.height = h + 'px';
-    this.g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    this.w = w; this.h = h; this.dpr = dpr;
-    // Grid: a square in the middle, leaving room for the controls along the bottom.
-    const size = Math.min(w * 0.9, h - 135);
-    this.cell = size / 4;
-    this.gx = (w - size) / 2;
-    this.gy = Math.max(14, (h - 118 - size) / 2 + 8);
+  layout() {
     this.pads = [...Array(16)].map((_, i) => {
       const col = i % 4, row = 3 - Math.floor(i / 4), j = this.jitter[i];
       return { x: this.gx + (col + 0.5 + j.dx) * this.cell, y: this.gy + (row + 0.5 + j.dy) * this.cell, r: this.cell * 0.41 * j.s, rot: j.rot };
     });
     for (const f of this.frogs) { const p = this.pads[f.pad]; if (p && !f.air) { f.x = p.x; f.y = p.y; } }
     this.buildSprites();
-  }
-
-  padAt(x, y) {
-    let best = -1, bd = Infinity;
-    this.pads.forEach((p, i) => { const d = Math.hypot(x - p.x, y - p.y); if (d < p.r * 1.15 && d < bd) { bd = d; best = i; } });
-    return best;
   }
 
   // ------------------------------------------------------------------ sprites
@@ -163,7 +112,6 @@ export class Pond {
     }
     this.sendFrogs(pads, now, live);
   }
-  beat(strong) { this.pulse = strong ? 1 : 0.6; }
 
   ripple(i, strength = 1) {
     const p = this.pads[i];
@@ -299,7 +247,7 @@ export class Pond {
     this.pads.forEach((p, i) => {
       this.flash[i] *= Math.exp(-dt * 5);
       this.bob[i] *= Math.exp(-dt * 7);
-      const muted = this.muted.has(muteKey(this.bank, i));
+      const muted = this.isMuted(i);
       const empty = this.empty.has(i);
       const dimmed = seqMode && i > 3;
       const spr = this.sprites[i][muted ? 1 : 0];
@@ -317,39 +265,7 @@ export class Pond {
       g.translate(p.x, p.y + b * 4); g.rotate(p.rot + Math.sin(now * 0.5 + i) * 0.02); g.scale(s, s);
       g.drawImage(spr.c, -spr.half, -spr.half, spr.half * 2, spr.half * 2);
       g.restore();
-      if (i === this.selected) {
-        g.beginPath(); g.arc(p.x, p.y, p.r * 1.08, 0, TAU);
-        g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 3; g.setLineDash([8, 8]); g.lineDashOffset = -now * 20; g.stroke(); g.setLineDash([]);
-      }
-      if (empty && !this.sampling) {
-        // A space for her own sound: a ghost pad with a little mic.
-        g.beginPath(); g.arc(p.x, p.y, p.r * 0.98, 0, TAU);
-        g.strokeStyle = 'rgba(255,255,255,0.45)'; g.lineWidth = 2.5; g.setLineDash([6, 8]); g.stroke(); g.setLineDash([]);
-        g.globalAlpha = 0.55; this.drawMic(p.x, p.y, p.r * 0.22, false); g.globalAlpha = 1;
-      }
-      if (muted) this.drawMuteMark(p, now);
-      if (seqMode && i < 4) this.drawSeqLetter(p, 'ABCD'[i], now);
-      if (this.own.has(i)) this.drawHeart(p.x - p.r * 0.5, p.y - p.r * 0.5, p.r * 0.17);
-      if (i === this.dropTarget) {
-        g.beginPath(); g.arc(p.x, p.y, p.r * (1.12 + 0.04 * Math.sin(now * 8)), 0, TAU);
-        g.strokeStyle = 'rgba(255,255,255,0.95)'; g.lineWidth = 5; g.stroke();
-      }
-      const smp = this.sampling;
-      if (smp) {
-        if (smp.pad === i) {
-          const R = p.r * (1.06 + Math.min(1, smp.level) * 0.35);
-          g.beginPath(); g.arc(p.x, p.y, R, 0, TAU);
-          g.fillStyle = 'rgba(255,70,90,0.18)'; g.fill();
-          g.strokeStyle = 'rgba(255,80,100,0.95)'; g.lineWidth = 5; g.stroke();
-          this.drawMic(p.x + p.r * 0.5, p.y - p.r * 0.55, p.r * 0.28, true);
-        } else if (smp.pad < 0) {
-          // Armed: every pad waits for a hit, with a glowing red ring and a little mic.
-          const k = 0.5 + 0.5 * Math.sin(now * 5 - i * 0.35);
-          g.beginPath(); g.arc(p.x, p.y, p.r * (1.04 + 0.03 * k), 0, TAU);
-          g.strokeStyle = `rgba(255,70,95,${0.65 + 0.35 * k})`; g.lineWidth = 4 + 2 * k; g.stroke();
-          this.drawMic(p.x + p.r * 0.5, p.y - p.r * 0.55, p.r * 0.22, true);
-        }
-      }
+      this.padOverlays(i, p, now, { muted, empty });
     });
 
     // Fireflies (night) and sparkles (day)
@@ -370,62 +286,6 @@ export class Pond {
     for (const f of frogs) this.updateFrog(f, now, dt);
     for (const f of frogs) if (this.frogs.includes(f)) this.drawFrog(f, now);
     if (this.fly) this.drawFly(now);
-  }
-
-  tinted(i) {
-    this.tints ??= {};
-    const key = this.colours[i];
-    if (!this.tints[key]) {
-      const n = 64, c = document.createElement('canvas'); c.width = c.height = n;
-      const g = c.getContext('2d'), col = hexRgb(key);
-      const grd = g.createRadialGradient(n / 2, n / 2, 0, n / 2, n / 2, n / 2);
-      grd.addColorStop(0, rgb(shade(col, 0.4), 1)); grd.addColorStop(0.5, rgb(col, 0.5)); grd.addColorStop(1, rgb(col, 0));
-      g.fillStyle = grd; g.fillRect(0, 0, n, n);
-      this.tints[key] = c;
-    }
-    return this.tints[key];
-  }
-
-  drawMuteMark(p, now) {
-    const g = this.g, s = p.r * 0.32;
-    g.save(); g.translate(p.x + p.r * 0.45, p.y - p.r * 0.45);
-    g.fillStyle = 'rgba(20,30,40,0.75)'; g.beginPath(); g.arc(0, 0, s, 0, TAU); g.fill();
-    g.strokeStyle = 'white'; g.lineWidth = s * 0.16; g.lineCap = 'round';
-    // closed eye "sleeping" mark: z z
-    g.font = `bold ${s * 1.1}px ui-rounded, system-ui`; g.fillStyle = 'white'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillText('z', -s * 0.15, s * 0.1 + Math.sin(now * 3) * s * 0.06);
-    g.font = `bold ${s * 0.7}px ui-rounded, system-ui`; g.fillText('z', s * 0.42, -s * 0.35 + Math.sin(now * 3 + 1) * s * 0.06);
-    g.restore();
-  }
-
-  drawHeart(x, y, s) {
-    const g = this.g;
-    g.save(); g.translate(x, y); g.scale(s / 10, s / 10);
-    g.beginPath(); g.moveTo(0, 9); g.bezierCurveTo(-14, 0, -8, -11, 0, -4); g.bezierCurveTo(8, -11, 14, 0, 0, 9);
-    g.fillStyle = '#ff5c8a'; g.strokeStyle = 'white'; g.lineWidth = 2.4; g.fill(); g.stroke();
-    g.restore();
-  }
-
-  drawMic(x, y, s, live) {
-    const g = this.g;
-    g.save(); g.translate(x, y);
-    g.fillStyle = live ? '#ff4d6a' : 'rgba(20,30,40,0.8)'; g.beginPath(); g.arc(0, 0, s, 0, TAU); g.fill();
-    g.fillStyle = 'white'; g.strokeStyle = 'white'; g.lineWidth = s * 0.12; g.lineCap = 'round';
-    const w = s * 0.32, hgt = s * 0.62;
-    g.beginPath(); g.roundRect(-w / 2, -hgt * 0.75, w, hgt, w / 2); g.fill();
-    g.beginPath(); g.arc(0, -hgt * 0.2, w * 0.95, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
-    g.beginPath(); g.moveTo(0, hgt * 0.42); g.lineTo(0, hgt * 0.62); g.stroke();
-    g.restore();
-  }
-
-  drawSeqLetter(p, letter, now) {
-    const g = this.g, cur = this.seq.current === letter, pend = this.seq.pending === letter;
-    g.save();
-    g.font = `800 ${p.r * 0.9}px ui-rounded, system-ui`; g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.lineWidth = p.r * 0.08; g.strokeStyle = 'rgba(0,30,40,0.6)';
-    g.globalAlpha = pend ? 0.6 + 0.4 * Math.sin(now * 10) : cur ? 1 : 0.7;
-    g.strokeText(letter, p.x, p.y); g.fillStyle = cur ? '#fff6c2' : 'white'; g.fillText(letter, p.x, p.y);
-    g.restore();
   }
 
   drawFlower(x, y, r, L) {
@@ -493,7 +353,6 @@ export class Pond {
     }
     g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
   }
-  tinted16(hex) { this.tints ??= {}; if (!this.tints['ff' + hex]) { const save = this.colours[0]; this.colours[0] = hex; this.tints['ff' + hex] = this.tinted(0); this.colours[0] = save; } return this.tints['ff' + hex]; }
 
   // ------------------------------------------------------------------ frog behaviour
   updateFrog(f, now, dt) {

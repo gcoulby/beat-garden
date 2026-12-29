@@ -1,0 +1,146 @@
+# Crate digger: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_kick_snoff_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_center_vl30.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_closed_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_open_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 5 Side stick**: cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_crossstick_vl12.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 6 Clap**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Hip Hop Clap by ToxicFilmzSRsounds (https://freesound.org/people/ToxicFilmzSRsounds/sounds/448221/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Tambourine**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Tambourine_Single_Hit_1.wav by radiopassiveboy (https://freesound.org/people/radiopassiveboy/sounds/219266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Vinyl**: cut from 0.200 s for 6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Vinyl Crackle Analogue 1.wav by HenKonen (https://freesound.org/people/HenKonen/sounds/682193/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Am9**: A2 from Piano_UC-Sus_MicA_A1_vl1.flac (+0.02 st); G3 from Piano_UC-Sus_MicA_G2_vl1.flac (-0.02 st); C4 from Piano_UC-Sus_MicA_C3_vl1.flac (-0.02 st); E4 from Piano_UC-Sus_MicA_E3_vl1.flac; B4 from Piano_UC-Sus_MicA_B3_vl1.flac (-0.08 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Piano_UC-Sus_MicA_A1_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A1_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_G2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_G2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_C3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_E3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_B3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_B3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Pad 10 Dm9**: D2 from Piano_UC-Sus_MicA_D1_vl1.flac; F3 from Piano_UC-Sus_MicA_F2_vl1.flac (-0.08 st); A3 from Piano_UC-Sus_MicA_A2_vl1.flac (-0.05 st); C4 from Piano_UC-Sus_MicA_C3_vl1.flac (-0.02 st); E4 from Piano_UC-Sus_MicA_E3_vl1.flac; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Piano_UC-Sus_MicA_D1_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_D1_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_F2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_F2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_A2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_C3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_E3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Pad 11 Fmaj9**: F2 from Piano_UC-Sus_MicA_F1_vl1.flac (-0.01 st); E3 from Piano_UC-Sus_MicA_E2_vl1.flac (-0.05 st); A3 from Piano_UC-Sus_MicA_A2_vl1.flac (-0.05 st); C4 from Piano_UC-Sus_MicA_C3_vl1.flac (-0.02 st); G4 from Piano_UC-Sus_MicA_G3_vl1.flac; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Piano_UC-Sus_MicA_F1_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_F1_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_E2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_A2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_C3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_G3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_G3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Pad 12 G13**: G2 from Piano_UC-Sus_MicA_G1_vl1.flac (-0.05 st); F3 from Piano_UC-Sus_MicA_F2_vl1.flac (-0.08 st); B3 from Piano_UC-Sus_MicA_B2_vl1.flac (-0.02 st); E4 from Piano_UC-Sus_MicA_E3_vl1.flac; A4 from Piano_UC-Sus_MicA_A3_vl1.flac (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Piano_UC-Sus_MicA_G1_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_G1_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_F2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_F2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_B2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_B2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_E3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+  - Piano_UC-Sus_MicA_A3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Pad 13 Bass A**: A1 from sneakybass_a2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_a2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 14 Bass E**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 C3**: C3 from Piano_UC-Sus_MicA_C2_vl1.flac (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_C2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 2 D3**: D3 from Piano_UC-Sus_MicA_D2_vl1.flac (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_D2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_D2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 3 E3**: E3 from Piano_UC-Sus_MicA_E2_vl1.flac (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_E2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 4 G3**: G3 from Piano_UC-Sus_MicA_G2_vl1.flac (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_G2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_G2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 5 A3**: A3 from Piano_UC-Sus_MicA_A2_vl1.flac (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_A2_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A2_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 6 C4**: C4 from Piano_UC-Sus_MicA_C3_vl1.flac (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_C3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 7 D4**: D4 from Piano_UC-Sus_MicA_D3_vl1.flac (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_D3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_D3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 8 E4**: E4 from Piano_UC-Sus_MicA_E3_vl1.flac; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_E3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 9 G4**: G4 from Piano_UC-Sus_MicA_G3_vl1.flac; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_G3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_G3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 10 A4**: A4 from Piano_UC-Sus_MicA_A3_vl1.flac (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_A3_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A3_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 11 C5**: C5 from Piano_UC-Sus_MicA_C4_vl1.flac; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_C4_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C4_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 12 D5**: D5 from Piano_UC-Sus_MicA_D4_vl1.flac (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_D4_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_D4_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 13 E5**: E5 from Piano_UC-Sus_MicA_E4_vl1.flac (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_E4_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_E4_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 14 G5**: G5 from Piano_UC-Sus_MicA_G4_vl1.flac (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_G4_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_G4_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 15 A5**: A5 from Piano_UC-Sus_MicA_A4_vl1.flac; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_A4_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_A4_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "keys" 16 C6**: C6 from Piano_UC-Sus_MicA_C5_vl1.flac (-0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Piano_UC-Sus_MicA_C5_vl1.flac by sfzinstruments (https://github.com/sfzinstruments/Osiris_Piano/blob/main/UC-Sus/A/Piano_UC-Sus_MicA_C5_vl1.flac): CC0-1.0, original. Licence file sfzinstruments/Osiris_Piano/LICENSE reads as CC0.
+- **Keys "bass" 1 C2**: C2 from sneakybass_c3_finger_rr1.wav (+0.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 2 D2**: D2 from sneakybass_d3_finger_rr1.wav (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 3 E2**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 4 G2**: G2 from sneakybass_g3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 5 A2**: A2 from sneakybass_a3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 6 C3**: C3 from sneakybass_c4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 7 D3**: D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 8 E3**: E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 9 G3**: G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 10 A3**: A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 11 C4**: C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 12 D4**: D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 13 E3**: E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 14 G3**: G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 15 A3**: A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 16 C4**: C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "lead" 1 C3**: C3 from db2_f_rr1_cnd.wav (-0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - db2_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/db2_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 2 D3**: D3 from d2_f_rr1_cnd.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - d2_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/d2_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 3 E3**: E3 from e2_f_rr1_cnd.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - e2_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/e2_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 4 G3**: G3 from g2_f_rr1_cnd.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - g2_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/g2_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 5 A3**: A3 from a2_f_rr1_cnd.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - a2_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/a2_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 6 C4**: C4 from c3_f_rr1_cnd.wav (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c3_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/c3_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 7 D4**: D4 from d3_f_rr1_cnd.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - d3_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/d3_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 8 E4**: E4 from e3_f_rr1_cnd.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - e3_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/e3_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 9 G4**: G4 from g3_f_rr1_cnd.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - g3_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/g3_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 10 A4**: A4 from a3_f_rr1_cnd.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - a3_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/a3_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 11 C5**: C5 from c4_f_rr1_cnd.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c4_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/c4_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 12 D5**: D5 from d4_f_rr1_cnd.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - d4_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/d4_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 13 E5**: E5 from e4_f_rr1_cnd.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - e4_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/e4_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 14 G5**: G5 from g4_f_rr1_cnd.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - g4_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/g4_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 15 A4**: A4 from a3_f_rr1_cnd.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - a3_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/a3_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.
+- **Keys "lead" 16 C5**: C5 from c4_f_rr1_cnd.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c4_f_rr1_cnd.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.weresax/blob/master/Samples/alto/c4_f_rr1_cnd.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.weresax/LICENSE reads as CC0.

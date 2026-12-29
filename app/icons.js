@@ -2,6 +2,8 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Scene: the record shop cat (ginger tabby with a record)
+  cat: svg('<circle cx="66" cy="70" r="20" fill="#141218"/><circle cx="66" cy="70" r="6" fill="#ff9a4d"/><path d="M18 30 L22 8 L36 22 Z M66 30 L62 8 L48 22 Z" fill="#f0a04b"/><path d="M22 26 L24 14 L32 22 Z M62 26 L60 14 L52 22 Z" fill="#ff9fb2"/><ellipse cx="42" cy="40" rx="27" ry="23" fill="#f0a04b"/><path d="M36 19 l2 8 M42 18 v9 M48 19 l-2 8" stroke="#c9712a" stroke-width="3" stroke-linecap="round"/><ellipse cx="42" cy="50" rx="12" ry="8" fill="#fde7c8"/><ellipse cx="32" cy="38" rx="5" ry="6" fill="#6fcf7f"/><ellipse cx="52" cy="38" rx="5" ry="6" fill="#6fcf7f"/><ellipse cx="33" cy="38.5" rx="2" ry="4.5" fill="#16141c"/><ellipse cx="53" cy="38.5" rx="2" ry="4.5" fill="#16141c"/><path d="M39 46 h6 l-3 3 z" fill="#ff8fa3"/><path d="M42 49 q-3 4 -6 2 M42 49 q3 4 6 2" stroke="#7a4a2a" stroke-width="1.6" fill="none" stroke-linecap="round"/>', '0 0 90 90'),
   play: svg('<path d="M22 14 L50 32 L22 50 Z" fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>'),
   stop: svg('<rect x="17" y="17" width="30" height="30" rx="6" fill="currentColor"/>'),
   // mode: tap (a finger on a lily pad)

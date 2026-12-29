@@ -1,0 +1,1344 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_kick_snoff_vl4_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_center_vl30.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_closed_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_open_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-mew.wav",
+    "name": "Mew",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.065 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Cat Meow #1",
+        "author": "huw2k8",
+        "source": "freesound",
+        "freesound_id": 817884,
+        "url": "https://freesound.org/people/huw2k8/sounds/817884/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-chirp.wav",
+    "name": "Chirp",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Cat_Twit1.wav",
+        "author": "steffcaffrey",
+        "source": "freesound",
+        "freesound_id": 262306,
+        "url": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-tambourine.wav",
+    "name": "Tambourine",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Tambourine_Single_Hit_1.wav",
+        "author": "radiopassiveboy",
+        "source": "freesound",
+        "freesound_id": 219266,
+        "url": "https://freesound.org/people/radiopassiveboy/sounds/219266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-purr.wav",
+    "name": "Purr",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 3.000 s for 6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Cat purring",
+        "author": "TiesWijnen",
+        "source": "freesound",
+        "freesound_id": 364893,
+        "url": "https://freesound.org/people/TiesWijnen/sounds/364893/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-am9.wav",
+    "name": "Am9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from a3_mp_rr1.wav (-0.06 st); C4 from c4_mp_rr2.wav (-0.04 st); E4 from eb4_mp_rr3.wav (+0.9 st); G4 from gb4_mp_rr1.wav (+0.96 st); B4 from c5_mp_rr2.wav (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "a3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "c4_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "eb4_mp_rr3.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr3.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "gb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "c5_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c5_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-dm9.wav",
+    "name": "Dm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from eb3_mp_rr1.wav (-1.04 st); A3 from a3_mp_rr2.wav (-0.06 st); C4 from c4_mp_rr3.wav (-0.03 st); E4 from eb4_mp_rr1.wav (+0.93 st); F4 from gb4_mp_rr2.wav (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "eb3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "a3_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "c4_mp_rr3.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr3.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "eb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "gb4_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-fmaj9.wav",
+    "name": "Fmaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from gb3_mp_rr1.wav (-1.02 st); A3 from a3_mp_rr2.wav (-0.06 st); C4 from c4_mp_rr3.wav (-0.03 st); E4 from eb4_mp_rr1.wav (+0.93 st); G4 from gb4_mp_rr2.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "gb3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "a3_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "c4_mp_rr3.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr3.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "eb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "gb4_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-g13.wav",
+    "name": "G13",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from gb3_mp_rr1.wav (+0.98 st); B3 from c4_mp_rr2.wav (-1.04 st); E4 from eb4_mp_rr3.wav (+0.9 st); F4 from gb4_mp_rr1.wav (-1.04 st); A4 from a4_mp_rr2.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "gb3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "c4_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "eb4_mp_rr3.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr3.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "gb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "a4_mp_rr2.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a4_mp_rr2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-a.wav",
+    "name": "Bass A",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A1 from sneakybass_a2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_a2_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a2_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-e.wav",
+    "name": "Bass E",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_e3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-c3.wav",
+    "name": "C3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from c3_mp_rr1.wav (-0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "c3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-d3.wav",
+    "name": "D3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from eb3_mp_rr1.wav (-1.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "eb3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from eb3_mp_rr1.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "eb3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from gb3_mp_rr1.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "gb3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from a3_mp_rr1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "a3_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from c4_mp_rr1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "c4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from eb4_mp_rr1.wav (-1.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "eb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from eb4_mp_rr1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "eb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from gb4_mp_rr1.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "gb4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from a4_mp_rr1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "a4_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a4_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from c5_mp_rr1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "c5_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c5_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from eb5_mp_rr1.wav (-1.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "eb5_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb5_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from eb5_mp_rr1.wav (+0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "eb5_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb5_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from gb5_mp_rr1.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "gb5_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb5_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from a5_mp_rr1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "a5_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a5_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-c6.wav",
+    "name": "C6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C6 from c6_mp_rr1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "c6_mp_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.emilyguitar",
+        "url": "https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c6_mp_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-c2.wav",
+    "name": "C2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C2 from sneakybass_c3_finger_rr1.wav (+0.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-d2.wav",
+    "name": "D2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D2 from sneakybass_d3_finger_rr1.wav (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_d3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-e2.wav",
+    "name": "E2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_e3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-g2.wav",
+    "name": "G2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G2 from sneakybass_g3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_g3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-a2.wav",
+    "name": "A2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from sneakybass_a3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_a3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-c3.wav",
+    "name": "C3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from sneakybass_c4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-d3.wav",
+    "name": "D3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_d4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_e4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_g4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_a4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_e4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_g4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_a4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from freesound:262306 (-6.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat_Twit1.wav",
+        "author": "steffcaffrey",
+        "source": "freesound",
+        "freesound_id": 262306,
+        "url": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from freesound:262306 (-4.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat_Twit1.wav",
+        "author": "steffcaffrey",
+        "source": "freesound",
+        "freesound_id": 262306,
+        "url": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from freesound:262306 (-2.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat_Twit1.wav",
+        "author": "steffcaffrey",
+        "source": "freesound",
+        "freesound_id": 262306,
+        "url": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from freesound:262306 (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat_Twit1.wav",
+        "author": "steffcaffrey",
+        "source": "freesound",
+        "freesound_id": 262306,
+        "url": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from freesound:262306 (+2.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat_Twit1.wav",
+        "author": "steffcaffrey",
+        "source": "freesound",
+        "freesound_id": 262306,
+        "url": "https://freesound.org/people/steffcaffrey/sounds/262306/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from freesound:730100 (-2.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat meowing for food 3",
+        "author": "Sadiquecat",
+        "source": "freesound",
+        "freesound_id": 730100,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/730100/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from freesound:730100 (-0.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Cat meowing for food 3",
+        "author": "Sadiquecat",
+        "source": "freesound",
+        "freesound_id": 730100,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/730100/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:814893 (-1.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Mature female cat - Pearl Meow",
+        "author": "Sadiquecat",
+        "source": "freesound",
+        "freesound_id": 814893,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/814893/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from freesound:814893 (+1.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Mature female cat - Pearl Meow",
+        "author": "Sadiquecat",
+        "source": "freesound",
+        "freesound_id": 814893,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/814893/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:448018 (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "female cat short meoow",
+        "author": "Lupsi",
+        "source": "freesound",
+        "freesound_id": 448018,
+        "url": "https://freesound.org/people/Lupsi/sounds/448018/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-c6.wav",
+    "name": "C6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C6 from freesound:877612 (+0.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "tiny meow 2",
+        "author": "Ineedfreesoundeffectspls",
+        "source": "freesound",
+        "freesound_id": 877612,
+        "url": "https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-d6.wav",
+    "name": "D6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D6 from freesound:877612 (+2.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "tiny meow 2",
+        "author": "Ineedfreesoundeffectspls",
+        "source": "freesound",
+        "freesound_id": 877612,
+        "url": "https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-e6.wav",
+    "name": "E6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E6 from freesound:877612 (+4.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "tiny meow 2",
+        "author": "Ineedfreesoundeffectspls",
+        "source": "freesound",
+        "freesound_id": 877612,
+        "url": "https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from freesound:814893 (+1.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Mature female cat - Pearl Meow",
+        "author": "Sadiquecat",
+        "source": "freesound",
+        "freesound_id": 814893,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/814893/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:448018 (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "female cat short meoow",
+        "author": "Lupsi",
+        "source": "freesound",
+        "freesound_id": 448018,
+        "url": "https://freesound.org/people/Lupsi/sounds/448018/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-c6.wav",
+    "name": "C6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C6 from freesound:877612 (+0.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "tiny meow 2",
+        "author": "Ineedfreesoundeffectspls",
+        "source": "freesound",
+        "freesound_id": 877612,
+        "url": "https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

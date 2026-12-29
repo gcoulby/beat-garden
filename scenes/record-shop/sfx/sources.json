@@ -1,0 +1,18 @@
+[
+  {
+    "file": "meow.wav",
+    "processing": "cut from 0.001 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Mature female cat - Pearl Meow",
+        "author": "Sadiquecat",
+        "source": "freesound",
+        "freesound_id": 814893,
+        "url": "https://freesound.org/people/Sadiquecat/sounds/814893/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

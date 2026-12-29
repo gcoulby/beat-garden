@@ -1,0 +1,763 @@
+{
+  "name": "Soul shop",
+  "key": "A minor",
+  "bpm": 90,
+  "makeup_db": 11.14,
+  "pads": [
+    {
+      "pad": 1,
+      "name": "Kick",
+      "file": "01-kick.wav",
+      "colour": "#ff6b5e",
+      "start": 0,
+      "end": 0.7406,
+      "pitch": 0,
+      "volume": 0.7436,
+      "role": "kick"
+    },
+    {
+      "pad": 2,
+      "name": "Snare",
+      "file": "02-snare.wav",
+      "colour": "#ff9f43",
+      "start": 0,
+      "end": 0.682,
+      "pitch": 0,
+      "volume": 1,
+      "role": "snare"
+    },
+    {
+      "pad": 3,
+      "name": "Hat",
+      "file": "03-hat.wav",
+      "colour": "#ffd166",
+      "start": 0,
+      "end": 0.3888,
+      "pitch": 0,
+      "volume": 0.4035,
+      "choke": "hat",
+      "role": "hat"
+    },
+    {
+      "pad": 4,
+      "name": "Open hat",
+      "file": "04-open-hat.wav",
+      "colour": "#f6e58d",
+      "start": 0,
+      "end": 0.9979,
+      "pitch": 0,
+      "volume": 0.2032,
+      "choke": "hat",
+      "role": "openhat"
+    },
+    {
+      "pad": 5,
+      "name": "Rim",
+      "file": "05-rim.wav",
+      "colour": "#ff8fab",
+      "start": 0,
+      "end": 0.5,
+      "pitch": 0,
+      "volume": 0.2731,
+      "role": "rim"
+    },
+    {
+      "pad": 6,
+      "name": "Clap",
+      "file": "06-clap.wav",
+      "colour": "#ffb4a2",
+      "start": 0,
+      "end": 0.0735,
+      "pitch": 0,
+      "volume": 0.1139,
+      "role": "snap"
+    },
+    {
+      "pad": 7,
+      "name": "Tambourine",
+      "file": "07-tambourine.wav",
+      "colour": "#e9c46a",
+      "start": 0,
+      "end": 0.5561,
+      "pitch": 0,
+      "volume": 0.2623,
+      "role": "shaker"
+    },
+    {
+      "pad": 8,
+      "name": "Vinyl",
+      "file": "08-vinyl.wav",
+      "colour": "#c9ada7",
+      "start": 0,
+      "end": 4.0214,
+      "pitch": 0,
+      "volume": 0.4602,
+      "choke": "texture",
+      "role": "texture"
+    },
+    {
+      "pad": 9,
+      "name": "Am9",
+      "file": "09-am9.wav",
+      "colour": "#7bdff2",
+      "start": 0,
+      "end": 2.2591,
+      "pitch": 0,
+      "volume": 0.1642,
+      "choke": "chords",
+      "role": "chord"
+    },
+    {
+      "pad": 10,
+      "name": "Dm9",
+      "file": "10-dm9.wav",
+      "colour": "#5bc0be",
+      "start": 0,
+      "end": 2.2532,
+      "pitch": 0,
+      "volume": 0.1672,
+      "choke": "chords",
+      "role": "chord"
+    },
+    {
+      "pad": 11,
+      "name": "Fmaj9",
+      "file": "11-fmaj9.wav",
+      "colour": "#80ed99",
+      "start": 0,
+      "end": 2.2553,
+      "pitch": 0,
+      "volume": 0.1688,
+      "choke": "chords",
+      "role": "chord"
+    },
+    {
+      "pad": 12,
+      "name": "G13",
+      "file": "12-g13.wav",
+      "colour": "#57cc99",
+      "start": 0,
+      "end": 2.2562,
+      "pitch": 0,
+      "volume": 0.1861,
+      "choke": "chords",
+      "role": "chord"
+    },
+    {
+      "pad": 13,
+      "name": "Bass A",
+      "file": "13-bass-a.wav",
+      "colour": "#6c8cff",
+      "start": 0,
+      "end": 1.2575,
+      "pitch": 0,
+      "volume": 0.3795,
+      "choke": "bass",
+      "role": "bass"
+    },
+    {
+      "pad": 14,
+      "name": "Bass E",
+      "file": "14-bass-e.wav",
+      "colour": "#4361ee",
+      "start": 0,
+      "end": 1.2758,
+      "pitch": 0,
+      "volume": 0.2805,
+      "choke": "bass",
+      "role": "bass"
+    },
+    {
+      "pad": 15,
+      "name": "Call",
+      "colour": "#c77dff",
+      "volume": 0.631,
+      "choke": "melody",
+      "role": "melody",
+      "phrase": {
+        "set": "lead",
+        "events": [
+          [
+            0,
+            76,
+            0.7
+          ],
+          [
+            0.5,
+            74,
+            0.55
+          ],
+          [
+            1,
+            72,
+            0.6
+          ],
+          [
+            1.5,
+            69,
+            0.5
+          ],
+          [
+            2.5,
+            67,
+            0.7,
+            1.5
+          ]
+        ],
+        "holdBeats": 1.2,
+        "release": 1.2,
+        "vel": 0.6
+      }
+    },
+    {
+      "pad": 16,
+      "name": "Answer",
+      "colour": "#e0aaff",
+      "volume": 0.631,
+      "choke": "melody",
+      "role": "melody",
+      "phrase": {
+        "set": "lead",
+        "events": [
+          [
+            0,
+            69,
+            0.7
+          ],
+          [
+            0.5,
+            72,
+            0.55
+          ],
+          [
+            1,
+            74,
+            0.6
+          ],
+          [
+            2,
+            76,
+            0.65
+          ],
+          [
+            2.75,
+            74,
+            0.55
+          ],
+          [
+            3.25,
+            72,
+            0.6,
+            1.5
+          ]
+        ],
+        "holdBeats": 1.2,
+        "release": 1.2,
+        "vel": 0.6
+      }
+    }
+  ],
+  "sets": {
+    "keys": {
+      "name": "Piano",
+      "icon": "piano",
+      "scale": "C major pentatonic",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "C3",
+          "note": 48,
+          "file": "keys/keys-01-c3.wav",
+          "colour": "#9d6125",
+          "start": 0,
+          "end": 2.2066,
+          "volume": 0.2157
+        },
+        {
+          "pad": 2,
+          "name": "D3",
+          "note": 50,
+          "file": "keys/keys-02-d3.wav",
+          "colour": "#a66627",
+          "start": 0,
+          "end": 2.2102,
+          "volume": 0.2157
+        },
+        {
+          "pad": 3,
+          "name": "E3",
+          "note": 52,
+          "file": "keys/keys-03-e3.wav",
+          "colour": "#af6c29",
+          "start": 0,
+          "end": 2.1882,
+          "volume": 0.2157
+        },
+        {
+          "pad": 4,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/keys-04-g3.wav",
+          "colour": "#b7712b",
+          "start": 0,
+          "end": 2.1982,
+          "volume": 0.2157
+        },
+        {
+          "pad": 5,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/keys-05-a3.wav",
+          "colour": "#c0772d",
+          "start": 0,
+          "end": 2.192,
+          "volume": 0.2157
+        },
+        {
+          "pad": 6,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/keys-06-c4.wav",
+          "colour": "#c97c2f",
+          "start": 0,
+          "end": 2.1866,
+          "volume": 0.2157
+        },
+        {
+          "pad": 7,
+          "name": "D4",
+          "note": 62,
+          "file": "keys/keys-07-d4.wav",
+          "colour": "#cf8234",
+          "start": 0,
+          "end": 2.2121,
+          "volume": 0.2157
+        },
+        {
+          "pad": 8,
+          "name": "E4",
+          "note": 64,
+          "file": "keys/keys-08-e4.wav",
+          "colour": "#d1873d",
+          "start": 0,
+          "end": 2.1804,
+          "volume": 0.2157
+        },
+        {
+          "pad": 9,
+          "name": "G4",
+          "note": 67,
+          "file": "keys/keys-09-g4.wav",
+          "colour": "#d38c45",
+          "start": 0,
+          "end": 2.1725,
+          "volume": 0.2157
+        },
+        {
+          "pad": 10,
+          "name": "A4",
+          "note": 69,
+          "file": "keys/keys-10-a4.wav",
+          "colour": "#d6924e",
+          "start": 0,
+          "end": 2.1911,
+          "volume": 0.2157
+        },
+        {
+          "pad": 11,
+          "name": "C5",
+          "note": 72,
+          "file": "keys/keys-11-c5.wav",
+          "colour": "#d89757",
+          "start": 0,
+          "end": 2.2128,
+          "volume": 0.2157
+        },
+        {
+          "pad": 12,
+          "name": "D5",
+          "note": 74,
+          "file": "keys/keys-12-d5.wav",
+          "colour": "#da9d60",
+          "start": 0,
+          "end": 2.1931,
+          "volume": 0.2157
+        },
+        {
+          "pad": 13,
+          "name": "E5",
+          "note": 76,
+          "file": "keys/keys-13-e5.wav",
+          "colour": "#dca269",
+          "start": 0,
+          "end": 2.1698,
+          "volume": 0.2157
+        },
+        {
+          "pad": 14,
+          "name": "G5",
+          "note": 79,
+          "file": "keys/keys-14-g5.wav",
+          "colour": "#dea871",
+          "start": 0,
+          "end": 2.1997,
+          "volume": 0.2157
+        },
+        {
+          "pad": 15,
+          "name": "A5",
+          "note": 81,
+          "file": "keys/keys-15-a5.wav",
+          "colour": "#e0ad7a",
+          "start": 0,
+          "end": 2.1243,
+          "volume": 0.2157
+        },
+        {
+          "pad": 16,
+          "name": "C6",
+          "note": 84,
+          "file": "keys/keys-16-c6.wav",
+          "colour": "#e2b383",
+          "start": 0,
+          "end": 2.1741,
+          "volume": 0.2157
+        }
+      ]
+    },
+    "bass": {
+      "name": "Upright bass",
+      "icon": "bass",
+      "scale": "C major pentatonic",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "C2",
+          "note": 36,
+          "file": "keys/bass-01-c2.wav",
+          "colour": "#25439d",
+          "start": 0,
+          "end": 1.2706,
+          "volume": 0.3985
+        },
+        {
+          "pad": 2,
+          "name": "D2",
+          "note": 38,
+          "file": "keys/bass-02-d2.wav",
+          "colour": "#2747a6",
+          "start": 0,
+          "end": 1.2664,
+          "volume": 0.3985
+        },
+        {
+          "pad": 3,
+          "name": "E2",
+          "note": 40,
+          "file": "keys/bass-03-e2.wav",
+          "colour": "#294aaf",
+          "start": 0,
+          "end": 1.2758,
+          "volume": 0.3985
+        },
+        {
+          "pad": 4,
+          "name": "G2",
+          "note": 43,
+          "file": "keys/bass-04-g2.wav",
+          "colour": "#2b4eb7",
+          "start": 0,
+          "end": 1.225,
+          "volume": 0.3985
+        },
+        {
+          "pad": 5,
+          "name": "A2",
+          "note": 45,
+          "file": "keys/bass-05-a2.wav",
+          "colour": "#2d52c0",
+          "start": 0,
+          "end": 1.2129,
+          "volume": 0.3985
+        },
+        {
+          "pad": 6,
+          "name": "C3",
+          "note": 48,
+          "file": "keys/bass-06-c3.wav",
+          "colour": "#2f56c9",
+          "start": 0,
+          "end": 1.236,
+          "volume": 0.3985
+        },
+        {
+          "pad": 7,
+          "name": "D3",
+          "note": 50,
+          "file": "keys/bass-07-d3.wav",
+          "colour": "#345bcf",
+          "start": 0,
+          "end": 1.2311,
+          "volume": 0.3985
+        },
+        {
+          "pad": 8,
+          "name": "E3",
+          "note": 52,
+          "file": "keys/bass-08-e3.wav",
+          "colour": "#3d62d1",
+          "start": 0,
+          "end": 1.2515,
+          "volume": 0.3985
+        },
+        {
+          "pad": 9,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/bass-09-g3.wav",
+          "colour": "#4569d3",
+          "start": 0,
+          "end": 1.2133,
+          "volume": 0.3985
+        },
+        {
+          "pad": 10,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/bass-10-a3.wav",
+          "colour": "#4e70d6",
+          "start": 0,
+          "end": 1.2144,
+          "volume": 0.3985
+        },
+        {
+          "pad": 11,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/bass-11-c4.wav",
+          "colour": "#5777d8",
+          "start": 0,
+          "end": 1.1347,
+          "volume": 0.3985
+        },
+        {
+          "pad": 12,
+          "name": "D4",
+          "note": 62,
+          "file": "keys/bass-12-d4.wav",
+          "colour": "#607eda",
+          "start": 0,
+          "end": 1.1165,
+          "volume": 0.3985
+        },
+        {
+          "pad": 13,
+          "name": "E3",
+          "note": 52,
+          "file": "keys/bass-13-e3.wav",
+          "colour": "#6985dc",
+          "start": 0,
+          "end": 1.2515,
+          "volume": 0.3985
+        },
+        {
+          "pad": 14,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/bass-14-g3.wav",
+          "colour": "#718dde",
+          "start": 0,
+          "end": 1.2133,
+          "volume": 0.3985
+        },
+        {
+          "pad": 15,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/bass-15-a3.wav",
+          "colour": "#7a94e0",
+          "start": 0,
+          "end": 1.2144,
+          "volume": 0.3985
+        },
+        {
+          "pad": 16,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/bass-16-c4.wav",
+          "colour": "#839be2",
+          "start": 0,
+          "end": 1.1347,
+          "volume": 0.3985
+        }
+      ]
+    },
+    "lead": {
+      "name": "Guitar",
+      "icon": "guitar",
+      "scale": "C major pentatonic",
+      "pads": [
+        {
+          "pad": 1,
+          "name": "C3",
+          "note": 48,
+          "file": "keys/lead-01-c3.wav",
+          "colour": "#9d259d",
+          "start": 0,
+          "end": 1.0185,
+          "volume": 0.3383
+        },
+        {
+          "pad": 2,
+          "name": "D3",
+          "note": 50,
+          "file": "keys/lead-02-d3.wav",
+          "colour": "#a627a6",
+          "start": 0,
+          "end": 1.0281,
+          "volume": 0.3383
+        },
+        {
+          "pad": 3,
+          "name": "E3",
+          "note": 52,
+          "file": "keys/lead-03-e3.wav",
+          "colour": "#af29af",
+          "start": 0,
+          "end": 1.0249,
+          "volume": 0.3383
+        },
+        {
+          "pad": 4,
+          "name": "G3",
+          "note": 55,
+          "file": "keys/lead-04-g3.wav",
+          "colour": "#b72bb7",
+          "start": 0,
+          "end": 1.0276,
+          "volume": 0.3383
+        },
+        {
+          "pad": 5,
+          "name": "A3",
+          "note": 57,
+          "file": "keys/lead-05-a3.wav",
+          "colour": "#c02dc0",
+          "start": 0,
+          "end": 1.0312,
+          "volume": 0.3383
+        },
+        {
+          "pad": 6,
+          "name": "C4",
+          "note": 60,
+          "file": "keys/lead-06-c4.wav",
+          "colour": "#c92fc9",
+          "start": 0,
+          "end": 1.0288,
+          "volume": 0.3383
+        },
+        {
+          "pad": 7,
+          "name": "D4",
+          "note": 62,
+          "file": "keys/lead-07-d4.wav",
+          "colour": "#cf34cf",
+          "start": 0,
+          "end": 1.0348,
+          "volume": 0.3383
+        },
+        {
+          "pad": 8,
+          "name": "E4",
+          "note": 64,
+          "file": "keys/lead-08-e4.wav",
+          "colour": "#d13dd1",
+          "start": 0,
+          "end": 1.034,
+          "volume": 0.3383
+        },
+        {
+          "pad": 9,
+          "name": "G4",
+          "note": 67,
+          "file": "keys/lead-09-g4.wav",
+          "colour": "#d345d3",
+          "start": 0,
+          "end": 1.0241,
+          "volume": 0.3383
+        },
+        {
+          "pad": 10,
+          "name": "A4",
+          "note": 69,
+          "file": "keys/lead-10-a4.wav",
+          "colour": "#d64ed6",
+          "start": 0,
+          "end": 1.0328,
+          "volume": 0.3383
+        },
+        {
+          "pad": 11,
+          "name": "C5",
+          "note": 72,
+          "file": "keys/lead-11-c5.wav",
+          "colour": "#d857d8",
+          "start": 0,
+          "end": 1.0319,
+          "volume": 0.3383
+        },
+        {
+          "pad": 12,
+          "name": "D5",
+          "note": 74,
+          "file": "keys/lead-12-d5.wav",
+          "colour": "#da60da",
+          "start": 0,
+          "end": 1.0313,
+          "volume": 0.3383
+        },
+        {
+          "pad": 13,
+          "name": "E5",
+          "note": 76,
+          "file": "keys/lead-13-e5.wav",
+          "colour": "#dc69dc",
+          "start": 0,
+          "end": 1.0286,
+          "volume": 0.3383
+        },
+        {
+          "pad": 14,
+          "name": "G5",
+          "note": 79,
+          "file": "keys/lead-14-g5.wav",
+          "colour": "#de71de",
+          "start": 0,
+          "end": 1.0202,
+          "volume": 0.3383
+        },
+        {
+          "pad": 15,
+          "name": "A5",
+          "note": 81,
+          "file": "keys/lead-15-a5.wav",
+          "colour": "#e07ae0",
+          "start": 0,
+          "end": 1.0087,
+          "volume": 0.3383
+        },
+        {
+          "pad": 16,
+          "name": "C6",
+          "note": 84,
+          "file": "keys/lead-16-c6.wav",
+          "colour": "#e283e2",
+          "start": 0,
+          "end": 1.0132,
+          "volume": 0.3383
+        }
+      ]
+    }
+  }
+}

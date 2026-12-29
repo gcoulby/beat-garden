@@ -37,13 +37,17 @@ export class Engine {
   async loadKit(url) {
     const kit = await (await fetch(url)).json();
     const base = url.slice(0, url.lastIndexOf('/') + 1);
+    return this.loadKitFrom(kit, async name => (await fetch(base + name)).arrayBuffer());
+  }
+
+  /** A kit from its kit.json and a way to get each file's bytes (fetch, or a downloaded zip). */
+  async loadKitFrom(kit, getFile) {
     kit.gain = 10 ** ((kit.makeup_db || 0) / 20);
     const decodePads = async pads => {
       const byPad = Array(16).fill(null);
       await Promise.all(pads.map(async p => {
         if (p.file) {
-          const ab = await (await fetch(base + p.file)).arrayBuffer();
-          p.buffer = await this.ctx.decodeAudioData(ab);
+          p.buffer = await this.ctx.decodeAudioData(await getFile(p.file));
           p.end = Math.min(p.end ?? p.buffer.duration, p.buffer.duration);
         }
         byPad[p.pad - 1] = p;

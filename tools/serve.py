@@ -14,6 +14,7 @@ import sys
 class NoCache(http.server.SimpleHTTPRequestHandler):
     def end_headers(self):
         self.send_header('Cache-Control', 'no-cache')
+        self.send_header('Access-Control-Allow-Origin', '*')   # lets a kits.json served here be tried from the app on another port
         super().end_headers()
 
 

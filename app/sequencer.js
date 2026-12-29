@@ -36,6 +36,15 @@ export class Sequencer {
     this.pending = null;
   }
 
+  /**
+   * Change to another beat. Stopped: now. Playing: at the start of the next bar, where
+   * onSwap() runs just before the first step of the new beat is scheduled.
+   */
+  swap(project, sequences, onSwap) {
+    if (!this.playing) { this.swapping = null; this.load(project, sequences); onSwap?.(); return; }
+    this.swapping = { project, sequences, onSwap };
+  }
+
   get stepDur() { return 60 / this.bpm / (this.spb / 4); }
   swingOffset(step) { return step % 2 ? (this.swing - 0.5) * 2 * this.stepDur : 0; }
 
@@ -52,6 +61,7 @@ export class Sequencer {
 
   stop() {
     this.playing = false;
+    if (this.swapping) { const w = this.swapping; this.swapping = null; this.load(w.project, w.sequences); w.onSwap?.(); }
     this.worker.postMessage(0);
     this.engine.stopAll();
   }
@@ -83,6 +93,13 @@ export class Sequencer {
 
   schedule(step, time) {
     const first = !this.log.length;
+    if (step === 0 && this.swapping) {
+      const w = this.swapping;
+      this.swapping = null;
+      this.load(w.project, w.sequences);
+      this.bar = 0;
+      w.onSwap?.();
+    }
     if (step === 0) {
       if (this.pending) { this.current = this.pending; this.pending = null; }
       this.onBar?.(this.current, this.bar, time);

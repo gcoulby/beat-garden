@@ -1,0 +1,146 @@
+# Meow mix: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_kick_snoff_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_center_vl30.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_closed_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_open_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 5 Mew**: cut from 0.065 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Cat Meow #1 by huw2k8 (https://freesound.org/people/huw2k8/sounds/817884/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Chirp**: cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Cat_Twit1.wav by steffcaffrey (https://freesound.org/people/steffcaffrey/sounds/262306/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Tambourine**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Tambourine_Single_Hit_1.wav by radiopassiveboy (https://freesound.org/people/radiopassiveboy/sounds/219266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Purr**: cut from 3.000 s for 6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Cat purring by TiesWijnen (https://freesound.org/people/TiesWijnen/sounds/364893/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Am9**: A3 from a3_mp_rr1.wav (-0.06 st); C4 from c4_mp_rr2.wav (-0.04 st); E4 from eb4_mp_rr3.wav (+0.9 st); G4 from gb4_mp_rr1.wav (+0.96 st); B4 from c5_mp_rr2.wav (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - a3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - c4_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - eb4_mp_rr3.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr3.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - gb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - c5_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c5_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Pad 10 Dm9**: D3 from eb3_mp_rr1.wav (-1.04 st); A3 from a3_mp_rr2.wav (-0.06 st); C4 from c4_mp_rr3.wav (-0.03 st); E4 from eb4_mp_rr1.wav (+0.93 st); F4 from gb4_mp_rr2.wav (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - eb3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - a3_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - c4_mp_rr3.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr3.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - eb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - gb4_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Pad 11 Fmaj9**: F3 from gb3_mp_rr1.wav (-1.02 st); A3 from a3_mp_rr2.wav (-0.06 st); C4 from c4_mp_rr3.wav (-0.03 st); E4 from eb4_mp_rr1.wav (+0.93 st); G4 from gb4_mp_rr2.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - gb3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - a3_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - c4_mp_rr3.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr3.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - eb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - gb4_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Pad 12 G13**: G3 from gb3_mp_rr1.wav (+0.98 st); B3 from c4_mp_rr2.wav (-1.04 st); E4 from eb4_mp_rr3.wav (+0.9 st); F4 from gb4_mp_rr1.wav (-1.04 st); A4 from a4_mp_rr2.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - gb3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - c4_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - eb4_mp_rr3.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr3.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - gb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+  - a4_mp_rr2.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a4_mp_rr2.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Pad 13 Bass A**: A1 from sneakybass_a2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_a2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 14 Bass E**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 C3**: C3 from c3_mp_rr1.wav (-0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 2 D3**: D3 from eb3_mp_rr1.wav (-1.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - eb3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 3 E3**: E3 from eb3_mp_rr1.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - eb3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 4 G3**: G3 from gb3_mp_rr1.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - gb3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 5 A3**: A3 from a3_mp_rr1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - a3_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a3_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 6 C4**: C4 from c4_mp_rr1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 7 D4**: D4 from eb4_mp_rr1.wav (-1.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - eb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 8 E4**: E4 from eb4_mp_rr1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - eb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 9 G4**: G4 from gb4_mp_rr1.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - gb4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 10 A4**: A4 from a4_mp_rr1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - a4_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a4_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 11 C5**: C5 from c5_mp_rr1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c5_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c5_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 12 D5**: D5 from eb5_mp_rr1.wav (-1.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - eb5_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb5_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 13 E5**: E5 from eb5_mp_rr1.wav (+0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - eb5_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/eb5_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 14 G5**: G5 from gb5_mp_rr1.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - gb5_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/gb5_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 15 A5**: A5 from a5_mp_rr1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - a5_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/a5_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "keys" 16 C6**: C6 from c6_mp_rr1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - c6_mp_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.emilyguitar/blob/master/notes/c6_mp_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.emilyguitar/LICENSE reads as CC0.
+- **Keys "bass" 1 C2**: C2 from sneakybass_c3_finger_rr1.wav (+0.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 2 D2**: D2 from sneakybass_d3_finger_rr1.wav (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 3 E2**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 4 G2**: G2 from sneakybass_g3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 5 A2**: A2 from sneakybass_a3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 6 C3**: C3 from sneakybass_c4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 7 D3**: D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 8 E3**: E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 9 G3**: G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 10 A3**: A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 11 C4**: C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 12 D4**: D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 13 E3**: E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 14 G3**: G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 15 A3**: A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 16 C4**: C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "lead" 1 C4**: C4 from freesound:262306 (-6.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat_Twit1.wav by steffcaffrey (https://freesound.org/people/steffcaffrey/sounds/262306/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 2 D4**: D4 from freesound:262306 (-4.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat_Twit1.wav by steffcaffrey (https://freesound.org/people/steffcaffrey/sounds/262306/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 3 E4**: E4 from freesound:262306 (-2.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat_Twit1.wav by steffcaffrey (https://freesound.org/people/steffcaffrey/sounds/262306/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 4 G4**: G4 from freesound:262306 (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat_Twit1.wav by steffcaffrey (https://freesound.org/people/steffcaffrey/sounds/262306/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 5 A4**: A4 from freesound:262306 (+2.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat_Twit1.wav by steffcaffrey (https://freesound.org/people/steffcaffrey/sounds/262306/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 6 C5**: C5 from freesound:730100 (-2.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat meowing for food 3 by Sadiquecat (https://freesound.org/people/Sadiquecat/sounds/730100/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 7 D5**: D5 from freesound:730100 (-0.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Cat meowing for food 3 by Sadiquecat (https://freesound.org/people/Sadiquecat/sounds/730100/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 8 E5**: E5 from freesound:814893 (-1.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Mature female cat - Pearl Meow by Sadiquecat (https://freesound.org/people/Sadiquecat/sounds/814893/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 9 G5**: G5 from freesound:814893 (+1.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Mature female cat - Pearl Meow by Sadiquecat (https://freesound.org/people/Sadiquecat/sounds/814893/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 10 A5**: A5 from freesound:448018 (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - female cat short meoow by Lupsi (https://freesound.org/people/Lupsi/sounds/448018/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 11 C6**: C6 from freesound:877612 (+0.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - tiny meow 2 by Ineedfreesoundeffectspls (https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 12 D6**: D6 from freesound:877612 (+2.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - tiny meow 2 by Ineedfreesoundeffectspls (https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 13 E6**: E6 from freesound:877612 (+4.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - tiny meow 2 by Ineedfreesoundeffectspls (https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 14 G5**: G5 from freesound:814893 (+1.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Mature female cat - Pearl Meow by Sadiquecat (https://freesound.org/people/Sadiquecat/sounds/814893/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 15 A5**: A5 from freesound:448018 (-0.7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - female cat short meoow by Lupsi (https://freesound.org/people/Lupsi/sounds/448018/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 16 C6**: C6 from freesound:877612 (+0.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - tiny meow 2 by Ineedfreesoundeffectspls (https://freesound.org/people/Ineedfreesoundeffectspls/sounds/877612/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.

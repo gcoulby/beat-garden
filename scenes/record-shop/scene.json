@@ -1,0 +1,15 @@
+{
+  "id": "record-shop",
+  "name": "Cat's record shop",
+  "look": "night",
+  "icon": "cat",
+  "characters": [
+    { "id": "crate", "name": "Crate digger", "kit": "characters/crate/kit.json", "project": "projects/crate-digger.json", "colour": "#ff9a4d" },
+    { "id": "soul", "name": "Soul shop", "kit": "characters/soul/kit.json", "project": "projects/soul-shop.json", "colour": "#ffd23f" },
+    { "id": "rainy", "name": "Rainy window", "kit": "characters/rainy/kit.json", "project": "projects/rainy-window.json", "colour": "#4fc3d9" },
+    { "id": "meow", "name": "Meow mix", "kit": "characters/meow/kit.json", "project": "projects/meow-mix.json", "colour": "#e48cff" }
+  ],
+  "sfx": {
+    "meow": "sfx/meow.wav"
+  }
+}
