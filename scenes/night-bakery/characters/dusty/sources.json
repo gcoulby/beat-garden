@@ -1,0 +1,1283 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_kick_snoff_vl4_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_center_vl30.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_closed_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_open_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-side-stick.wav",
+    "name": "Side stick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_crossstick_vl12.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-pot.wav",
+    "name": "Pot",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Topf 1.wav",
+        "author": "soundjoao",
+        "source": "freesound",
+        "freesound_id": 329963,
+        "url": "https://freesound.org/people/soundjoao/sounds/329963/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-whisk.wav",
+    "name": "Whisk",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 6.150 s for 0.3 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "whisking.wav",
+        "author": "nakenne",
+        "source": "freesound",
+        "freesound_id": 467898,
+        "url": "https://freesound.org/people/nakenne/sounds/467898/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-kitchen.wav",
+    "name": "Kitchen",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 4.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Kitchen Ambience At Night .wav",
+        "author": "Joao_Janz",
+        "source": "freesound",
+        "freesound_id": 473718,
+        "url": "https://freesound.org/people/Joao_Janz/sounds/473718/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-dm9.wav",
+    "name": "Dm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from freesound:465915 (+5.03 st); C4 from freesound:465914 (+3.01 st); F4 from freesound:465913 (-4.01 st); A4 from freesound:465913 (-0.01 st); E5 from freesound:465912 (-5.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-bbmaj9.wav",
+    "name": "Bbmaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from freesound:465915 (+1.03 st); D4 from freesound:465914 (+5.01 st); F4 from freesound:465913 (-4.01 st); A4 from freesound:465913 (-0.01 st); C5 from freesound:465913 (+2.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-gm9.wav",
+    "name": "Gm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G2 from freesound:465915 (-1.97 st); Bb3 from freesound:465914 (+1.01 st); D4 from freesound:465914 (+5.01 st); F4 from freesound:465913 (-4.01 st); A4 from freesound:465913 (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-c6-9.wav",
+    "name": "C6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from freesound:465915 (+3.03 st); E4 from freesound:465913 (-5.01 st); G4 from freesound:465913 (-2.01 st); A4 from freesound:465913 (-0.01 st); D5 from freesound:465913 (+4.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-d.wav",
+    "name": "Bass D",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D2 from sneakybass_d3_finger_rr1.wav (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_d3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-bb.wav",
+    "name": "Bass Bb",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from sneakybass_bb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_bb3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from freesound:465914 (-3.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from freesound:465914 (-1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from freesound:465914 (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from freesound:465914 (+3.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from freesound:465914 (+5.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from freesound:465913 (-4.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from freesound:465913 (-2.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from freesound:465913 (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from freesound:465913 (+2.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from freesound:465913 (+4.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:465912 (-4.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from freesound:465912 (-2.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:465912 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-c6.wav",
+    "name": "C6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C6 from freesound:465912 (+2.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-d6.wav",
+    "name": "D6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D6 from freesound:465912 (+4.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-f6.wav",
+    "name": "F6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F6 from freesound:465912 (+7.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-f2.wav",
+    "name": "F2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F2 from sneakybass_f3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_f3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-g2.wav",
+    "name": "G2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G2 from sneakybass_g3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_g3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-a2.wav",
+    "name": "A2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from sneakybass_a3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_a3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-c3.wav",
+    "name": "C3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from sneakybass_c4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-d3.wav",
+    "name": "D3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_d4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from sneakybass_f4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_f4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_g4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_a4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from sneakybass_c5_finger_rr1.wav (+5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from sneakybass_c5_finger_rr1.wav (+7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_a4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from sneakybass_c5_finger_rr1.wav (+5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from Vibes_soft_G3_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_G3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from Vibes_soft_G3_v2_rr1_Main.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_G3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from Vibes_soft_B3_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_B3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from Vibes_soft_D4_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_D4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from Vibes_soft_F4_v2_rr1_Main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_F4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from Vibes_soft_F4_v2_rr1_Main.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_F4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from Vibes_soft_A4_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_A4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-c6.wav",
+    "name": "C6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C6 from Vibes_soft_C5_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-d6.wav",
+    "name": "D6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D6 from Vibes_soft_C5_v2_rr1_Main.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-f6.wav",
+    "name": "F6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F6 from Vibes_soft_E5_v2_rr1_Main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-g6.wav",
+    "name": "G6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G6 from Vibes_soft_E5_v2_rr1_Main.wav (+2.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from Vibes_soft_A4_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_A4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-c6.wav",
+    "name": "C6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C6 from Vibes_soft_C5_v2_rr1_Main.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-d6.wav",
+    "name": "D6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D6 from Vibes_soft_C5_v2_rr1_Main.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-f6.wav",
+    "name": "F6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F6 from Vibes_soft_E5_v2_rr1_Main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  }
+]

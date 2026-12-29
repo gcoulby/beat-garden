@@ -198,6 +198,7 @@ async function instNote(inst, midi, vel, rrSeed = 0) {
     const hz = D.detectPitch(audio);
     const m = hz ? D.hzToMidi(hz) : null;
     s.tuned = m != null && Math.abs(m - s.midi) < 0.7 ? m : s.midi;
+    if (m != null && Math.abs(m - s.midi) >= 0.7 && Math.abs(m - s.midi) < 5) log(`  WARNING ${inst.name} ${s.path}: measured ${m.toFixed(2)}, expected ${s.midi}; using its name`);
   }
   const st = D.onset(audio, -45);
   const shift = midi - s.tuned;

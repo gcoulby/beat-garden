@@ -1,0 +1,1299 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_kick_snoff_vl4_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_center_vl30.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_closed_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_open_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-side-stick.wav",
+    "name": "Side stick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_crossstick_vl12.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-vinyl-pop.wav",
+    "name": "Vinyl pop",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "snapcracklepop.wav",
+        "author": "dayvonjersen",
+        "source": "freesound",
+        "freesound_id": 156340,
+        "url": "https://freesound.org/people/dayvonjersen/sounds/156340/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-shaker.wav",
+    "name": "Shaker",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Mid_ShakerDouble_Down_rr1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-crackle.wav",
+    "name": "Crackle",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 3.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Vinyl Crackle 1.wav",
+        "author": "scottyhigh20",
+        "source": "freesound",
+        "freesound_id": 493122,
+        "url": "https://freesound.org/people/scottyhigh20/sounds/493122/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-bbm9.wav",
+    "name": "Bbm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from FMPiano_G#2_vl2.wav (+1.99 st); Ab3 from FMPiano_G#3_vl2.wav (-0.01 st); C#4 from FMPiano_C4_vl2.wav (+0.99 st); F4 from FMPiano_E4_vl2.wav (+0.99 st); C5 from FMPiano_C5_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "FMPiano_G#2_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%232_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_G#3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_C4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_E4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_C5_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-f-maj9.wav",
+    "name": "F#maj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from FMPiano_E2_vl2.wav (+1.98 st); Bb3 from FMPiano_C4_vl2.wav (-2.01 st); C#4 from FMPiano_C4_vl2.wav (+0.99 st); F4 from FMPiano_E4_vl2.wav (+0.99 st); Ab4 from FMPiano_G#4_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "FMPiano_E2_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E2_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_C4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_E4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_G#4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-ebm9.wav",
+    "name": "Ebm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb2 from FMPiano_E2_vl2.wav (-1.02 st); F#3 from FMPiano_G#3_vl2.wav (-2.01 st); Bb3 from FMPiano_G#3_vl2.wav (+1.99 st); C#4 from FMPiano_C4_vl2.wav (+0.99 st); F4 from FMPiano_E4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "FMPiano_E2_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E2_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_G#3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_C4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_E4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-ab6-9.wav",
+    "name": "Ab6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from FMPiano_G#2_vl2.wav (-0.01 st); C4 from FMPiano_C4_vl2.wav (-0.01 st); Eb4 from FMPiano_E4_vl2.wav (-1.01 st); F4 from FMPiano_E4_vl2.wav (+0.99 st); Bb4 from FMPiano_G#4_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "FMPiano_G#2_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%232_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_C4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_E4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "FMPiano_G#4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-bb.wav",
+    "name": "Bass Bb",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb1 from sneakybass_bb2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_bb2_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb2_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-f-.wav",
+    "name": "Bass F#",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from sneakybass_gb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sneakybass_gb3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from FMPiano_C3_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_C3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C3_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from FMPiano_E3_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_E3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from FMPiano_E3_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_E3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from FMPiano_G#3_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_G#3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from FMPiano_G#3_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_G#3_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from FMPiano_C4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_C4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from FMPiano_E4_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_E4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from FMPiano_E4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_E4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from FMPiano_G#4_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_G#4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-bb4.wav",
+    "name": "Bb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb4 from FMPiano_G#4_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_G#4_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from FMPiano_C5_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_C5_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from FMPiano_E5_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_E5_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E5_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from FMPiano_E5_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_E5_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E5_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from FMPiano_G#5_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_G#5_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from FMPiano_G#5_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_G#5_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from FMPiano_C6_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "FMPiano_C6_vl2.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C6_vl2.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-cs2.wav",
+    "name": "C#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#2 from sneakybass_db3_finger_rr1.wav (+0.34 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_db3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_db3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-eb2.wav",
+    "name": "Eb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb2 from sneakybass_eb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_eb3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-f2.wav",
+    "name": "F2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F2 from sneakybass_f3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_f3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-ab2.wav",
+    "name": "Ab2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from sneakybass_ab3_finger_rr1.wav (-0.29 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_ab3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-bb2.wav",
+    "name": "Bb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from sneakybass_bb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_bb3_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb3_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from sneakybass_db4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_db4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_db4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from sneakybass_eb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_eb4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from sneakybass_f4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_f4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from sneakybass_ab4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_ab4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from sneakybass_bb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_bb4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from sneakybass_c5_finger_rr1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from sneakybass_c5_finger_rr1.wav (+3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from sneakybass_f4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_f4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from sneakybass_ab4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_ab4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_ab4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from sneakybass_bb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_bb4_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb4_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from sneakybass_c5_finger_rr1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "sneakybass_c5_finger_rr1.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.sneakybass",
+        "url": "https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from Vibes_soft_C3_v2_rr1_Main.wav (+0.36 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from Vibes_soft_E3_v2_rr1_Main.wav (-0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from Vibes_soft_E3_v2_rr1_Main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from Vibes_soft_G3_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_G3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_G3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-bb4.wav",
+    "name": "Bb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb4 from Vibes_soft_B3_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_B3_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_B3_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from Vibes_soft_D4_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_D4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from Vibes_soft_D4_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_D4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_D4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from Vibes_soft_F4_v2_rr1_Main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_F4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from Vibes_soft_A4_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_A4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from Vibes_soft_A4_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_A4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from Vibes_soft_C5_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-eb6.wav",
+    "name": "Eb6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb6 from Vibes_soft_E5_v2_rr1_Main.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_E5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_E5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from Vibes_soft_F4_v2_rr1_Main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_F4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_F4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from Vibes_soft_A4_v2_rr1_Main.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_A4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from Vibes_soft_A4_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_A4_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_A4_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from Vibes_soft_C5_v2_rr1_Main.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Vibes_soft_C5_v2_rr1_Main.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Vibraphone/Soft%20Mallets/Vibes_soft_C5_v2_rr1_Main.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  }
+]

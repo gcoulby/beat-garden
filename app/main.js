@@ -9,6 +9,9 @@ import { Koi } from './koi.js';
 import { Dino } from './dino.js';
 import { Garden } from './garden.js';
 import { Sea } from './sea.js';
+import { Space } from './space.js';
+import { Bakery } from './bakery.js';
+import { Roof } from './roof.js';
 import { MoleBand, SPEEDS } from './moles.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
@@ -39,7 +42,7 @@ const engine = new Engine();
 const mic = new Mic(engine.ctx);
 let scene, project, projects = [], edits, beat, pendingChar = null, kits = [], charIndex = 0, idleSfx = null, ready = false;
 // Scenes (h1's presets): each has its own picture. The view is swapped when the scene changes.
-const VIEWS = { 'frog-pond': Pond, 'record-shop': Shop, 'fox-den': Den, 'koi-pond': Koi, 'dino-valley': Dino, 'night-garden': Garden, 'underwater-band': Sea };
+const VIEWS = { 'frog-pond': Pond, 'record-shop': Shop, 'fox-den': Den, 'koi-pond': Koi, 'dino-valley': Dino, 'night-garden': Garden, 'underwater-band': Sea, 'space-station': Space, 'night-bakery': Bakery, 'rooftops': Roof };
 let view = new SceneView($('#pond')), sceneInfo = [], switching = null;   // an empty view until the first scene loads
 const sceneCache = new Map();
 let mode = 'play', sel = 0, bpm = 80, swing = 0.5;

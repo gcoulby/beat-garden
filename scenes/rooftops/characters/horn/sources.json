@@ -1,0 +1,1298 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "k_vl8_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl8_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sn_center_vl8_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/center/top/sn_center_vl8_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "ht_tc_vl6_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/tc/cl/ht_tc_vl6_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "ht_ho_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-side-stick.wav",
+    "name": "Side stick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_crossstick_vl12.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-snap.wav",
+    "name": "Snap",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Snap lofi.wav",
+        "author": "Sami_Kullström",
+        "source": "freesound",
+        "freesound_id": 523178,
+        "url": "https://freesound.org/people/Sami_Kullstr%C3%B6m/sounds/523178/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-shaker.wav",
+    "name": "Shaker",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Mid_ShakerDouble_Down_rr1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-city.wav",
+    "name": "City",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 60.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "City Ambience Distant Stereo.wav",
+        "author": "Yakobb1",
+        "source": "freesound",
+        "freesound_id": 495866,
+        "url": "https://freesound.org/people/Yakobb1/sounds/495866/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-bbm9.wav",
+    "name": "Bbm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from freesound:465915 (+1.03 st); Ab3 from freesound:465914 (-0.99 st); C#4 from freesound:465914 (+4.01 st); F4 from freesound:465913 (-4.01 st); C5 from freesound:465913 (+2.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-f-maj9.wav",
+    "name": "F#maj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from freesound:465915 (-2.97 st); Bb3 from freesound:465914 (+1.01 st); C#4 from freesound:465914 (+4.01 st); F4 from freesound:465913 (-4.01 st); Ab4 from freesound:465913 (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-ebm9.wav",
+    "name": "Ebm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb2 from freesound:465915 (-5.97 st); F#3 from freesound:465914 (-2.99 st); Bb3 from freesound:465914 (+1.01 st); C#4 from freesound:465914 (+4.01 st); F4 from freesound:465913 (-4.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-ab6-9.wav",
+    "name": "Ab6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from freesound:465915 (-0.97 st); C4 from freesound:465914 (+3.01 st); Eb4 from freesound:465914 (+6.01 st); F4 from freesound:465913 (-4.01 st); Bb4 from freesound:465913 (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-bb.wav",
+    "name": "Bass Bb",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb1 from pizz_bb1_fa.wav (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "pizz_bb1_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-f-.wav",
+    "name": "Bass F#",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from pizz_f2_fa.wav (+0.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from freesound:465915 (+4.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from freesound:465915 (+6.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "001-Pianet T A1.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465915,
+        "url": "https://freesound.org/people/tarane468/sounds/465915/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from freesound:465914 (-3.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from freesound:465914 (-0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from freesound:465914 (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from freesound:465914 (+4.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from freesound:465914 (+6.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "002-Pianet T A2.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465914,
+        "url": "https://freesound.org/people/tarane468/sounds/465914/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from freesound:465913 (-4.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:465913 (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-bb4.wav",
+    "name": "Bb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb4 from freesound:465913 (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:465913 (+3.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:465913 (+5.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "003-Pianet T A3.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465913,
+        "url": "https://freesound.org/people/tarane468/sounds/465913/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:465912 (-4.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:465912 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from freesound:465912 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from freesound:465912 (+3.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "004-Pianet T A4.wav",
+        "author": "tarane468",
+        "source": "freesound",
+        "freesound_id": 465912,
+        "url": "https://freesound.org/people/tarane468/sounds/465912/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-cs2.wav",
+    "name": "C#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#2 from pizz_d2_fa.wav (-1.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_d2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-eb2.wav",
+    "name": "Eb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb2 from pizz_d2_fa.wav (+0.77 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_d2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-f2.wav",
+    "name": "F2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F2 from pizz_f2_fa.wav (-0.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-ab2.wav",
+    "name": "Ab2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from pizz_a2_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-bb2.wav",
+    "name": "Bb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from pizz_a2_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from pizz_c3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_c3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from pizz_e3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from pizz_e3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from pizz_g3_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from pizz_a3_fa.wav (+0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from pizz_a3_fa.wav (+3.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from pizz_e3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from pizz_e3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from pizz_g3_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from pizz_a3_fa.wav (+0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from pizz_a3_fa.wav (+3.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from freesound:374056 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - C4 (Sum_SHTrumpet_harmonM-sus_C3_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374056,
+        "url": "https://freesound.org/people/sgossner/sounds/374056/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from freesound:374057 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - D#4 (Sum_SHTrumpet_harmonM-sus_D#3_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374057,
+        "url": "https://freesound.org/people/sgossner/sounds/374057/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from freesound:374057 (+1.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - D#4 (Sum_SHTrumpet_harmonM-sus_D#3_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374057,
+        "url": "https://freesound.org/people/sgossner/sounds/374057/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:374060 (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - G4 (Sum_SHTrumpet_harmonM-sus_G#3_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374060,
+        "url": "https://freesound.org/people/sgossner/sounds/374060/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-bb4.wav",
+    "name": "Bb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb4 from freesound:374054 (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - A#4 (Sum_SHTrumpet_harmonM-sus_A#3_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374054,
+        "url": "https://freesound.org/people/sgossner/sounds/374054/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:374058 (-0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - D5 (Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374058,
+        "url": "https://freesound.org/people/sgossner/sounds/374058/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:374058 (+1.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - D5 (Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374058,
+        "url": "https://freesound.org/people/sgossner/sounds/374058/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:374059 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - E#5 (Sum_SHTrumpet_harmonM-sus_F4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374059,
+        "url": "https://freesound.org/people/sgossner/sounds/374059/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:374055 (-1.08 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - A5 (Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374055,
+        "url": "https://freesound.org/people/sgossner/sounds/374055/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from freesound:374055 (+0.92 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - A5 (Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374055,
+        "url": "https://freesound.org/people/sgossner/sounds/374055/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:374058 (-0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - D5 (Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374058,
+        "url": "https://freesound.org/people/sgossner/sounds/374058/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:374058 (+1.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - D5 (Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374058,
+        "url": "https://freesound.org/people/sgossner/sounds/374058/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:374059 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - E#5 (Sum_SHTrumpet_harmonM-sus_F4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374059,
+        "url": "https://freesound.org/people/sgossner/sounds/374059/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:374055 (-1.08 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - A5 (Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374055,
+        "url": "https://freesound.org/people/sgossner/sounds/374055/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from freesound:374055 (+0.92 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - A5 (Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374055,
+        "url": "https://freesound.org/people/sgossner/sounds/374055/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from freesound:374055 (+3.92 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Trumpet - harmon mute sustain - A5 (Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav)",
+        "author": "sgossner",
+        "source": "freesound",
+        "freesound_id": 374055,
+        "url": "https://freesound.org/people/sgossner/sounds/374055/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

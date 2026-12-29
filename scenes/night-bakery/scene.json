@@ -1,0 +1,39 @@
+{
+  "id": "night-bakery",
+  "name": "Night bakery",
+  "look": "night",
+  "icon": "bakery",
+  "characters": [
+    {
+      "id": "dusty",
+      "name": "Dusty dough",
+      "kit": "characters/dusty/kit.json",
+      "project": "projects/dusty-dough.json",
+      "colour": "#e9a86b"
+    },
+    {
+      "id": "warm",
+      "name": "Warm oven",
+      "kit": "characters/warm/kit.json",
+      "project": "projects/warm-oven.json",
+      "colour": "#ff9b85"
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen band",
+      "kit": "characters/kitchen/kit.json",
+      "project": "projects/kitchen-band.json",
+      "colour": "#ffd6a5"
+    },
+    {
+      "id": "bells",
+      "name": "Bell bakery",
+      "kit": "characters/bells/kit.json",
+      "project": "projects/bell-bakery.json",
+      "colour": "#fdffb6"
+    }
+  ],
+  "sfx": {
+    "ding": "sfx/ding.wav"
+  }
+}

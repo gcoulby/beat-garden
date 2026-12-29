@@ -1,0 +1,39 @@
+{
+  "id": "space-station",
+  "name": "Space station",
+  "look": "night",
+  "icon": "space",
+  "characters": [
+    {
+      "id": "soft",
+      "name": "Soft pads",
+      "kit": "characters/soft/kit.json",
+      "project": "projects/soft-pads.json",
+      "colour": "#c77dff"
+    },
+    {
+      "id": "deep",
+      "name": "Deep bass",
+      "kit": "characters/deep/kit.json",
+      "project": "projects/deep-bass.json",
+      "colour": "#5e60ce"
+    },
+    {
+      "id": "glassy",
+      "name": "Glassy keys",
+      "kit": "characters/glassy/kit.json",
+      "project": "projects/glassy-keys.json",
+      "colour": "#64dfdf"
+    },
+    {
+      "id": "bleeps",
+      "name": "Bleeps",
+      "kit": "characters/bleeps/kit.json",
+      "project": "projects/bleeps.json",
+      "colour": "#ff6bcb"
+    }
+  ],
+  "sfx": {
+    "blip": "sfx/blip.wav"
+  }
+}

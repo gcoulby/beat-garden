@@ -2,6 +2,23 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Scene: space station (an alien waving from a porthole, with a ringed planet)
+  space: svg('<circle cx="32" cy="32" r="30" fill="#1a1440"/><circle cx="12" cy="14" r="1.4" fill="#fff"/><circle cx="52" cy="10" r="1.2" fill="#fff"/><circle cx="56" cy="50" r="1.3" fill="#fff"/>'
+    + '<circle cx="50" cy="20" r="7" fill="#ff9fb7"/><ellipse cx="50" cy="20" rx="12" ry="3" fill="none" stroke="#ffe0b0" stroke-width="1.6" transform="rotate(-20 50 20)"/>'
+    + '<circle cx="28" cy="36" r="17" fill="#2b3150"/><circle cx="28" cy="36" r="14" fill="#7c8cff"/><circle cx="28" cy="36" r="14" fill="none" stroke="#c3cae6" stroke-width="3"/>'
+    + '<path d="M24 30 Q22 24 20 22 M32 30 Q34 24 36 22" stroke="#80ffdb" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="28" cy="40" rx="8" ry="9" fill="#80ffdb"/>'
+    + '<circle cx="28" cy="37" r="3.2" fill="#fff"/><circle cx="28" cy="37.5" r="1.6" fill="#1b1418"/><path d="M25 43 Q28 45 31 43" stroke="#5a2430" stroke-width="1.4" fill="none" stroke-linecap="round"/>'),
+  // Scene: night bakery (a puffed loaf in a baker's hat, by moonlight)
+  bakery: svg('<circle cx="32" cy="32" r="30" fill="#5a3b38"/><circle cx="48" cy="16" r="6" fill="#fff3c4"/>'
+    + '<rect x="16" y="10" width="20" height="14" rx="4" fill="#fff"/><circle cx="18" cy="11" r="5" fill="#fff"/><circle cx="26" cy="9" r="6" fill="#fff"/><circle cx="34" cy="11" r="5" fill="#fff"/>'
+    + '<path d="M8 50 C8 26 56 26 56 50 Z" fill="#d89a5a"/><path d="M8 50 C8 30 40 28 44 32" fill="none" stroke="#f0c48a" stroke-width="3" stroke-linecap="round"/>'
+    + '<path d="M20 38 L24 33 M30 37 L34 32 M40 38 L44 33" stroke="#fff1d8" stroke-width="2.6" stroke-linecap="round"/><rect x="6" y="50" width="52" height="5" rx="2" fill="#8a5a3c"/>'),
+  // Scene: city rooftops (lit windows, a pigeon on the ledge)
+  roof: svg('<circle cx="32" cy="32" r="30" fill="#6b3f7a"/><circle cx="48" cy="14" r="5" fill="#fff3c4"/>'
+    + '<rect x="8" y="26" width="22" height="36" fill="#7a4a52"/><rect x="32" y="32" width="24" height="30" fill="#4f5d75"/>'
+    + '<rect x="12" y="32" width="6" height="6" fill="#ffd166"/><rect x="21" y="32" width="6" height="6" fill="#ff8fab"/><rect x="12" y="43" width="6" height="6" fill="#7bdff2"/><rect x="21" y="43" width="6" height="6" fill="#ffd166"/>'
+    + '<rect x="36" y="38" width="7" height="6" fill="#c77dff"/><rect x="46" y="38" width="7" height="6" fill="#80ed99"/><rect x="36" y="48" width="7" height="6" fill="#ffd166"/>'
+    + '<ellipse cx="20" cy="22" rx="6" ry="4" fill="#b7b9c6"/><circle cx="25" cy="18" r="2.8" fill="#b7b9c6"/><circle cx="26" cy="17.5" r="0.9" fill="#1b1418"/><path d="M27.5 18 L30 19 L27.5 19.8 Z" fill="#ff9f43"/><rect x="6" y="25" width="26" height="2.5" fill="#5a3640"/>'),
   // Scene: night garden (a flower opening under the moon, with fireflies)
   garden: svg('<circle cx="32" cy="32" r="30" fill="#23285a"/><circle cx="46" cy="16" r="7" fill="#fff6d8"/>'
     + '<path d="M32 60 Q32 46 32 38" stroke="#3d7a5a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="25" cy="50" rx="7" ry="3" fill="#4f8f6a" transform="rotate(25 25 50)"/>'

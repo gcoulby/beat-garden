@@ -1,0 +1,143 @@
+# Deep bass: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Kick 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561259/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 2 Snare**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Snare 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561507/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 3 Hat**: cut from 0.000 s for 0.3 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Hat 7.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561244/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 4 Open hat**: cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_ho_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Bleep**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - SciFi Inspect Sound, UI, or In-Game Notification 01.wav by LilMati (https://freesound.org/people/LilMati/sounds/657945/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Blip**: F4 from freesound:303281 (-1.27 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Jupiter 4 - Blip Lead - F5 (Blip Lead-78-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/303281/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Engine hum**: cut from 10.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Spaceship Ambience  by nick121087 (https://freesound.org/people/nick121087/sounds/234316/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Fm9**: F3 from freesound:307948 (-1.04 st); Eb4 from freesound:307957 (-0.04 st); Ab4 from freesound:307963 (-1.05 st); C5 from freesound:307966 (+0.05 st); G5 from freesound:307966 (+7.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland JX-8P - Dark Pad Chorus - F4 (66F#3-3HDY.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307948/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - D#5 (75D#4-3IVS.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307957/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - A5 (81A4-P0PN.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307963/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 C#maj9**: C#3 from freesound:307942 (+0.95 st); F4 from freesound:307960 (-0.97 st); Ab4 from freesound:307963 (-1.05 st); C5 from freesound:307966 (+0.05 st); Eb5 from freesound:307966 (+3.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland JX-8P - Dark Pad Chorus - C4 (60C3-CLE6.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307942/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - F5 (78F#4-BVCU.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307960/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - A5 (81A4-P0PN.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307963/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 Bbm9**: Bb2 from freesound:307939 (+1.05 st); C#4 from freesound:307954 (+0.95 st); F4 from freesound:307960 (-0.97 st); Ab4 from freesound:307963 (-1.05 st); C5 from freesound:307966 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland JX-8P - Dark Pad Chorus - A3 (57A2-06GL.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307939/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - C5 (72C4-J2TB.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307954/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - F5 (78F#4-BVCU.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307960/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - A5 (81A4-P0PN.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307963/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 Eb6/9**: Eb3 from freesound:307945 (-0.05 st); G4 from freesound:307960 (+1.03 st); Bb4 from freesound:307963 (+0.95 st); C5 from freesound:307966 (+0.05 st); F5 from freesound:307966 (+5.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland JX-8P - Dark Pad Chorus - D#4 (63D#3-N2MG.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307945/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - F5 (78F#4-BVCU.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307960/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - A5 (81A4-P0PN.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307963/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass F**: F1 from freesound:314800 (-0.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Yamaha CS-30L - Space Bass - E#2 (Space Bass-41-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314800/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 14 Bass C#**: C#2 from freesound:314809 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314809/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 Ab2**: Ab2 from freesound:307939 (-0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - A3 (57A2-06GL.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307939/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 Bb2**: Bb2 from freesound:307939 (+1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - A3 (57A2-06GL.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307939/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 C3**: C3 from freesound:307942 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - C4 (60C3-CLE6.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307942/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 Eb3**: Eb3 from freesound:307945 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - D#4 (63D#3-N2MG.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307945/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 F3**: F3 from freesound:307948 (-1.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - F4 (66F#3-3HDY.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307948/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 Ab3**: Ab3 from freesound:307951 (-1.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - A4 (69A3-RDAA.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307951/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 Bb3**: Bb3 from freesound:307951 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - A4 (69A3-RDAA.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307951/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 C4**: C4 from freesound:307954 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - C5 (72C4-J2TB.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307954/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 Eb4**: Eb4 from freesound:307957 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - D#5 (75D#4-3IVS.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307957/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 F4**: F4 from freesound:307960 (-0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - F5 (78F#4-BVCU.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307960/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 Ab4**: Ab4 from freesound:307963 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - A5 (81A4-P0PN.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307963/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 Bb4**: Bb4 from freesound:307963 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - A5 (81A4-P0PN.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307963/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 C5**: C5 from freesound:307966 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 Eb5**: Eb5 from freesound:307966 (+3.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 F5**: F5 from freesound:307966 (+5.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 Ab5**: Ab5 from freesound:307966 (+8.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland JX-8P - Dark Pad Chorus - C6 (84C5-E92B.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/307966/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 Ab1**: Ab1 from freesound:314803 (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - G2 (Space Bass-44-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314803/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 2 Bb1**: Bb1 from freesound:314806 (-1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B2 (Space Bass-47-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314806/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 3 C2**: C2 from freesound:314806 (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B2 (Space Bass-47-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314806/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 4 Eb2**: Eb2 from freesound:314809 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314809/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 5 F2**: F2 from freesound:314812 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314812/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 6 Ab2**: Ab2 from freesound:314815 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - G3 (Space Bass-56-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314815/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 7 Bb2**: Bb2 from freesound:314818 (-1.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B3 (Space Bass-59-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314818/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 8 C3**: C3 from freesound:314818 (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B3 (Space Bass-59-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314818/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 9 Eb3**: Eb3 from freesound:314821 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 10 F3**: F3 from freesound:314821 (+2.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 11 Ab3**: Ab3 from freesound:314821 (+5.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 12 Bb3**: Bb3 from freesound:314821 (+7.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 13 C3**: C3 from freesound:314818 (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B3 (Space Bass-59-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314818/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 14 Eb3**: Eb3 from freesound:314821 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 15 F3**: F3 from freesound:314821 (+2.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 16 Ab3**: Ab3 from freesound:314821 (+5.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 1 Ab3**: Ab3 from freesound:296127 (-1.17 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296127/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 2 Bb3**: Bb3 from freesound:296127 (+0.83 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296127/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 3 C4**: C4 from freesound:296133; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296133/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 4 Eb4**: Eb4 from freesound:296139; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#5 (Bell Piano-75-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296139/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 5 F4**: F4 from freesound:296145 (-0.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F5 (Bell Piano-78-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296145/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 6 Ab4**: Ab4 from freesound:296151 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296151/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 7 Bb4**: Bb4 from freesound:296151 (+1.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296151/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 8 C5**: C5 from freesound:296157 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 9 Eb5**: Eb5 from freesound:296163 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296163/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 10 F5**: F5 from freesound:296169 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 11 Ab5**: Ab5 from freesound:296169 (+2.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 12 Bb5**: Bb5 from freesound:296169 (+4.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 13 C5**: C5 from freesound:296157 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 14 Eb5**: Eb5 from freesound:296163 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296163/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 15 F5**: F5 from freesound:296169 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 16 Ab5**: Ab5 from freesound:296169 (+2.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.

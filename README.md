@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js` and `app/sea.js` draw each scene. `app/moles.js` is the Mole band game.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js`, `app/sea.js`, `app/space.js`, `app/bakery.js` and `app/roof.js` draw each scene. `app/moles.js` is the Mole band game.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -155,6 +155,53 @@ A hit wakes that player at once. Kelp sways to the beat, light ripples down from
 | 4 Bubble band (the extra) | boom bap; bubbles, drop, plink, splash | marimba | double bass | tuned water drops | 94 |
 
 The whale is taure's "Whalesong" (Freesound 361423, CC0). The part used sings on Bb, so it sits in key without pitching. Build the kits with `node tools/kit-builder/build.mjs scenes/underwater-band/recipe.mjs`.
+
+### Space station
+
+A station floats over a ringed planet with 16 portholes. Each porthole has a small alien in its pad's colour, with one, two or three eyes. A hit lights that porthole and wakes the alien at once, and it does its own move: a wave, a bounce, a spin or a gum bubble. Little ships drift past on the first beat of each bar, and the busier the beat, the more ships come. The beacon on the antenna blinks in time. Left alone, the aliens doze and now and then one peeks up with a soft blip. The key is F minor (Ab major pentatonic).
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Soft pads | Virtuosity lo-fi; side stick, blip, shaker, space | Roland Juno 6 pad | CS-30L Space Bass, filtered to a sub | Chroma Polaris "Gentlekeys" | 84 |
+| 2 Deep bass | boom bap; bleep, blip, shaker, engine hum | Roland JX-8P dark pad | CS-30L Space Bass | Korg Z1 bell pad | 94 |
+| 3 Glassy keys | Big Rusty; woodblock, blip, tambourine, space | Gentlekeys | Juno 6 saw bass | Korg Z1 bell pad | 72 |
+| 4 Bleeps (the extra) | boom bap; bleep, blip, digital, rocket | Korg Z1 bell pad | CS-30L Space Bass, filtered | Jupiter 4 blips | 90 |
+
+The synths are recorded multisamples of real hardware, from modularsamples' CC0 packs on Freesound. The packs' note labels slip a semitone from E# upwards, so the recipe uses the MIDI number in each file name. The kit builder now warns when a note measures away from its name.
+
+### Night bakery
+
+Shelves at night hold 16 things: loaves, buns, cakes, jars, bells and whisks, each touched with its pad's colour. A hit makes that thing do its job at once:
+
+- a loaf or bun puffs flour;
+- a jar's lid pops off;
+- a bell swings and rings a note;
+- a whisk spins;
+- a cake's candle lights.
+
+The sleepy baker hops over to it, and a new hit sends the baker straight to the next. Loaves and buns rise a little with every beat. Left alone, the baker goes back to the oven and nods off, and the oven dings now and then. The key is D minor (F major pentatonic).
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Dusty dough | Virtuosity lo-fi; side stick, pot, whisk, kitchen at night | Pianet electric piano | Sneakybass | vibes | 84 |
+| 2 Warm oven | Big Rusty brushes; wooden spoon, flour thump, shaker, ticking clock | FM piano | double bass | hand chimes | 92 |
+| 3 Kitchen band (the extra) | boom bap; pan, jar pop, whisk, oven ding | marimba | double bass | marimba | 72 |
+| 4 Bell bakery | Big Rusty; triangle, glass ding, sleigh bells, hand bell | hand chimes | Sneakybass | vibes | 90 |
+
+### City rooftops
+
+A block of four buildings has 16 lit windows, each in its pad's colour, with a cat, a kid, a plant or a DJ inside. A hit lights a window up at once, and whoever is inside dances. A train crosses the bridge at the back on the first beat of each bar, and pigeons on the window sills bob to the beat. Left alone, the windows dim one by one and a pigeon coos. The key is Bb minor (Db major pentatonic).
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Rooftop hip hop | boom bap; snap, scratch, tambourine, city | Pianet electric piano | Sneakybass as a sub | harmon-muted trumpet | 90 |
+| 2 Vinyl chops | Virtuosity lo-fi; side stick, vinyl pop, shaker, crackle | FM piano, short chopped stabs | Sneakybass | vibes | 96 |
+| 3 Muted horn | Big Rusty; side stick, snap, shaker, city | Pianet | double bass | harmon-muted trumpet | 76 |
+| 4 Pigeon party (the extra) | boom bap; pigeon coo, scratch, tambourine, train | marimba | Sneakybass as a sub | harmon-muted trumpet | 92 |
+
+The muted trumpet is from sgossner's (the VCSL author's) CC0 pack on Freesound.
+
+The recipes for these three scenes share `tools/kit-builder/recipe-kit.mjs`, which holds the common sources, pad layout and chords, moved to each scene's key. The beats are the koi pond's, transposed, until the final pass on all the beats.
 
 ### Mole band (a grid game)
 

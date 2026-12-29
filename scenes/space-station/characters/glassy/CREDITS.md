@@ -1,0 +1,134 @@
+# Glassy keys: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - k_vl8_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl8_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sn_center_vl8_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/center/top/sn_center_vl8_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_tc_vl6_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/tc/cl/ht_tc_vl6_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_ho_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Woodblock**: cut from 0.022 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - wood_click_mp.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Woodblock/wood_click_mp.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 6 Blip**: F4 from freesound:303281 (-1.27 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Jupiter 4 - Blip Lead - F5 (Blip Lead-78-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/303281/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Tambourine**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Tambourine_Single_Hit_1.wav by radiopassiveboy (https://freesound.org/people/radiopassiveboy/sounds/219266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Space**: cut from 70.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Space Ambience.wav by Sonicfreak (https://freesound.org/people/Sonicfreak/sounds/174450/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Fm9**: F3 from freesound:286211 (-7.04 st); Ab3 from freesound:286211 (-4.04 st); C4 from freesound:286211 (-0.04 st); Eb4 from freesound:286214 (-0.05 st); G4 from freesound:286217 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286214/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286217/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 C#maj9**: C#3 from freesound:286211 (-11.04 st); F3 from freesound:286211 (-7.04 st); Ab3 from freesound:286211 (-4.04 st); C4 from freesound:286211 (-0.04 st); Eb4 from freesound:286214 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286214/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 Bbm9**: Bb2 from freesound:286211 (-14.04 st); C#3 from freesound:286211 (-11.04 st); F3 from freesound:286211 (-7.04 st); Ab3 from freesound:286211 (-4.04 st); C4 from freesound:286211 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 Eb6/9**: Eb3 from freesound:286211 (-9.04 st); G3 from freesound:286211 (-5.04 st); Bb3 from freesound:286211 (-2.04 st); C4 from freesound:286211 (-0.04 st); F4 from freesound:286217 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286217/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass F**: F1 from freesound:302862 (-0.82 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Juno 6 - Saw Bass split - F2 (Saw Bass split-42-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302862/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 14 Bass C#**: C#2 from freesound:302868 (+1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Juno 6 - Saw Bass split - C3 (Saw Bass split-48-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302868/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 Ab2**: Ab2 from freesound:286211 (-16.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 Bb2**: Bb2 from freesound:286211 (-14.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 C3**: C3 from freesound:286211 (-12.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 Eb3**: Eb3 from freesound:286211 (-9.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 F3**: F3 from freesound:286211 (-7.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 Ab3**: Ab3 from freesound:286211 (-4.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 Bb3**: Bb3 from freesound:286211 (-2.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 C4**: C4 from freesound:286211 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 Eb4**: Eb4 from freesound:286214 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286214/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 F4**: F4 from freesound:286217 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286217/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 Ab4**: Ab4 from freesound:286220 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - A3 (57A2-9KAD.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286220/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 Bb4**: Bb4 from freesound:286220 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - A3 (57A2-9KAD.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286220/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 C5**: C5 from freesound:286223 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C4 (60C3-262R.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286223/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 Eb5**: Eb5 from freesound:286226 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - D#4 (63D#3-5UAT.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286226/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 F5**: F5 from freesound:286229 (-1.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - F4 (66F#3-YC98.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286229/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 Ab5**: Ab5 from freesound:286232 (-1.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - A4 (69A3-O3HJ.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286232/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 Ab1**: Ab1 from freesound:302865 (-0.82 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - A2 (Saw Bass split-45-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302865/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 2 Bb1**: Bb1 from freesound:302865 (+1.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - A2 (Saw Bass split-45-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302865/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 3 C2**: C2 from freesound:302868 (+0.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - C3 (Saw Bass split-48-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302868/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 4 Eb2**: Eb2 from freesound:302871 (+0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#3 (Saw Bass split-51-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302871/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 5 F2**: F2 from freesound:302874 (-0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - F3 (Saw Bass split-54-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302874/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 6 Ab2**: Ab2 from freesound:302877 (-0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - A3 (Saw Bass split-57-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302877/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 7 Bb2**: Bb2 from freesound:302877 (+1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - A3 (Saw Bass split-57-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302877/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 8 C3**: C3 from freesound:302880; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - C4 (Saw Bass split-60-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302880/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 9 Eb3**: Eb3 from freesound:302883; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302883/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 10 F3**: F3 from freesound:302883 (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302883/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 11 Ab3**: Ab3 from freesound:302883 (+5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302883/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 12 Bb2**: Bb2 from freesound:302877 (+1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - A3 (Saw Bass split-57-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302877/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 13 C3**: C3 from freesound:302880; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - C4 (Saw Bass split-60-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302880/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 14 Eb3**: Eb3 from freesound:302883; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302883/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 15 F3**: F3 from freesound:302883 (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302883/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 16 Ab3**: Ab3 from freesound:302883 (+5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302883/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 1 Ab3**: Ab3 from freesound:296127 (-1.17 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296127/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 2 Bb3**: Bb3 from freesound:296127 (+0.83 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296127/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 3 C4**: C4 from freesound:296133; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296133/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 4 Eb4**: Eb4 from freesound:296139; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#5 (Bell Piano-75-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296139/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 5 F4**: F4 from freesound:296145 (-0.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F5 (Bell Piano-78-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296145/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 6 Ab4**: Ab4 from freesound:296151 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296151/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 7 Bb4**: Bb4 from freesound:296151 (+1.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296151/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 8 C5**: C5 from freesound:296157 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 9 Eb5**: Eb5 from freesound:296163 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296163/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 10 F5**: F5 from freesound:296169 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 11 Ab5**: Ab5 from freesound:296169 (+2.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 12 Bb5**: Bb5 from freesound:296169 (+4.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 13 C5**: C5 from freesound:296157 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 14 Eb5**: Eb5 from freesound:296163 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296163/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 15 F5**: F5 from freesound:296169 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 16 Ab5**: Ab5 from freesound:296169 (+2.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.

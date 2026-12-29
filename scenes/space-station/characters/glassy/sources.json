@@ -1,0 +1,1277 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "k_vl8_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl8_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "sn_center_vl8_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/center/top/sn_center_vl8_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "ht_tc_vl6_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/tc/cl/ht_tc_vl6_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "ht_ho_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-woodblock.wav",
+    "name": "Woodblock",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.022 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "wood_click_mp.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Woodblock/wood_click_mp.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-blip.wav",
+    "name": "Blip",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from freesound:303281 (-1.27 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Jupiter 4 - Blip Lead - F5 (Blip Lead-78-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 303281,
+        "url": "https://freesound.org/people/modularsamples/sounds/303281/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-tambourine.wav",
+    "name": "Tambourine",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Tambourine_Single_Hit_1.wav",
+        "author": "radiopassiveboy",
+        "source": "freesound",
+        "freesound_id": 219266,
+        "url": "https://freesound.org/people/radiopassiveboy/sounds/219266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-space.wav",
+    "name": "Space",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 70.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Space Ambience.wav",
+        "author": "Sonicfreak",
+        "source": "freesound",
+        "freesound_id": 174450,
+        "url": "https://freesound.org/people/Sonicfreak/sounds/174450/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-fm9.wav",
+    "name": "Fm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from freesound:286211 (-7.04 st); Ab3 from freesound:286211 (-4.04 st); C4 from freesound:286211 (-0.04 st); Eb4 from freesound:286214 (-0.05 st); G4 from freesound:286217 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286214,
+        "url": "https://freesound.org/people/modularsamples/sounds/286214/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286217,
+        "url": "https://freesound.org/people/modularsamples/sounds/286217/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-c-maj9.wav",
+    "name": "C#maj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from freesound:286211 (-11.04 st); F3 from freesound:286211 (-7.04 st); Ab3 from freesound:286211 (-4.04 st); C4 from freesound:286211 (-0.04 st); Eb4 from freesound:286214 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286214,
+        "url": "https://freesound.org/people/modularsamples/sounds/286214/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-bbm9.wav",
+    "name": "Bbm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from freesound:286211 (-14.04 st); C#3 from freesound:286211 (-11.04 st); F3 from freesound:286211 (-7.04 st); Ab3 from freesound:286211 (-4.04 st); C4 from freesound:286211 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-eb6-9.wav",
+    "name": "Eb6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from freesound:286211 (-9.04 st); G3 from freesound:286211 (-5.04 st); Bb3 from freesound:286211 (-2.04 st); C4 from freesound:286211 (-0.04 st); F4 from freesound:286217 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286217,
+        "url": "https://freesound.org/people/modularsamples/sounds/286217/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-f.wav",
+    "name": "Bass F",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F1 from freesound:302862 (-0.82 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - F2 (Saw Bass split-42-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302862,
+        "url": "https://freesound.org/people/modularsamples/sounds/302862/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-c-.wav",
+    "name": "Bass C#",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#2 from freesound:302868 (+1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - C3 (Saw Bass split-48-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302868,
+        "url": "https://freesound.org/people/modularsamples/sounds/302868/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-ab2.wav",
+    "name": "Ab2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from freesound:286211 (-16.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-bb2.wav",
+    "name": "Bb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from freesound:286211 (-14.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-c3.wav",
+    "name": "C3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from freesound:286211 (-12.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from freesound:286211 (-9.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from freesound:286211 (-7.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from freesound:286211 (-4.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from freesound:286211 (-2.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from freesound:286211 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286211,
+        "url": "https://freesound.org/people/modularsamples/sounds/286211/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from freesound:286214 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286214,
+        "url": "https://freesound.org/people/modularsamples/sounds/286214/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from freesound:286217 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286217,
+        "url": "https://freesound.org/people/modularsamples/sounds/286217/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:286220 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - A3 (57A2-9KAD.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286220,
+        "url": "https://freesound.org/people/modularsamples/sounds/286220/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-bb4.wav",
+    "name": "Bb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb4 from freesound:286220 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - A3 (57A2-9KAD.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286220,
+        "url": "https://freesound.org/people/modularsamples/sounds/286220/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from freesound:286223 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - C4 (60C3-262R.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286223,
+        "url": "https://freesound.org/people/modularsamples/sounds/286223/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:286226 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - D#4 (63D#3-5UAT.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286226,
+        "url": "https://freesound.org/people/modularsamples/sounds/286226/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:286229 (-1.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - F4 (66F#3-YC98.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286229,
+        "url": "https://freesound.org/people/modularsamples/sounds/286229/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:286232 (-1.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Fender Chroma Polaris - Gentlekeys - A4 (69A3-O3HJ.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 286232,
+        "url": "https://freesound.org/people/modularsamples/sounds/286232/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-ab1.wav",
+    "name": "Ab1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab1 from freesound:302865 (-0.82 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - A2 (Saw Bass split-45-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302865,
+        "url": "https://freesound.org/people/modularsamples/sounds/302865/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-bb1.wav",
+    "name": "Bb1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb1 from freesound:302865 (+1.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - A2 (Saw Bass split-45-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302865,
+        "url": "https://freesound.org/people/modularsamples/sounds/302865/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-c2.wav",
+    "name": "C2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C2 from freesound:302868 (+0.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - C3 (Saw Bass split-48-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302868,
+        "url": "https://freesound.org/people/modularsamples/sounds/302868/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-eb2.wav",
+    "name": "Eb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb2 from freesound:302871 (+0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#3 (Saw Bass split-51-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302871,
+        "url": "https://freesound.org/people/modularsamples/sounds/302871/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-f2.wav",
+    "name": "F2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F2 from freesound:302874 (-0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - F3 (Saw Bass split-54-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302874,
+        "url": "https://freesound.org/people/modularsamples/sounds/302874/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-ab2.wav",
+    "name": "Ab2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from freesound:302877 (-0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - A3 (Saw Bass split-57-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302877,
+        "url": "https://freesound.org/people/modularsamples/sounds/302877/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-bb2.wav",
+    "name": "Bb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from freesound:302877 (+1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - A3 (Saw Bass split-57-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302877,
+        "url": "https://freesound.org/people/modularsamples/sounds/302877/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-c3.wav",
+    "name": "C3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from freesound:302880; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - C4 (Saw Bass split-60-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302880,
+        "url": "https://freesound.org/people/modularsamples/sounds/302880/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from freesound:302883; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302883,
+        "url": "https://freesound.org/people/modularsamples/sounds/302883/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from freesound:302883 (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302883,
+        "url": "https://freesound.org/people/modularsamples/sounds/302883/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from freesound:302883 (+5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302883,
+        "url": "https://freesound.org/people/modularsamples/sounds/302883/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-bb2.wav",
+    "name": "Bb2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb2 from freesound:302877 (+1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - A3 (Saw Bass split-57-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302877,
+        "url": "https://freesound.org/people/modularsamples/sounds/302877/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-c3.wav",
+    "name": "C3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from freesound:302880; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - C4 (Saw Bass split-60-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302880,
+        "url": "https://freesound.org/people/modularsamples/sounds/302880/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-eb3.wav",
+    "name": "Eb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb3 from freesound:302883; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302883,
+        "url": "https://freesound.org/people/modularsamples/sounds/302883/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-f3.wav",
+    "name": "F3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F3 from freesound:302883 (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302883,
+        "url": "https://freesound.org/people/modularsamples/sounds/302883/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from freesound:302883 (+5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Saw Bass split - D#4 (Saw Bass split-63-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302883,
+        "url": "https://freesound.org/people/modularsamples/sounds/302883/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from freesound:296127 (-1.17 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296127,
+        "url": "https://freesound.org/people/modularsamples/sounds/296127/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-bb3.wav",
+    "name": "Bb3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb3 from freesound:296127 (+0.83 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296127,
+        "url": "https://freesound.org/people/modularsamples/sounds/296127/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-c4.wav",
+    "name": "C4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C4 from freesound:296133; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296133,
+        "url": "https://freesound.org/people/modularsamples/sounds/296133/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-eb4.wav",
+    "name": "Eb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb4 from freesound:296139; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - D#5 (Bell Piano-75-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296139,
+        "url": "https://freesound.org/people/modularsamples/sounds/296139/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-f4.wav",
+    "name": "F4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F4 from freesound:296145 (-0.8 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F5 (Bell Piano-78-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296145,
+        "url": "https://freesound.org/people/modularsamples/sounds/296145/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:296151 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296151,
+        "url": "https://freesound.org/people/modularsamples/sounds/296151/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-bb4.wav",
+    "name": "Bb4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb4 from freesound:296151 (+1.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296151,
+        "url": "https://freesound.org/people/modularsamples/sounds/296151/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from freesound:296157 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296157,
+        "url": "https://freesound.org/people/modularsamples/sounds/296157/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:296163 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296163,
+        "url": "https://freesound.org/people/modularsamples/sounds/296163/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:296169 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:296169 (+2.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-bb5.wav",
+    "name": "Bb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Bb5 from freesound:296169 (+4.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-c5.wav",
+    "name": "C5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C5 from freesound:296157 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296157,
+        "url": "https://freesound.org/people/modularsamples/sounds/296157/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-eb5.wav",
+    "name": "Eb5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Eb5 from freesound:296163 (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296163,
+        "url": "https://freesound.org/people/modularsamples/sounds/296163/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-f5.wav",
+    "name": "F5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F5 from freesound:296169 (-0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:296169 (+2.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

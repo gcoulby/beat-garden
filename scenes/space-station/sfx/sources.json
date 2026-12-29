@@ -1,0 +1,18 @@
+[
+  {
+    "file": "blip.wav",
+    "processing": "F5 from freesound:303287 (+4.74 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Jupiter 4 - Blip Lead - C6 (Blip Lead-84-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 303287,
+        "url": "https://freesound.org/people/modularsamples/sounds/303287/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

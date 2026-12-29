@@ -1,0 +1,39 @@
+{
+  "id": "rooftops",
+  "name": "City rooftops",
+  "look": "night",
+  "icon": "roof",
+  "characters": [
+    {
+      "id": "hiphop",
+      "name": "Rooftop hip hop",
+      "kit": "characters/hiphop/kit.json",
+      "project": "projects/rooftop-hip-hop.json",
+      "colour": "#ff9f43"
+    },
+    {
+      "id": "chops",
+      "name": "Vinyl chops",
+      "kit": "characters/chops/kit.json",
+      "project": "projects/vinyl-chops.json",
+      "colour": "#c77dff"
+    },
+    {
+      "id": "horn",
+      "name": "Muted horn",
+      "kit": "characters/horn/kit.json",
+      "project": "projects/muted-horn.json",
+      "colour": "#ffd166"
+    },
+    {
+      "id": "pigeons",
+      "name": "Pigeon party",
+      "kit": "characters/pigeons/kit.json",
+      "project": "projects/pigeon-party.json",
+      "colour": "#9aa0b5"
+    }
+  ],
+  "sfx": {
+    "coo": "sfx/coo.wav"
+  }
+}
