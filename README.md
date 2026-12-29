@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js` and `app/koi.js` draw each scene. `app/moles.js` is the Mole band game.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js` and `app/dino.js` draw each scene. `app/moles.js` is the Mole band game.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -102,6 +102,26 @@ Build the kits with `node tools/kit-builder/build.mjs scenes/koi-pond/recipe.mjs
 Tap a scene picture (top left) to change scene. The beat keeps playing in the new scene, with that scene's last sound and its own beat. Each scene remembers its sound and her edits, and her pad banks belong to the scene. The other scenes load in the background after start, so changing is quick. `<` `>` (and the arrow keys) step along the scene pictures, with the Mole band game last; knob 1 changes the sound.
 
 Downloaded kits are added after a scene's own sounds (5, 6, …). A kit with no `scene` in `kits.json` appears in every scene.
+
+### Dinosaur valley
+
+Its spots are eggs, ferns, rocks and puddles, each with a little dinosaur in its pad's colour. On a hit:
+
+- an egg hatches;
+- a fern dino pops up;
+- a rock dino hops and stomps;
+- a puddle dino surfaces with a splash.
+
+A long-necked dinosaur sways to the beat, and the volcano puffs on the first beat of each bar. Left alone, they doze, and now and then one peeks out with a small chirp. The key is C minor (Eb major pentatonic). The four beats are the koi pond's, moved up to C minor.
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Stomp valley | boom bap; log drum, stomp, shaker, jungle | Pianet electric piano | Sneakybass | vibes | 90 |
+| 2 Fern hop | Big Rusty; high log, woodblock, tambourine, jungle | marimba | double bass | hand chimes | 98 |
+| 3 Misty morning | Virtuosity lo-fi; side stick, log drum, shaker, jungle | FM piano | Sneakybass | vibes | 74 |
+| 4 Roar band (the extra) | boom bap; three friendly roars (pitched up), egg crack | marimba | double bass | marimba | 92 |
+
+Build the kits with `node tools/kit-builder/build.mjs scenes/dino-valley/recipe.mjs`.
 
 ### Mole band (a grid game)
 

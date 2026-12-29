@@ -1,0 +1,18 @@
+[
+  {
+    "file": "chirp.wav",
+    "processing": "cut from 0.004 s for 0.8 s, pitched 7 st; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Small Evil Creature Warning Shout",
+        "author": "qubodup",
+        "source": "freesound",
+        "freesound_id": 744795,
+        "url": "https://freesound.org/people/qubodup/sounds/744795/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

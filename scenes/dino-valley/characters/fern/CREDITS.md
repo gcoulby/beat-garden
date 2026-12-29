@@ -1,0 +1,139 @@
+# Fern hop: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - k_vl8_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl8_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sn_center_vl8_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/center/top/sn_center_vl8_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_tc_vl6_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/tc/cl/ht_tc_vl6_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_ho_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Log high**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - LogDrumHi_MedM_v2_rr1_Sum.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Slit%20Drum/LogDrumHi_MedM_v2_rr1_Sum.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 6 Wood**: cut from 0.022 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - wood_click_mp.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Woodblock/wood_click_mp.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 7 Tambourine**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Tambourine_Single_Hit_1.wav by radiopassiveboy (https://freesound.org/people/radiopassiveboy/sounds/219266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Jungle**: cut from 12.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Jungle / Forest Ambience by seventhsamurai (https://freesound.org/people/seventhsamurai/sounds/644989/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Cm9**: C4 from Marimba_hit_Outrigger_B2_med_01.wav (+1 st); Eb4 from Marimba_hit_Outrigger_F3_med_01.wav (-1.97 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); Bb4 from Marimba_hit_Outrigger_C4_med_01.wav (-2.03 st); D5 from Marimba_hit_Outrigger_C4_med_01.wav (+1.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Marimba_hit_Outrigger_B2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_C4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Abmaj9**: Ab3 from Marimba_hit_Outrigger_G2_med_01.wav (+1.04 st); C4 from Marimba_hit_Outrigger_B2_med_01.wav (+1 st); Eb4 from Marimba_hit_Outrigger_F3_med_01.wav (-1.97 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); Bb4 from Marimba_hit_Outrigger_C4_med_01.wav (-2.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Marimba_hit_Outrigger_G2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_B2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_C4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 Fm9**: F3 from Marimba_hit_Outrigger_G2_med_01.wav (-1.96 st); Ab3 from Marimba_hit_Outrigger_G2_med_01.wav (+1.04 st); C4 from Marimba_hit_Outrigger_B2_med_01.wav (+1 st); Eb4 from Marimba_hit_Outrigger_F3_med_01.wav (-1.97 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Marimba_hit_Outrigger_G2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_B2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 Bb6/9**: Bb3 from Marimba_hit_Outrigger_B2_med_01.wav (-1 st); D4 from Marimba_hit_Outrigger_F3_med_01.wav (-2.97 st); F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); C5 from Marimba_hit_Outrigger_C4_med_01.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Marimba_hit_Outrigger_B2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - Marimba_hit_Outrigger_C4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass C**: C2 from pizz_bb1_fa.wav (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 14 Bass Ab**: Ab2 from pizz_a2_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 Eb3**: Eb3 from Marimba_hit_Outrigger_C2_med_01.wav (+2.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_C2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 F3**: F3 from Marimba_hit_Outrigger_G2_med_01.wav (-1.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_G2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 G3**: G3 from Marimba_hit_Outrigger_G2_med_01.wav (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_G2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 Bb3**: Bb3 from Marimba_hit_Outrigger_B2_med_01.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_B2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 C4**: C4 from Marimba_hit_Outrigger_B2_med_01.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_B2_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B2_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 Eb4**: Eb4 from Marimba_hit_Outrigger_F3_med_01.wav (-1.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 F4**: F4 from Marimba_hit_Outrigger_F3_med_01.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 G4**: G4 from Marimba_hit_Outrigger_F3_med_01.wav (+2.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_F3_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 Bb4**: Bb4 from Marimba_hit_Outrigger_C4_med_01.wav (-2.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_C4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 C5**: C5 from Marimba_hit_Outrigger_C4_med_01.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_C4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 Eb5**: Eb5 from Marimba_hit_Outrigger_C4_med_01.wav (+2.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_C4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 F5**: F5 from Marimba_hit_Outrigger_G4_med_01.wav (-1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_G4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 G5**: G5 from Marimba_hit_Outrigger_G4_med_01.wav (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_G4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 Bb5**: Bb5 from Marimba_hit_Outrigger_B4_med_01.wav (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_B4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 C6**: C6 from Marimba_hit_Outrigger_B4_med_01.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_B4_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B4_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 Eb6**: Eb6 from Marimba_hit_Outrigger_F5_med_01.wav (-2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Marimba_hit_Outrigger_F5_med_01.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F5_med_01.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 Eb2**: Eb2 from pizz_d2_fa.wav (+0.77 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_d2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 2 F2**: F2 from pizz_f2_fa.wav (-0.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 3 G2**: G2 from pizz_f2_fa.wav (+1.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 4 Bb2**: Bb2 from pizz_a2_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 5 C3**: C3 from pizz_c3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 6 Eb3**: Eb3 from pizz_e3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 7 F3**: F3 from pizz_e3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 8 G3**: G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 9 Bb3**: Bb3 from pizz_a3_fa.wav (+0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 10 C4**: C4 from pizz_a3_fa.wav (+2.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 11 Eb4**: Eb4 from pizz_a3_fa.wav (+5.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 12 F3**: F3 from pizz_e3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 13 G3**: G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 14 Bb3**: Bb3 from pizz_a3_fa.wav (+0.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 15 C4**: C4 from pizz_a3_fa.wav (+2.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 16 Eb4**: Eb4 from pizz_a3_fa.wav (+5.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "lead" 1 Eb4**: Eb4 from sus_D3_r01_main.wav (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 F4**: F4 from sus_E3_r01_main.wav (+1.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 G4**: G4 from sus_F#3_r01_main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 Bb4**: Bb4 from sus_A#3_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 C5**: C5 from sus_C4_r01_main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 Eb5**: Eb5 from sus_D4_r01_main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 F5**: F5 from sus_E4_r01_main.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 G5**: G5 from sus_F#4_r01_main.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 Bb5**: Bb5 from sus_A4_r01_main.wav (+0.81 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 C6**: C6 from sus_C5_r01_main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 Eb6**: Eb6 from sus_D5_r01_main.wav (+1.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 F6**: F6 from sus_E5_r01_main.wav (+0.94 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 G5**: G5 from sus_F#4_r01_main.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 Bb5**: Bb5 from sus_A4_r01_main.wav (+0.81 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 C6**: C6 from sus_C5_r01_main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 Eb6**: Eb6 from sus_D5_r01_main.wav (+1.3 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

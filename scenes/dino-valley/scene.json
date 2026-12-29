@@ -1,0 +1,15 @@
+{
+  "id": "dino-valley",
+  "name": "Dinosaur valley",
+  "look": "day",
+  "icon": "dino",
+  "characters": [
+    { "id": "stomp", "name": "Stomp valley", "kit": "characters/stomp/kit.json", "project": "projects/stomp-valley.json", "colour": "#ff9a4d" },
+    { "id": "fern", "name": "Fern hop", "kit": "characters/fern/kit.json", "project": "projects/fern-hop.json", "colour": "#7bd389" },
+    { "id": "misty", "name": "Misty morning", "kit": "characters/misty/kit.json", "project": "projects/misty-morning.json", "colour": "#7c8cff" },
+    { "id": "roar", "name": "Roar band", "kit": "characters/roar/kit.json", "project": "projects/roar-band.json", "colour": "#ffd23f" }
+  ],
+  "sfx": {
+    "chirp": "sfx/chirp.wav"
+  }
+}

@@ -2,6 +2,13 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Scene: dinosaur valley (a friendly green dinosaur in front of a little volcano)
+  dino: svg('<circle cx="42" cy="42" r="38" fill="#ffd9a8"/><path d="M52 40 L62 18 L72 40 Z" fill="#a88b7a"/><circle cx="62" cy="14" r="5" fill="#fff" fill-opacity="0.85"/>'
+    + '<path d="M8 62 Q4 54 14 50 Q22 56 26 58 Z" fill="#3f8f4a"/><ellipse cx="36" cy="58" rx="18" ry="13" fill="#5cb85c"/><ellipse cx="40" cy="62" rx="9" ry="6" fill="#d8f0c0"/>'
+    + '<path d="M24 46 L28 38 L32 46 Z M33 44 L37 36 L41 44 Z M42 45 L46 38 L49 46 Z" fill="#a8e08a"/>'
+    + '<path d="M46 54 Q52 40 58 36" stroke="#5cb85c" stroke-width="9" stroke-linecap="round" fill="none"/><ellipse cx="62" cy="34" rx="10" ry="8" fill="#5cb85c"/>'
+    + '<circle cx="64" cy="31" r="2.6" fill="#1b1418"/><path d="M62 38 Q66 41 70 37" stroke="#5a2430" stroke-width="1.8" fill="none" stroke-linecap="round"/>'
+    + '<rect x="26" y="66" width="6" height="8" rx="2" fill="#3f8f4a"/><rect x="40" y="66" width="6" height="8" rx="2" fill="#3f8f4a"/>', '0 0 84 84'),
   // Game: Mole band (a mole in a woolly hat peeking out of its hill, singing a note)
   mole: svg('<circle cx="42" cy="42" r="38" fill="#7ccf5a"/>'
     + '<path d="M18 50 C18 34 28 22 42 22 C56 22 66 34 66 50 Z" fill="#6d5a63"/>'
