@@ -49,6 +49,10 @@ Seen from above at dusk, with lanterns and falling blossom. Orange, white and go
 Characters: koto-style plucks, marimba, mellow keys, deep round bass, water drips.
 Keep it clearly different from the frog pond (swimming and ripples, no lily pad grid) and don't copy h1's koi art.
 
+9. Dinosaur valley (her pick)
+
+16 spots in a warm, misty valley: eggs, ferns, a pond, a volcano. Each hit wakes a dinosaur that stomps, pops up or hatches. A long-necked one sways to the beat, and the volcano puffs on the first beat of the bar. Characters: big boom bap drums with stomps and log percussion, deep round bass, marimba, warm electric piano, friendly roars as the extra. Gentle and funny, never scary.
+
 ## Grid games
 
 Separate from the music screen, reached by one big picture button. Short rounds, no harsh fail sound, no lives.

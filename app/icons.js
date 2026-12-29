@@ -2,6 +2,18 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Game: Mole band (a mole in a woolly hat peeking out of its hill, singing a note)
+  mole: svg('<circle cx="42" cy="42" r="38" fill="#7ccf5a"/>'
+    + '<path d="M18 50 C18 34 28 22 42 22 C56 22 66 34 66 50 Z" fill="#6d5a63"/>'
+    + '<path d="M27 30 C30 18 54 18 57 30 Z" fill="#ff5c8a"/><rect x="25" y="28" width="34" height="6" rx="3" fill="#d63d6c"/><circle cx="42" cy="16" r="4" fill="#ffd1dd"/>'
+    + '<circle cx="35" cy="40" r="2.6" fill="#1b1418"/><circle cx="49" cy="40" r="2.6" fill="#1b1418"/><ellipse cx="42" cy="47" rx="5" ry="3.8" fill="#ff9fb4"/>'
+    + '<ellipse cx="42" cy="62" rx="30" ry="12" fill="#8a5a35"/><ellipse cx="42" cy="56" rx="22" ry="5" fill="#2a1a12"/>'
+    + '<path d="M18 50 C18 54 22 56 24 56 L60 56 C62 56 66 54 66 50 L60 56 Z" fill="#6d5a63"/>'
+    + '<ellipse cx="42" cy="60" rx="24" ry="5" fill="#a56d43"/><ellipse cx="27" cy="58" rx="6" ry="3.5" fill="#ff9fb4"/><ellipse cx="57" cy="58" rx="6" ry="3.5" fill="#ff9fb4"/>'
+    + '<ellipse cx="68" cy="26" rx="5" ry="4" fill="#ffd23f" transform="rotate(-20 68 26)"/><rect x="71" y="8" width="2.6" height="18" fill="#ffd23f"/><path d="M73.6 8 C79 10 80 14 77 18 L73.6 13 Z" fill="#ffd23f"/>', '0 0 84 84'),
+  // Arrows for slower and faster
+  left: svg('<path d="M40 14 L20 32 L40 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'),
+  right: svg('<path d="M24 14 L44 32 L24 50" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'),
   // Scene: the koi pond (a white and red koi seen from above, in a ring of water)
   koi: svg('<circle cx="42" cy="42" r="38" fill="#2a4f6a"/><circle cx="42" cy="42" r="30" fill="none" stroke="#8fd3ff" stroke-opacity="0.35" stroke-width="2"/>'
     + '<path d="M26 22 C34 14 50 14 56 24 C62 34 58 48 50 58 L46 64 L54 76 L42 70 L32 76 L38 64 L34 58 C26 48 20 32 26 22 Z" fill="#fbf4ea"/>'

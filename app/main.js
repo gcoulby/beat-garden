@@ -6,6 +6,7 @@ import { SceneView } from './scene-view.js';
 import { Shop } from './shop.js';
 import { Den } from './den.js';
 import { Koi } from './koi.js';
+import { MoleBand, SPEEDS } from './moles.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
 import { Beat } from './beat.js';
@@ -16,13 +17,13 @@ import { connectSK12, Encoders, BANK_MIN, BANK_MAX } from '../lib/sk12-midi.js';
 import { decodeAudio, encodeWav, AUDIO_EXT } from '../lib/audio-file.js';
 
 const $ = s => document.querySelector(s);
-const TEMPO_MIN = 50, TEMPO_MAX = 140, SWING_MIN = 0.5, SWING_MAX = 0.75;
 
 // The SK12's 8 knobs, two across and four high, knob 1 bottom left. Each always does the same thing.
-// Bottom row is the beat; the rest change the selected pad (the last one played).
-// Character is on the < > buttons: a stepped choice doesn't suit an endless knob.
+// Bottom row picks what plays: knob 1 the sound, knob 2 the sequence (A-D), a step every few clicks.
+// The rest change the selected pad (the last one played). Each beat plays at its own tempo and swing.
+// < > step through the scene pictures. In the Mole band game, knob 3 (printed "tempo") sets the speed.
 const KNOBS = [
-  { id: 'tempo' }, { id: 'swing' },
+  { id: 'sound' }, { id: 'sequence' },
   { id: 'pitch' }, { id: 'echo' },
   { id: 'start' }, { id: 'end' },
   { id: 'level' }, { id: 'filter' },
@@ -33,7 +34,7 @@ const K = Object.fromEntries(KNOBS.map((k, i) => [k.id, i]));
 
 const engine = new Engine();
 const mic = new Mic(engine.ctx);
-let scene, project, projects = [], edits, beat, pendingChar = null, kits = [], charIndex = 0, idleSfx = null, ready = false, wantStart = false;
+let scene, project, projects = [], edits, beat, pendingChar = null, kits = [], charIndex = 0, idleSfx = null, ready = false;
 // Scenes (h1's presets): each has its own picture. The view is swapped when the scene changes.
 const VIEWS = { 'frog-pond': Pond, 'record-shop': Shop, 'fox-den': Den, 'koi-pond': Koi };
 let view = new SceneView($('#pond')), sceneInfo = [], switching = null;   // an empty view until the first scene loads
@@ -41,7 +42,9 @@ const sceneCache = new Map();
 let mode = 'play', sel = 0, bpm = 80, swing = 0.5;
 const visualQueue = [];
 const liveQueue = [];
-const started = () => $('#start').classList.contains('gone');
+// Mole band, the grid game: while it is open it has the screen, the pads and the play button.
+const moles = new MoleBand(engine, $('#pond'));
+let gaming = false;
 
 // What the pads play ("view"): the home bank (0, the character's kit), one of the SK12's other banks
 // (−3…+3, spaces for her own sounds, shared by all characters), or in keys mode a keys set of the
@@ -73,8 +76,7 @@ async function load() {
   buildSceneButtons();
   await activateScene(await loadScene(ids.includes(want) ? want : ids[0]));
   ready = true;
-  $('#startBtn').classList.remove('loading');
-  if (wantStart) begin();
+  document.body.classList.add('ready');
   // Get the other scenes ready in the background, so changing scene is one quick press.
   setTimeout(() => { for (const { id } of sceneInfo) loadScene(id).catch(e => console.warn('scene', id, e)); }, 2500);
 }
@@ -151,16 +153,10 @@ function cloneKit(k) {
   return c;
 }
 
-// ------------------------------------------------------------------ start (one big button, once)
-$('#startBtn').innerHTML = `<span class="frog">${ICONS.frog}</span><span class="tri"></span>`;
-$('#startBtn').classList.add('loading');
-$('#startBtn').addEventListener('click', () => { engine.resume(); wantStart = true; if (ready) begin(); });
-function begin() {
-  if (!started()) {
-    $('#start').classList.add('gone');
-    setPlaying(true);
-  }
-}
+// ------------------------------------------------------------------ sound on
+// The app opens on the scene with the beat stopped; nothing plays until she presses play. Browsers keep
+// sound off until the first click or key press on the page, and any one turns it on.
+for (const type of ['pointerdown', 'keydown']) addEventListener(type, () => engine.resume(), { capture: true });
 
 // ------------------------------------------------------------------ transport, sequences, mode, character
 function setPlaying(on) {
@@ -171,7 +167,7 @@ function setPlaying(on) {
   renderSeqButtons();
 }
 $('#playBtn').innerHTML = ICONS.play;
-$('#playBtn').addEventListener('click', () => { view.touch(); setPlaying(!seq.playing); });
+$('#playBtn').addEventListener('click', () => { if (!ready) return; view.touch(); setPlaying(!seq.playing); });
 
 function buildSeqButtons() {
   $('#seqs').innerHTML = Object.keys(project.sequences).map(id => `<button class="seq" data-seq="${id}">${id}</button>`).join('');
@@ -191,6 +187,7 @@ function renderSeqButtons() {
   });
   renderRecTools();
   view.seq = { current: seq.current, pending: seq.pending };
+  refreshPanel();
 }
 
 const MODES = ['play', 'mute', 'seq'];
@@ -212,6 +209,7 @@ async function setCharacter(i) {
   if (k === (pendingChar ?? charIndex)) return;
   pendingChar = k;
   renderCharButtons();
+  refreshPanel();
   setRecording(false);
   const b = new Beat(projects[k], scene.id);
   await b.load();
@@ -224,8 +222,8 @@ function applySound(k, b) {
   project = projects[k];
   beat = b;
   seq.muted.clear();
-  setTempo(+localStorage.getItem(tempoKey()) || project.bpm, false);
-  setSwing(+localStorage.getItem(swingKey()) || (project.swing ?? 0.5), false);
+  setTempo(project.bpm);
+  setSwing(project.swing ?? 0.5);
   if (typeof bank === 'string' && !kit()) { keysSlot = null; bank = 0; view.bank = 0; }
   if (bank === 0 || typeof bank === 'string') { view.setPads(kit()); refreshOwn(); }
   view.bumpScene();
@@ -247,34 +245,57 @@ function renderCharButtons() {
 // scene pictures opens grown-up settings.
 let longPressAt = -Infinity;
 function buildSceneButtons() {
-  $('#scenes').innerHTML = sceneInfo.map(sc => `<button class="scene" data-id="${sc.id}" aria-label="${sc.name}">${ICONS[sc.icon] || ICONS.frog}<i class="hold"></i></button>`).join('');
+  $('#scenes').innerHTML = sceneInfo.map(sc => `<button class="scene" data-id="${sc.id}" aria-label="${sc.name}">${ICONS[sc.icon] || ICONS.frog}<i class="hold"></i></button>`).join('')
+    + `<button class="game" aria-label="Mole band">${ICONS.mole}</button>`;
+  $('#scenes .game').addEventListener('click', () => openGame());
   $('#scenes').querySelectorAll('.scene').forEach(b => {
     longPress(b, 1500, () => { longPressAt = performance.now(); openSettings({ onClose: changed => { if (changed) location.reload(); } }); });
-    b.addEventListener('click', () => { if (performance.now() - longPressAt < 800) return; view?.touch(); switchScene(b.dataset.id); });
+    b.addEventListener('click', () => { if (performance.now() - longPressAt < 800) return; closeGame(); view?.touch(); switchScene(b.dataset.id); });
   });
 }
 function renderSceneButtons() {
   document.querySelectorAll('#scenes .scene').forEach(b => {
-    b.classList.toggle('cur', b.dataset.id === scene?.id);
+    b.classList.toggle('cur', b.dataset.id === scene?.id && !gaming);
     b.classList.toggle('loading', b.dataset.id === switching);
   });
+  $('#scenes .game')?.classList.toggle('cur', gaming);
 }
 
-const tempoKey = () => `pond-tempo:${scene.id}:${project.name}`;
-function setTempo(b, save = true) {
-  bpm = Math.max(TEMPO_MIN, Math.min(TEMPO_MAX, Math.round(b)));
+function setTempo(b) {
+  bpm = b;
   seq.bpm = bpm;
   engine.setTempo(bpm);
-  if (save && project) { if (bpm === project.bpm) localStorage.removeItem(tempoKey()); else localStorage.setItem(tempoKey(), String(bpm)); }
-  refreshPanel();
+}
+function setSwing(v) {
+  swing = v;
+  seq.swing = swing;
 }
 
-const swingKey = () => `pond-swing:${scene.id}:${project.name}`;
-function setSwing(v, save = true) {
-  swing = Math.max(SWING_MIN, Math.min(SWING_MAX, Math.round(v * 100) / 100));
-  seq.swing = swing;
-  if (save && project) { if (swing === (project.swing ?? 0.5)) localStorage.removeItem(swingKey()); else localStorage.setItem(swingKey(), String(swing)); }
-  refreshPanel();
+// < > (and the arrow keys) walk along the pictures at the top left: the scenes, then the game.
+function stepScene(d) {
+  if (!ready) return;
+  const slots = [...sceneInfo.map(s => s.id), 'game'];
+  const k = slots.indexOf(gaming ? 'game' : switching || scene.id);
+  const to = slots[(((k + d) % slots.length) + slots.length) % slots.length];
+  if (to === 'game') openGame();
+  else { closeGame(); view.touch(); switchScene(to); }
+}
+
+// Knobs 1 and 2 are stepped choices on endless encoders: one step every few clicks, clockwise up and
+// anticlockwise down. They stop at the ends (no going round from the last back to the first).
+const STEP_CLICKS = 3;
+const stepAcc = {};
+function stepped(id, d, go) {
+  const a = stepAcc[id] ??= { n: 0, t: 0 };
+  const t = performance.now();
+  if (t - a.t > 700 || Math.sign(d) !== Math.sign(a.n)) a.n = 0;   // a fresh turn, or turned back
+  a.t = t; a.n += d;
+  while (Math.abs(a.n) >= STEP_CLICKS) { const s = Math.sign(a.n); a.n -= s * STEP_CLICKS; go(s); }
+}
+function stepSequence(s) {
+  const ids = Object.keys(project.sequences);
+  const k = ids.indexOf(seq.pending || seq.current) + s;
+  if (k >= 0 && k < ids.length) selectSequence(ids[k]);
 }
 
 // ------------------------------------------------------------------ knob panel
@@ -284,8 +305,6 @@ const panel = new Panel($('#panel'), {
     if (!ready) return;
     const id = KNOBS[k].id;
     if (PAD_KNOBS.has(id)) { if (edits.resetParam(kit(), sel, id)) afterEdit(true); }
-    else if (id === 'tempo') setTempo(project.bpm);
-    else if (id === 'swing') setSwing(project.swing ?? 0.5);
   },
   onUndo: () => { if (ready && edits.undoPad(kit(), sel)) afterEdit(true, true); },
   onResetPad: () => { if (ready && edits.resetPad(kit(), sel)) afterEdit(true, true); },
@@ -378,8 +397,8 @@ function knobStates() {
   const p = kit().byPad[sel], b = p.base, d = p.buffer?.duration || 1;
   const st = {
     pitch: { frac: (p.pitch + 12) / 24, bipolar: true, changed: p.pitch !== b.pitch },
-    swing: { frac: (swing - SWING_MIN) / (SWING_MAX - SWING_MIN), changed: swing !== (project.swing ?? 0.5), global: true },
-    tempo: { frac: (bpm - TEMPO_MIN) / (TEMPO_MAX - TEMPO_MIN), changed: bpm !== project.bpm, global: true },
+    sound: soundKnob(),
+    sequence: sequenceKnob(),
     echo: { frac: p.echo, changed: p.echo > 0 },
     start: { frac: p.start / d, changed: Math.abs(p.start - b.start) > 1e-6 },
     end: { frac: p.end / d, changed: Math.abs(p.end - b.end) > 1e-6 },
@@ -387,6 +406,15 @@ function knobStates() {
     filter: { frac: (p.filter + 1) / 2, bipolar: true, changed: Math.abs(p.filter) > 1e-6 },
   };
   return KNOBS.map(k => st[k.id]);
+}
+
+function soundKnob() {
+  const n = scene.characters.length, k = pendingChar ?? charIndex;
+  return { frac: n > 1 ? k / (n - 1) : 0, global: true, text: String(k + 1), colour: scene.characters[k]?.colour };
+}
+function sequenceKnob() {
+  const ids = Object.keys(project.sequences), id = seq.pending || seq.current, k = Math.max(0, ids.indexOf(id));
+  return { frac: ids.length > 1 ? k / (ids.length - 1) : 0, global: true, text: id, colour: '#ffe066' };
 }
 
 function refreshPanel() {
@@ -411,10 +439,10 @@ function turnKnob(k, d) {
   const id = KNOBS[k].id;
   if (PAD_KNOBS.has(id)) {
     if (edits.turn(kit(), sel, id, d)) afterEdit(true);   // heard straight away when the beat is stopped
-  } else if (id === 'swing') {
-    setSwing(swing + d * 0.01);
-  } else if (id === 'tempo') {
-    setTempo(bpm + d);
+  } else if (id === 'sound') {
+    stepped(id, d, s => { const k = (pendingChar ?? charIndex) + s; if (k >= 0 && k < scene.characters.length) setCharacter(k); });
+  } else if (id === 'sequence') {
+    stepped(id, d, s => stepSequence(s));
   }
 }
 
@@ -488,6 +516,7 @@ $('#recTools .orig').addEventListener('click', () => { recSnapped.delete(seq.cur
 // ------------------------------------------------------------------ pads (sound first, then pictures)
 function pressPad(i, vel = 1, padBank = bank) {
   if (!ready) return;
+  if (gaming) { moles.hit(i, vel); return; }
   // The SK12 says which bank it is on; keys mode applies to its home bank.
   const view = padBank === 0 && keysSlot ? keysSlot : padBank;
   if (view !== bank) { if (typeof padBank === 'number' && padBank !== 0) keysSlot = null; setView(view); }
@@ -509,6 +538,7 @@ function pressPad(i, vel = 1, padBank = bank) {
 
 $('#pond').addEventListener('pointerdown', e => {
   engine.resume();
+  if (gaming) { const i = moles.padAt(e.clientX, e.clientY); if (i >= 0) moles.hit(i, 0.9); return; }
   if (sampling?.via === 'mouse' && sampling.pad >= 0) { endSampling(); return; }
   const i = view.padAt(e.clientX, e.clientY);
   if (i >= 0) pressPad(i, 0.9);
@@ -519,7 +549,7 @@ let sampling = null;   // { via: 'midi' | 'key' | 'mouse', pad }
 mic.onAutoStop = () => endSampling();
 
 async function armSampling(via) {
-  if (!ready || sampling) return;
+  if (!ready || sampling || gaming) return;
   sampling = { via, pad: -1 };
   view.sampling = { pad: -1, level: 0 };
   view.touch();
@@ -569,7 +599,7 @@ $('#micBtn').addEventListener('click', () => { view.touch(); if (sampling) endSa
 // ------------------------------------------------------------------ drop a sound file on a pad
 const MAX_FILE = 25e6, MAX_LEN = 20;
 addEventListener('dragover', e => {
-  if (!ready || !started()) return;
+  if (!ready || gaming) return;
   e.preventDefault();
   const i = view.padAt(e.clientX, e.clientY);
   view.dropTarget = i >= 0 ? i : sel;
@@ -604,12 +634,20 @@ addEventListener('keydown', e => {
   if (sampling?.via === 'key' && (e.metaKey || e.ctrlKey || e.altKey || !e.shiftKey)) cancelSampling();
   if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
   const k = e.key.toLowerCase();
-  if (!started()) { if (k === ' ' || k === 'enter' || e.code in KEYS) { e.preventDefault(); $('#startBtn').click(); } return; }
+  if (!ready) return;
+  if (gaming) {
+    if (e.code in KEYS) { pressPad(KEYS[e.code], 0.9); e.preventDefault(); }
+    else if (k === ' ' || k === 'enter') { moles.toggle(); e.preventDefault(); }
+    else if (k === 'escape') closeGame();
+    else if (k === 'arrowright') { stepScene(1); e.preventDefault(); }
+    else if (k === 'arrowleft') { stepScene(-1); e.preventDefault(); }
+    return;
+  }
   if (e.code in KEYS) { pressPad(KEYS[e.code], 0.9); e.preventDefault(); }
   else if (e.key === 'Shift') armSampling('key');
   else if (k === ' ') { view.touch(); setPlaying(!seq.playing); e.preventDefault(); }
-  else if (k === 'arrowright') setCharacter((pendingChar ?? charIndex) + 1);
-  else if (k === 'arrowleft') setCharacter((pendingChar ?? charIndex) - 1);
+  else if (k === 'arrowright') stepScene(1);
+  else if (k === 'arrowleft') stepScene(-1);
   else if (e.code >= 'Digit5' && e.code <= 'Digit8') selectSequence('ABCD'[+e.code.slice(5) - 5]);
   else if (k === 'enter') { view.touch(); setRecording(!recording); e.preventDefault(); }
   else if (k === '=' || k === '+') setBank((typeof bank === 'string' ? 0 : bank) + 1);
@@ -622,9 +660,79 @@ addEventListener('keyup', e => { if (e.key === 'Shift' && sampling?.via === 'key
 addEventListener('pointermove', e => { if (sampling?.via === 'key' && !e.shiftKey) endSampling(); });   // missed keyup
 addEventListener('blur', () => { if (sampling?.via === 'key') endSampling(); });
 
+// ------------------------------------------------------------------ Mole band
+// Its picture sits with the scenes' and opens it like a scene, with this sound's beat and keys. A round
+// starts when she presses play. Tapping any scene picture goes back to the music, as normal.
+function openGame() {
+  if (!ready || gaming) return;
+  view.touch();
+  if (sampling) cancelSampling();
+  setRecording(false);
+  if (seq.playing) setPlaying(false);
+  gaming = true;
+  document.body.classList.add('gaming');
+  moles.start({ kit: kits[charIndex], project, bpm, swing });
+  placeHud();
+  renderGameGo();
+  renderSceneButtons();
+}
+function closeGame() {
+  if (!gaming) return;
+  moles.close();
+  gaming = false;
+  document.body.classList.remove('gaming');
+  engine.setTempo(bpm);
+  view.resize();
+  view.touch();
+  renderSceneButtons();
+}
+/** The game's row of tune dots goes to the right of the scene pictures. */
+function placeHud() { if (moles.view) moles.view.hudLeft = $('#scenes').getBoundingClientRect().right + 16; }
+addEventListener('resize', placeHud);
+function renderGameGo() {
+  const b = $('#gameGo');
+  b.innerHTML = moles.playing ? ICONS.stop : ICONS.play;
+  b.classList.toggle('on', moles.playing);
+  b.classList.toggle('ready', !moles.playing);
+}
+moles.onChange = renderGameGo;
+
+// The game's speed: knob 3 (printed "tempo" on the SK12) or these buttons step it; a gauge from a snail to a hare shows it.
+function buildGauge() {
+  const n = SPEEDS.length, cx = 60, cy = 58, R = 44;
+  const pt = (a, r) => `${(cx + Math.cos(a) * r).toFixed(1)} ${(cy + Math.sin(a) * r).toFixed(1)}`;
+  const cols = ['#4fc3d9', '#57cc99', '#9bd35a', '#ffd23f', '#ffb13d', '#ff8a3d', '#ff5c5c'];
+  let segs = '';
+  for (let k = 0; k < n; k++) {
+    const a0 = Math.PI + (k / n) * Math.PI + 0.03, a1 = Math.PI + ((k + 1) / n) * Math.PI - 0.03;
+    segs += `<path class="seg" data-k="${k}" d="M${pt(a0, R)} A${R} ${R} 0 0 1 ${pt(a1, R)}" stroke="${cols[k]}" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+  }
+  const snail = '<g transform="translate(4 52)"><path d="M0 12 H18 C20 12 21 10 19 9 L14 8" fill="#ffb4a2"/><circle cx="9" cy="5" r="6" fill="#c77d4a"/><path d="M9 5 m-3 0 a3 3 0 1 0 3 -3" stroke="#7a4a2a" stroke-width="1.4" fill="none"/><path d="M18 9 L20 3 M16 9 L16 3" stroke="#ffb4a2" stroke-width="1.5" stroke-linecap="round"/></g>';
+  const hare = '<g transform="translate(96 50)"><ellipse cx="10" cy="12" rx="9" ry="5.5" fill="#d9c2a7"/><circle cx="19" cy="8" r="4" fill="#d9c2a7"/><path d="M18 5 L15 -5 M20 5 L21 -5" stroke="#d9c2a7" stroke-width="2.6" stroke-linecap="round"/><circle cx="20.5" cy="7.5" r="0.9" fill="#1b1418"/><circle cx="1.5" cy="11" r="2.4" fill="#fff"/></g>';
+  $('#gameSpeed .gauge').innerHTML = `<svg viewBox="0 0 120 70" aria-hidden="true">${segs}${snail}${hare}
+    <g class="needle"><path d="M57 58 L60 20 L63 58 Z" fill="#1d2a33"/></g><circle cx="${cx}" cy="${cy}" r="6" fill="#1d2a33"/><circle cx="${cx}" cy="${cy}" r="2.4" fill="#fff"/></svg>`;
+  $('#gameSpeed .slower').innerHTML = ICONS.left;
+  $('#gameSpeed .faster').innerHTML = ICONS.right;
+}
+function renderSpeed(poke) {
+  const n = SPEEDS.length, k = moles.speed;
+  $('#gameSpeed .needle').style.transform = `rotate(${((k + 0.5) / n - 0.5) * 180}deg)`;
+  document.querySelectorAll('#gameSpeed .seg').forEach(s => s.style.opacity = +s.dataset.k <= k ? 1 : 0.25);
+  $('#gameSpeed .slower').disabled = k === 0;
+  $('#gameSpeed .faster').disabled = k === n - 1;
+  if (poke) { const g = $('#gameSpeed'); g.classList.remove('poke'); void g.offsetWidth; g.classList.add('poke'); }
+}
+buildGauge();
+renderSpeed(false);
+moles.onSpeed = () => renderSpeed(true);
+$('#gameSpeed .slower').addEventListener('click', () => moles.setSpeed(-1));
+$('#gameSpeed .faster').addEventListener('click', () => moles.setSpeed(1));
+$('#gameGo').addEventListener('click', () => moles.toggle());
+
 // ------------------------------------------------------------------ SK12
 // Knobs 1-8 are CC 30-37. Their counters stop at 0 and 127, so Encoders keeps them centred
 // and turns them into clicks (docs/sk12-hardware.md).
+const GAME_SPEED_KNOB = 2;   // knob 3
 const KNOB_CC = 30, CC_PREV = 25, CC_NEXT = 26, CC_PLAY = 27, CC_RECORD = 28, CC_SAMPLE = 29;
 let midi = null;
 const encoders = new Encoders((port, cc, v) => midi?.sendCC(port, cc, v), [...Array(8)].map((_, k) => KNOB_CC + k), { log: m => console.info(m) });
@@ -636,17 +744,25 @@ midi = connectSK12({
     encoders.centreAll(ports.filter(p => !centred.has(p)));
     centred = new Set(ports);
   },
-  onPad: (i, v, b) => { if (started()) pressPad(i, v / 127, b); },
+  onPad: (i, v, b) => { if (ready) pressPad(i, v / 127, b); },
   onCC: (cc, v, port) => {
     if (cc >= KNOB_CC && cc < KNOB_CC + 8) {
       const k = cc - KNOB_CC, d = encoders.delta(cc, v, port);
-      if (d && started()) { panel.poke(k); turnKnob(k, d); }
+      if (!d || !ready) return;
+      if (gaming) { if (k === GAME_SPEED_KNOB) stepped('speed', d, s => moles.setSpeed(s)); return; }
+      panel.poke(k); turnKnob(k, d);
       return;
     }
-    if (!started()) return;
+    if (!ready) return;
+    if (gaming) {
+      if (v < 64) return;
+      if (cc === CC_PLAY) moles.toggle();
+      else if (cc === CC_PREV || cc === CC_NEXT) stepScene(cc === CC_NEXT ? 1 : -1);
+      return;
+    }
     if (cc === CC_SAMPLE) { if (v >= 64) armSampling('midi'); else if (sampling?.via === 'midi') endSampling(); return; }
     if (v < 64) return;
-    if (cc === CC_PREV || cc === CC_NEXT) { view.touch(); view.bumpScene(); setCharacter((pendingChar ?? charIndex) + (cc === CC_NEXT ? 1 : -1)); }
+    if (cc === CC_PREV || cc === CC_NEXT) stepScene(cc === CC_NEXT ? 1 : -1);
     else if (cc === CC_PLAY) { view.touch(); setPlaying(!seq.playing); }
     else if (cc === CC_RECORD) { view.touch(); setRecording(!recording); }
   },
@@ -657,6 +773,7 @@ let last = performance.now();
 function frame(ms) {
   const now = ms / 1000, dt = Math.min(0.05, (ms - last) / 1000);
   last = ms;
+  if (gaming) { liveQueue.length = 0; visualQueue.length = 0; moles.frame(now, dt); requestAnimationFrame(frame); return; }
   if (liveQueue.length) { view.hit([...new Set(liveQueue.splice(0))], true); }
   const heard = engine.now - engine.latency;
   while (visualQueue.length && visualQueue[0].t <= heard) {
@@ -673,7 +790,7 @@ function frame(ms) {
 }
 requestAnimationFrame(frame);
 
-load().catch(e => { console.error(e); $('#startBtn').classList.remove('loading'); });
+load().catch(e => console.error(e));
 
 // Hook for the automated browser test only.
-if (location.hash === '#test') window.__t = { get pond() { return view; }, get scene() { return scene; }, switchScene, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders, get beat() { return beat; }, get project() { return project; }, get charIndex() { return charIndex; }, get pendingChar() { return pendingChar; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, get bankKits() { return bankKits; }, pressPad, get recording() { return recording; } };
+if (location.hash === '#test') window.__t = { get pond() { return view; }, get scene() { return scene; }, switchScene, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, stepScene, encoders, get beat() { return beat; }, get project() { return project; }, get charIndex() { return charIndex; }, get pendingChar() { return pendingChar; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, get bankKits() { return bankKits; }, pressPad, get recording() { return recording; }, moles, openGame, closeGame, get gaming() { return gaming; } };

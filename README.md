@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js` and `app/koi.js` draw each scene.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js` and `app/koi.js` draw each scene. `app/moles.js` is the Mole band game.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -38,13 +38,16 @@ Then open, in Chrome or Edge:
 
 ## Her app: controls
 
+The app opens on the last scene and sound with the beat stopped; press play to hear it. Browsers keep sound off until the first click or key press on the page (a hit on the SK12 doesn't count), and any one turns it on.
+
 | | Mouse | Keyboard | SK12 |
 |---|---|---|---|
 | Play a pad | tap a lily pad | `z x c v` / `a s d f` / `q w e r` / `1 2 3 4` (bottom row first) | pads |
 | Play / stop | orange button | Space | transport CC 27 (a guess, to be checked) |
-| Sequence A–D (changes at the end of the bar) | tadpoles | `5 6 7 8` | in seq mode, pads 1–4 |
+| Sequence A–D (changes at the end of the bar) | tadpoles, or knob 2 | `5 6 7 8` | knob 2, or in seq mode pads 1–4 |
 | Mode: play → mute → seq | round button | `M`, Esc for play | – |
-| Sound (kit + its beat, changes at the end of the bar) | numbers top right | ← → | `<` `>` |
+| Sound (kit + its beat, changes at the end of the bar) | numbers top right, or knob 1 | – | knob 1 |
+| Scene (the pictures top left, then the Mole band game) | tap a picture | ← → | `<` `>` |
 | Sample: hold, hit a pad, make a noise, let go | mic button, then tap a pad, tap again to stop | hold Shift + pad key | hold transport CC 29 (a guess) + pad |
 | Replace a pad's sound | drop an audio file on a lily pad | – | – |
 | Record into the sequence (overdub) | red record button | Enter | transport CC 28 |
@@ -96,9 +99,20 @@ CC0 fox calls on Freesound were too poor to use (one noisy bark), so the extra i
 
 Build the kits with `node tools/kit-builder/build.mjs scenes/koi-pond/recipe.mjs`. A recipe can set the measured pitch of one note that sits off its name (`tunes: { 'C#3': 61.7 }`); the zither needs it for one string.
 
-Tap a scene picture (top left) to change scene. The beat keeps playing in the new scene, with that scene's last sound and its own beat. Each scene remembers its sound and her edits, and her pad banks belong to the scene. The other scenes load in the background after start, so changing is quick. `<` `>` change the sound, not the scene.
+Tap a scene picture (top left) to change scene. The beat keeps playing in the new scene, with that scene's last sound and its own beat. Each scene remembers its sound and her edits, and her pad banks belong to the scene. The other scenes load in the background after start, so changing is quick. `<` `>` (and the arrow keys) step along the scene pictures, with the Mole band game last; knob 1 changes the sound.
 
 Downloaded kits are added after a scene's own sounds (5, 6, …). A kit with no `scene` in `kits.json` appears in every scene.
+
+### Mole band (a grid game)
+
+The mole picture sits after the scene pictures. Tap it for 16 molehills in the grid, each in its pad's colour, then press play to start a round. Moles pop up in time with the beat, and a ring closes in on each hill and lands on the beat. Bop a mole while it's up and it sings its note, so bopping them well plays the tune. Missed moles giggle and duck. There is no fail sound and there are no lives.
+
+- **The music** is the current sound's. Its beat A (drums, chords, bass) plays underneath, after a count-in bar of drums. Each hill is a note of its keys set, low notes bottom left as in keys mode, so the tune goes up the grid as it goes up in pitch. In a minor key the tunes move down one step of the scale, which makes them minor.
+- **A round** is a count-in bar, the tune twice (the second time with a few more moles), then the band plays the ending in sunglasses. That's about 35 seconds. It ends with one to three stars, each ringing on a note. The dots along the top show the tune, gold for each mole bopped and a star for one spot on the beat.
+- **It adapts:** three stars add moles next round (off-beats at the top level), and one star takes some away. Four tunes take turns.
+- **Speed:** knob 3 (printed "tempo" on the SK12, a step every 3 clicks) or the buttons beside the gauge step the speed from 0.7× to 1.3× the sound's tempo. The gauge runs from a snail to a hare. A change applies straight away, even mid-round.
+- **Timing window:** a mole can be bopped from half a beat early to most of a beat late, which allows for Bluetooth latency.
+- **Other controls:** between rounds every hill plays its note. Play (or Space) starts a round or stops one. Tapping any scene picture, `<` `>` or the arrow keys (or Escape) go back to the music.
 
 ### Grown-up settings
 
@@ -143,15 +157,15 @@ The panel on the left matches the SK12: two knobs across, four high, knob 1 bott
 
 | Knob | Does |
 |---|---|
-| 1 | tempo, 50–140 BPM, saved per project (the metronome swings in time) |
-| 2 | swing, 50–75%, saved per project |
+| 1 | the sound: a step every 3 clicks (clockwise up, anticlockwise down, stopping at the first and last), showing its number in its colour (changes at the end of the bar, as the buttons do) |
+| 2 | the sequence A–D: a step every 3 clicks, stopping at A and D, showing its letter (changes at the end of the bar) |
 | 3 | pitch of the selected pad, ±12 semitones |
 | 4 | echo of the selected pad, timed to the beat |
 | 5 / 6 | start / end of the selected pad's sound (trim). The white lines on the waveform can be dragged too. |
 | 7 | volume of the selected pad, −24 to +6 dB |
 | 8 | filter of the selected pad: left darker (low-pass), right thinner (high-pass) |
 
-Yellow dials (1, 2) affect the whole beat. Pad-coloured dials affect the selected pad, which is the last one played. The sound is on `<` `>` and the numbers top right.
+Dials 1 and 2 choose what plays. The pad-coloured dials affect the selected pad, which is the last one played. Each beat plays at its own tempo and swing; there are no knobs for them. `<` `>` change the scene.
 
 - Mouse: drag a dial up or down (the cursor hides and keeps turning past the screen edge; Esc gets it back), or scroll. Double-click a dial to put that setting back.
 - When the beat is stopped, turning a pad knob plays the pad so she hears the change.

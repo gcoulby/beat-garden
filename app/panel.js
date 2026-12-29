@@ -119,7 +119,8 @@ export class Panel {
   setIcon(k, svg) { this.dials[k].querySelector('.ic').innerHTML = svg; }
 
   /**
-   * state: { buffer, start, end, colour, knobs: [{ frac, bipolar, changed, global }] ×8, canUndo, hasEdit, bpm }
+   * state: { buffer, start, end, colour, knobs: [{ frac, bipolar, changed, global, text?, colour? }] ×8, canUndo, hasEdit, bpm }
+   * A knob with `text` (a stepped choice: the sound's number, the sequence's letter) shows it in its colour.
    */
   show(state) {
     this.state = state;
@@ -131,6 +132,7 @@ export class Panel {
       const dot = d.querySelector('.dot'); dot.setAttribute('cx', x); dot.setAttribute('cy', y);
       d.classList.toggle('changed', !!s.changed);
       d.classList.toggle('global', !!s.global);
+      if (s.text != null) { const ic = d.querySelector('.ic'); if (ic.textContent !== s.text) ic.textContent = s.text; d.style.setProperty('--tc', s.colour || '#fff'); }
     });
     this.el.style.setProperty('--pad', state.colour || '#7bd389');
     this.el.querySelector('.undo').disabled = !state.canUndo;
