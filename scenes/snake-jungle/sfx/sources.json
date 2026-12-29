@@ -1,0 +1,18 @@
+[
+  {
+    "file": "hiss.wav",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "hiss2.wav",
+        "author": "Reitanna",
+        "source": "freesound",
+        "freesound_id": 343927,
+        "url": "https://freesound.org/people/Reitanna/sounds/343927/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

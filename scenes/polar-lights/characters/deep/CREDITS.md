@@ -1,0 +1,142 @@
+# Deep snow: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Kick 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561259/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 2 Snare**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Snare 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561507/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 3 Hat**: cut from 0.000 s for 0.3 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Hat 7.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561244/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 4 Open hat**: cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_ho_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Ice tap**: cut from 0.100 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ice sounds 9.wav by creeeeak (https://freesound.org/people/creeeeak/sounds/437321/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Snow crunch**: cut from 0.030 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Crunch by wubitog (https://freesound.org/people/wubitog/sounds/234783/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Tambourine**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Tambourine_Single_Hit_1.wav by radiopassiveboy (https://freesound.org/people/radiopassiveboy/sounds/219266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Wind**: cut from 40.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Wind__Artic__Cold.wav by cobratronik (https://freesound.org/people/cobratronik/sounds/117136/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 F#m9**: F#3 from freesound:302582 (-0.03 st); E4 from freesound:302591 (+0.98 st); A4 from freesound:302597; C#5 from freesound:302600 (+0.98 st); Ab5 from freesound:302600 (+7.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Juno 6 - Open Pad - F4 (Open Pad-66-127-4BHU.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302582/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - D#5 (Open Pad-75-127-6EKT.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302591/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302597/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 Dmaj9**: D3 from freesound:302579 (-1.02 st); F#4 from freesound:302594 (-0.02 st); A4 from freesound:302597; C#5 from freesound:302600 (+0.98 st); E5 from freesound:302600 (+3.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Juno 6 - Open Pad - D#4 (Open Pad-63-127-R8IM.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302579/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - F5 (Open Pad-78-127-QZI5.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302594/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302597/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 Bm9**: B2 from freesound:302576 (-1 st); D4 from freesound:302591 (-1.02 st); F#4 from freesound:302594 (-0.02 st); A4 from freesound:302597; C#5 from freesound:302600 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Juno 6 - Open Pad - C4 (Open Pad-60-127-H3F5.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302576/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - D#5 (Open Pad-75-127-6EKT.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302591/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - F5 (Open Pad-78-127-QZI5.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302594/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302597/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 E6/9**: E3 from freesound:302579 (+0.98 st); Ab4 from freesound:302597 (-1 st); B4 from freesound:302600 (-1.02 st); C#5 from freesound:302600 (+0.98 st); F#5 from freesound:302600 (+5.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Roland Juno 6 - Open Pad - D#4 (Open Pad-63-127-R8IM.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302579/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302597/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass F#**: F#1 from freesound:314800 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Yamaha CS-30L - Space Bass - E#2 (Space Bass-41-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314800/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 14 Bass D**: D2 from freesound:314809 (-0.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314809/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 A2**: A2 from freesound:302573 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - A3 (Open Pad-57-127-A9IX.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302573/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 B2**: B2 from freesound:302576 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C4 (Open Pad-60-127-H3F5.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302576/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 C#3**: C#3 from freesound:302576 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C4 (Open Pad-60-127-H3F5.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302576/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 E3**: E3 from freesound:302579 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - D#4 (Open Pad-63-127-R8IM.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302579/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 F#3**: F#3 from freesound:302582 (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - F4 (Open Pad-66-127-4BHU.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302582/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 A3**: A3 from freesound:302585 (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - A4 (Open Pad-69-127-UXN6.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302585/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 B3**: B3 from freesound:302588 (-1.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C5 (Open Pad-72-127-BT3P.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302588/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 C#4**: C#4 from freesound:302588 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C5 (Open Pad-72-127-BT3P.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302588/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 E4**: E4 from freesound:302591 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - D#5 (Open Pad-75-127-6EKT.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302591/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 F#4**: F#4 from freesound:302594 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - F5 (Open Pad-78-127-QZI5.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302594/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 A4**: A4 from freesound:302597; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302597/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 B4**: B4 from freesound:302600 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 C#5**: C#5 from freesound:302600 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 E5**: E5 from freesound:302600 (+3.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 F#5**: F#5 from freesound:302600 (+5.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 A5**: A5 from freesound:302600 (+8.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/302600/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 A1**: A1 from freesound:314803 (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - G2 (Space Bass-44-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314803/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 2 B1**: B1 from freesound:314806 (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B2 (Space Bass-47-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314806/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 3 C#2**: C#2 from freesound:314809 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314809/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 4 E2**: E2 from freesound:314812 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314812/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 5 F#2**: F#2 from freesound:314812 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314812/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 6 A2**: A2 from freesound:314815 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - G3 (Space Bass-56-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314815/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 7 B2**: B2 from freesound:314818 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B3 (Space Bass-59-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314818/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 8 C#3**: C#3 from freesound:314821 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 9 E3**: E3 from freesound:314821 (+1.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 10 F#3**: F#3 from freesound:314821 (+3.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 11 A3**: A3 from freesound:314821 (+6.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 12 B3**: B3 from freesound:314821 (+8.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 13 C#3**: C#3 from freesound:314821 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 14 E3**: E3 from freesound:314821 (+1.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 15 F#3**: F#3 from freesound:314821 (+3.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 16 A3**: A3 from freesound:314821 (+6.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 1 A3**: A3 from freesound:296127 (-0.17 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296127/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 2 B3**: B3 from freesound:296133 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296133/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 3 C#4**: C#4 from freesound:296133 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296133/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 4 E4**: E4 from freesound:296139 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#5 (Bell Piano-75-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296139/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 5 F#4**: F#4 from freesound:296145 (+0.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F5 (Bell Piano-78-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296145/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 6 A4**: A4 from freesound:296151 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296151/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 7 B4**: B4 from freesound:296157 (-1.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 8 C#5**: C#5 from freesound:296157 (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 9 E5**: E5 from freesound:296163 (+1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296163/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 10 F#5**: F#5 from freesound:296169 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 11 A5**: A5 from freesound:296169 (+3.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 12 B5**: B5 from freesound:296169 (+5.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 13 C#5**: C#5 from freesound:296157 (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296157/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 14 E5**: E5 from freesound:296163 (+1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296163/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 15 F#5**: F#5 from freesound:296169 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 16 A5**: A5 from freesound:296169 (+3.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/296169/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.

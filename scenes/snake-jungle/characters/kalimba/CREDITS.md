@@ -1,0 +1,145 @@
+# Kalimba river: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_kick_snoff_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_center_vl30.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_closed_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_open_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 5 Bongo**: cut from 0.006 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - BongoH_Hit1_v2_rr1_Mid.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Bongos/BongoH_Hit1_v2_rr1_Mid.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 6 Conga slap**: cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Quinto_HitFM1_v2_rr1_Sum.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Jungle**: cut from 14.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Jungle / Forest Ambience by seventhsamurai (https://freesound.org/people/seventhsamurai/sounds/644989/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 C#m9**: C#5 from freesound:88260 (+1 st); E5 from freesound:88263 (-0.06 st); Ab5 from freesound:88267 (+1.02 st); B5 from freesound:536549 (-1.15 st); Eb6 from freesound:536549 (+2.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - E.wav by ttptp (https://freesound.org/people/ttptp/sounds/88263/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 Amaj9**: A4 from freesound:88268 (+1.97 st); C#5 from freesound:88261 (-0.97 st); E5 from freesound:88263 (-0.06 st); Ab5 from freesound:88267 (+1.02 st); B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - G.wav by ttptp (https://freesound.org/people/ttptp/sounds/88268/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - D(Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88261/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - E.wav by ttptp (https://freesound.org/people/ttptp/sounds/88263/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 F#m9**: F#4 from freesound:88266 (+0.04 st); A4 from freesound:88268 (+1.97 st); C#5 from freesound:88260 (+1 st); E5 from freesound:88263 (-0.06 st); Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - F#.wav by ttptp (https://freesound.org/people/ttptp/sounds/88266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - G.wav by ttptp (https://freesound.org/people/ttptp/sounds/88268/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - E.wav by ttptp (https://freesound.org/people/ttptp/sounds/88263/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 B6/9**: B4 from freesound:88260 (-1 st); Eb5 from freesound:88263 (-1.06 st); F#5 from freesound:88264 (+0.02 st); Ab5 from freesound:88267 (+1.02 st); C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - E.wav by ttptp (https://freesound.org/people/ttptp/sounds/88263/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - F#(2).wav by ttptp (https://freesound.org/people/ttptp/sounds/88264/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass C#**: C#2 from pizz_d2_fa.wav (-1.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_d2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 14 Bass A**: A2 from pizz_a2_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 E4**: E4 from freesound:88266 (-1.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#.wav by ttptp (https://freesound.org/people/ttptp/sounds/88266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 F#4**: F#4 from freesound:88266 (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#.wav by ttptp (https://freesound.org/people/ttptp/sounds/88266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 Ab4**: Ab4 from freesound:88268 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G.wav by ttptp (https://freesound.org/people/ttptp/sounds/88268/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 B4**: B4 from freesound:88260 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 C#5**: C#5 from freesound:88260 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 E5**: E5 from freesound:88263 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - E.wav by ttptp (https://freesound.org/people/ttptp/sounds/88263/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 F#5**: F#5 from freesound:88264 (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#(2).wav by ttptp (https://freesound.org/people/ttptp/sounds/88264/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 Ab5**: Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 B5**: B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 C#6**: C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 E6**: E6 from freesound:536549 (+3.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 F#6**: F#6 from freesound:536549 (+5.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 Ab6**: Ab6 from freesound:536549 (+7.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 B6**: B6 from freesound:536549 (+10.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 C#7**: C#7 from freesound:536549 (+12.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 E7**: E7 from freesound:536549 (+15.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 E2**: E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 2 F#2**: F#2 from pizz_f2_fa.wav (+0.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 3 Ab2**: Ab2 from pizz_a2_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 4 B2**: B2 from pizz_c3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 5 C#3**: C#3 from pizz_c3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 6 E3**: E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 7 F#3**: F#3 from pizz_g3_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 8 Ab3**: Ab3 from pizz_g3_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 9 B3**: B3 from pizz_a3_fa.wav (+1.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 10 C#4**: C#4 from pizz_a3_fa.wav (+3.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 11 E4**: E4 from pizz_a3_fa.wav (+6.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 12 F#3**: F#3 from pizz_g3_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 13 Ab3**: Ab3 from pizz_g3_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 14 B3**: B3 from pizz_a3_fa.wav (+1.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 15 C#4**: C#4 from pizz_a3_fa.wav (+3.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 16 E4**: E4 from pizz_a3_fa.wav (+6.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "lead" 1 E4**: E4 from freesound:88266 (-1.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#.wav by ttptp (https://freesound.org/people/ttptp/sounds/88266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 2 F#4**: F#4 from freesound:88266 (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#.wav by ttptp (https://freesound.org/people/ttptp/sounds/88266/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 3 Ab4**: Ab4 from freesound:88268 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G.wav by ttptp (https://freesound.org/people/ttptp/sounds/88268/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 4 B4**: B4 from freesound:88260 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 5 C#5**: C#5 from freesound:88260 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - C.wav by ttptp (https://freesound.org/people/ttptp/sounds/88260/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 6 E5**: E5 from freesound:88263 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - E.wav by ttptp (https://freesound.org/people/ttptp/sounds/88263/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 7 F#5**: F#5 from freesound:88264 (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - F#(2).wav by ttptp (https://freesound.org/people/ttptp/sounds/88264/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 8 Ab5**: Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 9 B5**: B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 10 C#6**: C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 11 E6**: E6 from freesound:536549 (+3.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 12 F#6**: F#6 from freesound:536549 (+5.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 13 Ab5**: Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - G (Octave up).wav by ttptp (https://freesound.org/people/ttptp/sounds/88267/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 14 B5**: B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 15 C#6**: C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 16 E6**: E6 from freesound:536549 (+3.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Kalimba C3 by dvdfu (https://freesound.org/people/dvdfu/sounds/536549/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.

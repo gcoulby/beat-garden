@@ -13,6 +13,18 @@ export const ICONS = {
     + '<rect x="16" y="10" width="20" height="14" rx="4" fill="#fff"/><circle cx="18" cy="11" r="5" fill="#fff"/><circle cx="26" cy="9" r="6" fill="#fff"/><circle cx="34" cy="11" r="5" fill="#fff"/>'
     + '<path d="M8 50 C8 26 56 26 56 50 Z" fill="#d89a5a"/><path d="M8 50 C8 30 40 28 44 32" fill="none" stroke="#f0c48a" stroke-width="3" stroke-linecap="round"/>'
     + '<path d="M20 38 L24 33 M30 37 L34 32 M40 38 L44 33" stroke="#fff1d8" stroke-width="2.6" stroke-linecap="round"/><rect x="6" y="50" width="52" height="5" rx="2" fill="#8a5a3c"/>'),
+  // Scene: polar lights (a polar bear on the ice under green and pink northern lights)
+  polar: svg('<circle cx="32" cy="32" r="30" fill="#14204a"/>'
+    + '<path d="M6 24 Q20 8 32 20 T58 16" stroke="#63e6be" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.8"/><path d="M8 32 Q24 20 36 28 T58 26" stroke="#f783ac" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>'
+    + '<path d="M2 46 Q32 38 62 46 L62 64 L2 64 Z" fill="#e7f5ff"/><ellipse cx="46" cy="50" rx="8" ry="2.5" fill="#1c3d6e"/>'
+    + '<ellipse cx="26" cy="44" rx="13" ry="8" fill="#fff"/><circle cx="16" cy="38" r="7" fill="#fff"/><circle cx="12" cy="33" r="2.4" fill="#fff"/><circle cx="20" cy="32.5" r="2.4" fill="#fff"/>'
+    + '<circle cx="14" cy="38" r="1.2" fill="#1b1418"/><circle cx="19" cy="38" r="1.2" fill="#1b1418"/><ellipse cx="16.5" cy="41" rx="1.8" ry="1.2" fill="#1b1418"/>'),
+  // Scene: snake jungle (a friendly snake popping out of a basket among leaves)
+  snake: svg('<circle cx="32" cy="32" r="30" fill="#2b8a3e"/><ellipse cx="12" cy="18" rx="10" ry="4" fill="#51cf66" transform="rotate(-30 12 18)"/><ellipse cx="52" cy="22" rx="10" ry="4" fill="#40c057" transform="rotate(30 52 22)"/>'
+    + '<path d="M32 48 C22 40 40 32 32 22" stroke="#ff922b" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M32 48 C22 40 40 32 32 22" stroke="#ffd43b" stroke-width="2.5" fill="none" stroke-linecap="round"/>'
+    + '<ellipse cx="32" cy="19" rx="9" ry="8" fill="#ff922b"/><circle cx="28.5" cy="17" r="2.6" fill="#fff"/><circle cx="35.5" cy="17" r="2.6" fill="#fff"/><circle cx="28.8" cy="17.5" r="1.4" fill="#1b1418"/><circle cx="35.8" cy="17.5" r="1.4" fill="#1b1418"/>'
+    + '<path d="M29 22 Q32 24.5 35 22" stroke="#5a2430" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="25" cy="21" r="1.4" fill="#ff8fab"/><circle cx="39" cy="21" r="1.4" fill="#ff8fab"/>'
+    + '<path d="M18 44 L46 44 L42 60 L22 60 Z" fill="#c8955a"/><path d="M20 50 H44 M21 55 H43" stroke="#8a5a3c" stroke-width="1.6"/><rect x="17" y="42" width="30" height="4" rx="2" fill="#ffd43b"/>'),
   // Scene: city rooftops (lit windows, a pigeon on the ledge)
   roof: svg('<circle cx="32" cy="32" r="30" fill="#6b3f7a"/><circle cx="48" cy="14" r="5" fill="#fff3c4"/>'
     + '<rect x="8" y="26" width="22" height="36" fill="#7a4a52"/><rect x="32" y="32" width="24" height="30" fill="#4f5d75"/>'

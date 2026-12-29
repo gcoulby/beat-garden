@@ -1,0 +1,134 @@
+# Aurora bells: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - k_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 2 Brush**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sn_b_vl6_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/brush/top/sn_b_vl6_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 3 Brush hat**: cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_cl_b_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/cl_brush/cl/ht_cl_b_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 4 Ride**: cut from 0.000 s for 1.2 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - rd_b_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/ride_22/brush/cl/rd_b_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Ice tap**: cut from 0.100 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ice sounds 9.wav by creeeeak (https://freesound.org/people/creeeeak/sounds/437321/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Snow crunch**: cut from 0.030 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Crunch by wubitog (https://freesound.org/people/wubitog/sounds/234783/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Wind**: cut from 5.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Wind__Artic__Cold.wav by cobratronik (https://freesound.org/people/cobratronik/sounds/117136/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 F#m9**: F#3 from freesound:286211 (-6.04 st); A3 from freesound:286211 (-3.04 st); C#4 from freesound:286211 (+0.96 st); E4 from freesound:286214 (+0.95 st); Ab4 from freesound:286220 (-1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286214/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - A3 (57A2-9KAD.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286220/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 Dmaj9**: D3 from freesound:286211 (-10.04 st); F#3 from freesound:286211 (-6.04 st); A3 from freesound:286211 (-3.04 st); C#4 from freesound:286211 (+0.96 st); E4 from freesound:286214 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286214/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 Bm9**: B2 from freesound:286211 (-13.04 st); D3 from freesound:286211 (-10.04 st); F#3 from freesound:286211 (-6.04 st); A3 from freesound:286211 (-3.04 st); C#4 from freesound:286211 (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 E6/9**: E3 from freesound:286211 (-8.04 st); Ab3 from freesound:286211 (-4.04 st); B3 from freesound:286211 (-1.04 st); C#4 from freesound:286211 (+0.96 st); F#4 from freesound:286217 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286217/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass F#**: F#1 from freesound:314800 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Yamaha CS-30L - Space Bass - E#2 (Space Bass-41-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314800/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 14 Bass D**: D2 from freesound:314809 (-0.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314809/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 A2**: A2 from freesound:286211 (-15.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 B2**: B2 from freesound:286211 (-13.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 C#3**: C#3 from freesound:286211 (-11.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 E3**: E3 from freesound:286211 (-8.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 F#3**: F#3 from freesound:286211 (-6.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 A3**: A3 from freesound:286211 (-3.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 B3**: B3 from freesound:286211 (-1.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 C#4**: C#4 from freesound:286211 (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C3 (48C2-YIFV.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286211/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 E4**: E4 from freesound:286214 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - D#3 (51D#2-JR8A.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286214/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 F#4**: F#4 from freesound:286217 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - F3 (54F#2-VYIW.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286217/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 A4**: A4 from freesound:286220 (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - A3 (57A2-9KAD.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286220/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 B4**: B4 from freesound:286223 (-1.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C4 (60C3-262R.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286223/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 C#5**: C#5 from freesound:286223 (+0.94 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - C4 (60C3-262R.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286223/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 E5**: E5 from freesound:286226 (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - D#4 (63D#3-5UAT.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286226/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 F#5**: F#5 from freesound:286229 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - F4 (66F#3-YC98.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286229/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 A5**: A5 from freesound:286232 (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Fender Chroma Polaris - Gentlekeys - A4 (69A3-O3HJ.wav) by modularsamples (https://freesound.org/people/modularsamples/sounds/286232/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 A1**: A1 from freesound:314803 (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - G2 (Space Bass-44-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314803/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 2 B1**: B1 from freesound:314806 (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B2 (Space Bass-47-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314806/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 3 C#2**: C#2 from freesound:314809 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314809/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 4 E2**: E2 from freesound:314812 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314812/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 5 F#2**: F#2 from freesound:314812 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314812/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 6 A2**: A2 from freesound:314815 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - G3 (Space Bass-56-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314815/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 7 B2**: B2 from freesound:314818 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - B3 (Space Bass-59-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314818/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 8 C#3**: C#3 from freesound:314821 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 9 E3**: E3 from freesound:314821 (+1.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 10 F#3**: F#3 from freesound:314821 (+3.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 11 A3**: A3 from freesound:314821 (+6.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 12 B3**: B3 from freesound:314821 (+8.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 13 C#3**: C#3 from freesound:314821 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 14 E3**: E3 from freesound:314821 (+1.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 15 F#3**: F#3 from freesound:314821 (+3.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 16 A3**: A3 from freesound:314821 (+6.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif) by modularsamples (https://freesound.org/people/modularsamples/sounds/314821/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "lead" 1 A3**: A3 from sus_C3_r01_main.wav (-3.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 B3**: B3 from sus_C3_r01_main.wav (-1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 C#4**: C#4 from sus_C3_r01_main.wav (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 E4**: E4 from sus_E3_r01_main.wav (+0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 F#4**: F#4 from sus_F#3_r01_main.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 A4**: A4 from sus_G#3_r01_main.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_G#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_G%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 B4**: B4 from sus_A#3_r01_main.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 C#5**: C#5 from sus_C4_r01_main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 E5**: E5 from sus_E4_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 F#5**: F#5 from sus_F#4_r01_main.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 A5**: A5 from sus_A4_r01_main.wav (-0.19 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 B5**: B5 from sus_C5_r01_main.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 C#5**: C#5 from sus_C4_r01_main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 E5**: E5 from sus_E4_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 F#5**: F#5 from sus_F#4_r01_main.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 A5**: A5 from sus_A4_r01_main.wav (-0.19 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

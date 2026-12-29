@@ -53,6 +53,14 @@ Keep it clearly different from the frog pond (swimming and ripples, no lily pad 
 
 16 spots in a warm, misty valley: eggs, ferns, a pond, a volcano. Each hit wakes a dinosaur that stomps, pops up or hatches. A long-necked one sways to the beat, and the volcano puffs on the first beat of the bar. Characters: big boom bap drums with stomps and log percussion, deep round bass, marimba, warm electric piano, friendly roars as the extra. Gentle and funny, never scary.
 
+10. Polar lights (her pick)
+
+16 spots on the ice and snow under the northern lights. A polar bear and cub slide, splash and catch fish to each hit. The sky colours ripple with the beat. Characters: soft brushed lo-fi drums, glassy bells, warm electric piano, deep bass, snow crunches and ice taps as percussion.
+
+11. Snake jungle (her pick)
+
+16 baskets, branches and rocks. A friendly snake pops up or uncoils at each hit, and one long snake winds across the screen in time with the sequence. Characters: shaker and hand drum grooves, bouncy bass, kalimba, flute phrases, soft hisses as the extra. Cute and colourful, no fangs or striking.
+
 ## Grid games
 
 Separate from the music screen, reached by one big picture button. Short rounds, no harsh fail sound, no lives.

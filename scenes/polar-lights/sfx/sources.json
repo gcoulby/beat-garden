@@ -1,0 +1,18 @@
+[
+  {
+    "file": "splash.wav",
+    "processing": "cut from 0.019 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Splash",
+        "author": "swordofkings128",
+        "source": "freesound",
+        "freesound_id": 398032,
+        "url": "https://freesound.org/people/swordofkings128/sounds/398032/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1367 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_kick_snoff_vl4_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_center_vl30.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_closed_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_open_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-bongo.wav",
+    "name": "Bongo",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "BongoH_Hit1_v2_rr1_Mid.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Bongos/BongoH_Hit1_v2_rr1_Mid.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-conga-slap.wav",
+    "name": "Conga slap",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Quinto_HitFM1_v2_rr1_Sum.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Membranophones/Struck%20Membranophones/Conga/Quinto_HitFM1_v2_rr1_Sum.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-shaker.wav",
+    "name": "Shaker",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Mid_ShakerDouble_Down_rr1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-jungle.wav",
+    "name": "Jungle",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 14.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Jungle / Forest Ambience",
+        "author": "seventhsamurai",
+        "source": "freesound",
+        "freesound_id": 644989,
+        "url": "https://freesound.org/people/seventhsamurai/sounds/644989/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-c-m9.wav",
+    "name": "C#m9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:88260 (+1 st); E5 from freesound:88263 (-0.06 st); Ab5 from freesound:88267 (+1.02 st); B5 from freesound:536549 (-1.15 st); Eb6 from freesound:536549 (+2.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "E.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88263,
+        "url": "https://freesound.org/people/ttptp/sounds/88263/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-amaj9.wav",
+    "name": "Amaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from freesound:88268 (+1.97 st); C#5 from freesound:88261 (-0.97 st); E5 from freesound:88263 (-0.06 st); Ab5 from freesound:88267 (+1.02 st); B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "G.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88268,
+        "url": "https://freesound.org/people/ttptp/sounds/88268/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "D(Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88261,
+        "url": "https://freesound.org/people/ttptp/sounds/88261/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "E.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88263,
+        "url": "https://freesound.org/people/ttptp/sounds/88263/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-f-m9.wav",
+    "name": "F#m9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from freesound:88266 (+0.04 st); A4 from freesound:88268 (+1.97 st); C#5 from freesound:88260 (+1 st); E5 from freesound:88263 (-0.06 st); Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "F#.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88266,
+        "url": "https://freesound.org/people/ttptp/sounds/88266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "G.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88268,
+        "url": "https://freesound.org/people/ttptp/sounds/88268/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "E.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88263,
+        "url": "https://freesound.org/people/ttptp/sounds/88263/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-b6-9.wav",
+    "name": "B6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:88260 (-1 st); Eb5 from freesound:88263 (-1.06 st); F#5 from freesound:88264 (+0.02 st); Ab5 from freesound:88267 (+1.02 st); C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "E.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88263,
+        "url": "https://freesound.org/people/ttptp/sounds/88263/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "F#(2).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88264,
+        "url": "https://freesound.org/people/ttptp/sounds/88264/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-c-.wav",
+    "name": "Bass C#",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#2 from pizz_d2_fa.wav (-1.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "pizz_d2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-a.wav",
+    "name": "Bass A",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from pizz_a2_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "pizz_a2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from freesound:88266 (-1.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88266,
+        "url": "https://freesound.org/people/ttptp/sounds/88266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-fs4.wav",
+    "name": "F#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from freesound:88266 (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88266,
+        "url": "https://freesound.org/people/ttptp/sounds/88266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:88268 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88268,
+        "url": "https://freesound.org/people/ttptp/sounds/88268/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:88260 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:88260 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:88263 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "E.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88263,
+        "url": "https://freesound.org/people/ttptp/sounds/88263/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:88264 (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#(2).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88264,
+        "url": "https://freesound.org/people/ttptp/sounds/88264/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-e6.wav",
+    "name": "E6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E6 from freesound:536549 (+3.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-fs6.wav",
+    "name": "F#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#6 from freesound:536549 (+5.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-ab6.wav",
+    "name": "Ab6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab6 from freesound:536549 (+7.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-b6.wav",
+    "name": "B6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B6 from freesound:536549 (+10.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-cs7.wav",
+    "name": "C#7",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#7 from freesound:536549 (+12.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-e7.wav",
+    "name": "E7",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E7 from freesound:536549 (+15.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-e2.wav",
+    "name": "E2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-fs2.wav",
+    "name": "F#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from pizz_f2_fa.wav (+0.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-ab2.wav",
+    "name": "Ab2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab2 from pizz_a2_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from pizz_c3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_c3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from pizz_c3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_c3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from pizz_g3_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from pizz_g3_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from pizz_a3_fa.wav (+1.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from pizz_a3_fa.wav (+3.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from pizz_a3_fa.wav (+6.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from pizz_g3_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-ab3.wav",
+    "name": "Ab3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab3 from pizz_g3_fa.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from pizz_a3_fa.wav (+1.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from pizz_a3_fa.wav (+3.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from pizz_a3_fa.wav (+6.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from freesound:88266 (-1.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88266,
+        "url": "https://freesound.org/people/ttptp/sounds/88266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-fs4.wav",
+    "name": "F#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from freesound:88266 (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88266,
+        "url": "https://freesound.org/people/ttptp/sounds/88266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-ab4.wav",
+    "name": "Ab4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab4 from freesound:88268 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88268,
+        "url": "https://freesound.org/people/ttptp/sounds/88268/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:88260 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:88260 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "C.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88260,
+        "url": "https://freesound.org/people/ttptp/sounds/88260/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:88263 (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "E.wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88263,
+        "url": "https://freesound.org/people/ttptp/sounds/88263/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:88264 (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "F#(2).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88264,
+        "url": "https://freesound.org/people/ttptp/sounds/88264/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-e6.wav",
+    "name": "E6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E6 from freesound:536549 (+3.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-fs6.wav",
+    "name": "F#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#6 from freesound:536549 (+5.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-ab5.wav",
+    "name": "Ab5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "Ab5 from freesound:88267 (+1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "G (Octave up).wav",
+        "author": "ttptp",
+        "source": "freesound",
+        "freesound_id": 88267,
+        "url": "https://freesound.org/people/ttptp/sounds/88267/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:536549 (-1.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-cs6.wav",
+    "name": "C#6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#6 from freesound:536549 (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-e6.wav",
+    "name": "E6",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E6 from freesound:536549 (+3.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Kalimba C3",
+        "author": "dvdfu",
+        "source": "freesound",
+        "freesound_id": 536549,
+        "url": "https://freesound.org/people/dvdfu/sounds/536549/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "id": "polar-lights",
+  "name": "Polar lights",
+  "look": "night",
+  "icon": "polar",
+  "characters": [
+    {
+      "id": "aurora",
+      "name": "Aurora bells",
+      "kit": "characters/aurora/kit.json",
+      "project": "projects/aurora-bells.json",
+      "colour": "#64dfdf"
+    },
+    {
+      "id": "igloo",
+      "name": "Warm igloo",
+      "kit": "characters/igloo/kit.json",
+      "project": "projects/warm-igloo.json",
+      "colour": "#ffb86b"
+    },
+    {
+      "id": "deep",
+      "name": "Deep snow",
+      "kit": "characters/deep/kit.json",
+      "project": "projects/deep-snow.json",
+      "colour": "#5e60ce"
+    },
+    {
+      "id": "ice",
+      "name": "Ice band",
+      "kit": "characters/ice/kit.json",
+      "project": "projects/ice-band.json",
+      "colour": "#a5d8ff"
+    }
+  ],
+  "sfx": {
+    "splash": "sfx/splash.wav"
+  }
+}

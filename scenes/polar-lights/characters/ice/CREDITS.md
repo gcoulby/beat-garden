@@ -1,0 +1,136 @@
+# Ice band: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Kick 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561259/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 2 Snare**: cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Oldschool Hip-Hop Snare 12.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561507/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 3 Hat**: cut from 0.000 s for 0.3 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Hat 7.wav by Sorinious_Genious (https://freesound.org/people/Sorinious_Genious/sounds/561244/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 4 Open hat**: cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_ho_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Ice tap**: cut from 0.100 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ice sounds 9.wav by creeeeak (https://freesound.org/people/creeeeak/sounds/437321/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Ice crack**: cut from 0.420 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Ice cracking by timbreknight (https://freesound.org/people/timbreknight/sounds/342546/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Snow crunch**: cut from 0.030 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Crunch by wubitog (https://freesound.org/people/wubitog/sounds/234783/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Splash**: cut from 0.019 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Splash by swordofkings128 (https://freesound.org/people/swordofkings128/sounds/398032/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 F#m9**: F#3 from sus_C3_r01_main.wav (-6.14 st); A3 from sus_C3_r01_main.wav (-3.14 st); C#4 from sus_C3_r01_main.wav (+0.86 st); E4 from sus_E3_r01_main.wav (+0.12 st); Ab4 from sus_G#3_r01_main.wav (-0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - sus_G#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_G%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Dmaj9**: D3 from sus_C3_r01_main.wav (-10.14 st); F#3 from sus_C3_r01_main.wav (-6.14 st); A3 from sus_C3_r01_main.wav (-3.14 st); C#4 from sus_D3_r01_main.wav (-1.15 st); E4 from sus_E3_r01_main.wav (+0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - sus_D3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 Bm9**: B2 from sus_C3_r01_main.wav (-13.14 st); D3 from sus_C3_r01_main.wav (-10.14 st); F#3 from sus_C3_r01_main.wav (-6.14 st); A3 from sus_C3_r01_main.wav (-3.14 st); C#4 from sus_C3_r01_main.wav (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 E6/9**: E3 from sus_C3_r01_main.wav (-8.14 st); Ab3 from sus_C3_r01_main.wav (-4.14 st); B3 from sus_C3_r01_main.wav (-1.14 st); C#4 from sus_D3_r01_main.wav (-1.15 st); F#4 from sus_F#3_r01_main.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - sus_D3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - sus_F#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass F#**: F#1 from pizz_g1_fa.wav (-1.28 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_g1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 14 Bass D**: D2 from pizz_d2_fa.wav (-0.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_d2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 A2**: A2 from sus_C3_r01_main.wav (-15.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 B2**: B2 from sus_C3_r01_main.wav (-13.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 C#3**: C#3 from sus_C3_r01_main.wav (-11.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 E3**: E3 from sus_C3_r01_main.wav (-8.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 F#3**: F#3 from sus_C3_r01_main.wav (-6.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 A3**: A3 from sus_C3_r01_main.wav (-3.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 B3**: B3 from sus_C3_r01_main.wav (-1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 C#4**: C#4 from sus_C3_r01_main.wav (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 E4**: E4 from sus_E3_r01_main.wav (+0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 F#4**: F#4 from sus_F#3_r01_main.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 A4**: A4 from sus_G#3_r01_main.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_G#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_G%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 B4**: B4 from sus_A#3_r01_main.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 C#5**: C#5 from sus_C4_r01_main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 E5**: E5 from sus_E4_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 F#5**: F#5 from sus_F#4_r01_main.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 A5**: A5 from sus_A4_r01_main.wav (-0.19 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 A1**: A1 from pizz_bb1_fa.wav (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 2 B1**: B1 from pizz_bb1_fa.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 3 C#2**: C#2 from pizz_d2_fa.wav (-1.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_d2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 4 E2**: E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 5 F#2**: F#2 from pizz_f2_fa.wav (+0.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 6 A2**: A2 from pizz_a2_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 7 B2**: B2 from pizz_c3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 8 C#3**: C#3 from pizz_c3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 9 E3**: E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 10 F#3**: F#3 from pizz_g3_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 11 A3**: A3 from pizz_a3_fa.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 12 B2**: B2 from pizz_c3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 13 C#3**: C#3 from pizz_c3_fa.wav (+0.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 14 E3**: E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 15 F#3**: F#3 from pizz_g3_fa.wav (-1.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 16 A3**: A3 from pizz_a3_fa.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "lead" 1 A3**: A3 from sus_C3_r01_main.wav (-3.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 B3**: B3 from sus_C3_r01_main.wav (-1.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 C#4**: C#4 from sus_C3_r01_main.wav (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 E4**: E4 from sus_E3_r01_main.wav (+0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 F#4**: F#4 from sus_F#3_r01_main.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 A4**: A4 from sus_G#3_r01_main.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_G#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_G%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 B4**: B4 from sus_A#3_r01_main.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 C#5**: C#5 from sus_C4_r01_main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 E5**: E5 from sus_E4_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 F#5**: F#5 from sus_F#4_r01_main.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 A5**: A5 from sus_A4_r01_main.wav (-0.19 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 B5**: B5 from sus_C5_r01_main.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 C#5**: C#5 from sus_C4_r01_main.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 E5**: E5 from sus_E4_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 F#5**: F#5 from sus_F#4_r01_main.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 A5**: A5 from sus_A4_r01_main.wav (-0.19 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

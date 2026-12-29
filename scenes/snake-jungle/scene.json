@@ -1,0 +1,39 @@
+{
+  "id": "snake-jungle",
+  "name": "Snake jungle",
+  "look": "day",
+  "icon": "snake",
+  "characters": [
+    {
+      "id": "groove",
+      "name": "Jungle groove",
+      "kit": "characters/groove/kit.json",
+      "project": "projects/jungle-groove.json",
+      "colour": "#ff922b"
+    },
+    {
+      "id": "kalimba",
+      "name": "Kalimba river",
+      "kit": "characters/kalimba/kit.json",
+      "project": "projects/kalimba-river.json",
+      "colour": "#40c057"
+    },
+    {
+      "id": "flute",
+      "name": "Flute trail",
+      "kit": "characters/flute/kit.json",
+      "project": "projects/flute-trail.json",
+      "colour": "#ffd43b"
+    },
+    {
+      "id": "hiss",
+      "name": "Hiss band",
+      "kit": "characters/hiss/kit.json",
+      "project": "projects/hiss-band.json",
+      "colour": "#da77f2"
+    }
+  ],
+  "sfx": {
+    "hiss": "sfx/hiss.wav"
+  }
+}

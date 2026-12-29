@@ -1,0 +1,1361 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Oldschool Hip-Hop Kick 12.wav",
+        "author": "Sorinious_Genious",
+        "source": "freesound",
+        "freesound_id": 561259,
+        "url": "https://freesound.org/people/Sorinious_Genious/sounds/561259/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Oldschool Hip-Hop Snare 12.wav",
+        "author": "Sorinious_Genious",
+        "source": "freesound",
+        "freesound_id": 561507,
+        "url": "https://freesound.org/people/Sorinious_Genious/sounds/561507/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.3 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Hat 7.wav",
+        "author": "Sorinious_Genious",
+        "source": "freesound",
+        "freesound_id": 561244,
+        "url": "https://freesound.org/people/Sorinious_Genious/sounds/561244/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "ht_ho_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/karoryfer.big-rusty-drums",
+        "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/ho/cl/ht_ho_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-ice-tap.wav",
+    "name": "Ice tap",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.100 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "ice sounds 9.wav",
+        "author": "creeeeak",
+        "source": "freesound",
+        "freesound_id": 437321,
+        "url": "https://freesound.org/people/creeeeak/sounds/437321/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-snow-crunch.wav",
+    "name": "Snow crunch",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.030 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Crunch",
+        "author": "wubitog",
+        "source": "freesound",
+        "freesound_id": 234783,
+        "url": "https://freesound.org/people/wubitog/sounds/234783/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-tambourine.wav",
+    "name": "Tambourine",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.6 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Tambourine_Single_Hit_1.wav",
+        "author": "radiopassiveboy",
+        "source": "freesound",
+        "freesound_id": 219266,
+        "url": "https://freesound.org/people/radiopassiveboy/sounds/219266/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-wind.wav",
+    "name": "Wind",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 40.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Wind__Artic__Cold.wav",
+        "author": "cobratronik",
+        "source": "freesound",
+        "freesound_id": 117136,
+        "url": "https://freesound.org/people/cobratronik/sounds/117136/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-f-m9.wav",
+    "name": "F#m9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from freesound:302582 (-0.03 st); E4 from freesound:302591 (+0.98 st); A4 from freesound:302597; C#5 from freesound:302600 (+0.98 st); Ab5 from freesound:302600 (+7.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - F4 (Open Pad-66-127-4BHU.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302582,
+        "url": "https://freesound.org/people/modularsamples/sounds/302582/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - D#5 (Open Pad-75-127-6EKT.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302591,
+        "url": "https://freesound.org/people/modularsamples/sounds/302591/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302597,
+        "url": "https://freesound.org/people/modularsamples/sounds/302597/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-dmaj9.wav",
+    "name": "Dmaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from freesound:302579 (-1.02 st); F#4 from freesound:302594 (-0.02 st); A4 from freesound:302597; C#5 from freesound:302600 (+0.98 st); E5 from freesound:302600 (+3.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - D#4 (Open Pad-63-127-R8IM.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302579,
+        "url": "https://freesound.org/people/modularsamples/sounds/302579/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - F5 (Open Pad-78-127-QZI5.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302594,
+        "url": "https://freesound.org/people/modularsamples/sounds/302594/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302597,
+        "url": "https://freesound.org/people/modularsamples/sounds/302597/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-bm9.wav",
+    "name": "Bm9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from freesound:302576 (-1 st); D4 from freesound:302591 (-1.02 st); F#4 from freesound:302594 (-0.02 st); A4 from freesound:302597; C#5 from freesound:302600 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C4 (Open Pad-60-127-H3F5.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302576,
+        "url": "https://freesound.org/people/modularsamples/sounds/302576/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - D#5 (Open Pad-75-127-6EKT.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302591,
+        "url": "https://freesound.org/people/modularsamples/sounds/302591/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - F5 (Open Pad-78-127-QZI5.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302594,
+        "url": "https://freesound.org/people/modularsamples/sounds/302594/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302597,
+        "url": "https://freesound.org/people/modularsamples/sounds/302597/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-e6-9.wav",
+    "name": "E6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from freesound:302579 (+0.98 st); Ab4 from freesound:302597 (-1 st); B4 from freesound:302600 (-1.02 st); C#5 from freesound:302600 (+0.98 st); F#5 from freesound:302600 (+5.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - D#4 (Open Pad-63-127-R8IM.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302579,
+        "url": "https://freesound.org/people/modularsamples/sounds/302579/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302597,
+        "url": "https://freesound.org/people/modularsamples/sounds/302597/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      },
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-f-.wav",
+    "name": "Bass F#",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#1 from freesound:314800 (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - E#2 (Space Bass-41-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314800,
+        "url": "https://freesound.org/people/modularsamples/sounds/314800/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-d.wav",
+    "name": "Bass D",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D2 from freesound:314809 (-0.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314809,
+        "url": "https://freesound.org/people/modularsamples/sounds/314809/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-a2.wav",
+    "name": "A2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from freesound:302573 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - A3 (Open Pad-57-127-A9IX.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302573,
+        "url": "https://freesound.org/people/modularsamples/sounds/302573/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from freesound:302576 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C4 (Open Pad-60-127-H3F5.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302576,
+        "url": "https://freesound.org/people/modularsamples/sounds/302576/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from freesound:302576 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C4 (Open Pad-60-127-H3F5.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302576,
+        "url": "https://freesound.org/people/modularsamples/sounds/302576/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from freesound:302579 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - D#4 (Open Pad-63-127-R8IM.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302579,
+        "url": "https://freesound.org/people/modularsamples/sounds/302579/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from freesound:302582 (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - F4 (Open Pad-66-127-4BHU.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302582,
+        "url": "https://freesound.org/people/modularsamples/sounds/302582/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from freesound:302585 (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - A4 (Open Pad-69-127-UXN6.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302585,
+        "url": "https://freesound.org/people/modularsamples/sounds/302585/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from freesound:302588 (-1.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C5 (Open Pad-72-127-BT3P.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302588,
+        "url": "https://freesound.org/people/modularsamples/sounds/302588/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from freesound:302588 (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C5 (Open Pad-72-127-BT3P.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302588,
+        "url": "https://freesound.org/people/modularsamples/sounds/302588/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from freesound:302591 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - D#5 (Open Pad-75-127-6EKT.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302591,
+        "url": "https://freesound.org/people/modularsamples/sounds/302591/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-fs4.wav",
+    "name": "F#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from freesound:302594 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - F5 (Open Pad-78-127-QZI5.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302594,
+        "url": "https://freesound.org/people/modularsamples/sounds/302594/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from freesound:302597; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - A5 (Open Pad-81-127-NJF8.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302597,
+        "url": "https://freesound.org/people/modularsamples/sounds/302597/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:302600 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:302600 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:302600 (+3.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:302600 (+5.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:302600 (+8.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Roland Juno 6 - Open Pad - C6 (Open Pad-84-127-I8Q7.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 302600,
+        "url": "https://freesound.org/people/modularsamples/sounds/302600/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-a1.wav",
+    "name": "A1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A1 from freesound:314803 (+0.86 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - G2 (Space Bass-44-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314803,
+        "url": "https://freesound.org/people/modularsamples/sounds/314803/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-b1.wav",
+    "name": "B1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B1 from freesound:314806 (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - B2 (Space Bass-47-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314806,
+        "url": "https://freesound.org/people/modularsamples/sounds/314806/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-cs2.wav",
+    "name": "C#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#2 from freesound:314809 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D3 (Space Bass-50-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314809,
+        "url": "https://freesound.org/people/modularsamples/sounds/314809/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-e2.wav",
+    "name": "E2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from freesound:314812 (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314812,
+        "url": "https://freesound.org/people/modularsamples/sounds/314812/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-fs2.wav",
+    "name": "F#2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#2 from freesound:314812 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - E#3 (Space Bass-53-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314812,
+        "url": "https://freesound.org/people/modularsamples/sounds/314812/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-a2.wav",
+    "name": "A2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from freesound:314815 (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - G3 (Space Bass-56-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314815,
+        "url": "https://freesound.org/people/modularsamples/sounds/314815/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from freesound:314818 (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - B3 (Space Bass-59-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314818,
+        "url": "https://freesound.org/people/modularsamples/sounds/314818/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from freesound:314821 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from freesound:314821 (+1.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from freesound:314821 (+3.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from freesound:314821 (+6.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from freesound:314821 (+8.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-cs3.wav",
+    "name": "C#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#3 from freesound:314821 (-1.09 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from freesound:314821 (+1.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-fs3.wav",
+    "name": "F#3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#3 from freesound:314821 (+3.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from freesound:314821 (+6.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Yamaha CS-30L - Space Bass - D4 (Space Bass-62-127.aif)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 314821,
+        "url": "https://freesound.org/people/modularsamples/sounds/314821/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from freesound:296127 (-0.17 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - A4 (Bell Piano-69-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296127,
+        "url": "https://freesound.org/people/modularsamples/sounds/296127/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from freesound:296133 (-1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296133,
+        "url": "https://freesound.org/people/modularsamples/sounds/296133/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-cs4.wav",
+    "name": "C#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#4 from freesound:296133 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C5 (Bell Piano-72-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296133,
+        "url": "https://freesound.org/people/modularsamples/sounds/296133/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from freesound:296139 (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - D#5 (Bell Piano-75-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296139,
+        "url": "https://freesound.org/people/modularsamples/sounds/296139/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-fs4.wav",
+    "name": "F#4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#4 from freesound:296145 (+0.2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F5 (Bell Piano-78-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296145,
+        "url": "https://freesound.org/people/modularsamples/sounds/296145/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from freesound:296151 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - A5 (Bell Piano-81-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296151,
+        "url": "https://freesound.org/people/modularsamples/sounds/296151/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:296157 (-1.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296157,
+        "url": "https://freesound.org/people/modularsamples/sounds/296157/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:296157 (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296157,
+        "url": "https://freesound.org/people/modularsamples/sounds/296157/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:296163 (+1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296163,
+        "url": "https://freesound.org/people/modularsamples/sounds/296163/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:296169 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:296169 (+3.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:296169 (+5.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-cs5.wav",
+    "name": "C#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C#5 from freesound:296157 (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - C6 (Bell Piano-84-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296157,
+        "url": "https://freesound.org/people/modularsamples/sounds/296157/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:296163 (+1.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - D#6 (Bell Piano-87-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296163,
+        "url": "https://freesound.org/people/modularsamples/sounds/296163/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-fs5.wav",
+    "name": "F#5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "F#5 from freesound:296169 (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:296169 (+3.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Korg Z1 - Bell Pad 1 - F6 (Bell Piano-90-127.wav)",
+        "author": "modularsamples",
+        "source": "freesound",
+        "freesound_id": 296169,
+        "url": "https://freesound.org/people/modularsamples/sounds/296169/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

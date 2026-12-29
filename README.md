@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js`, `app/sea.js`, `app/space.js`, `app/bakery.js` and `app/roof.js` draw each scene. `app/moles.js` is the Mole band game.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js`, `app/sea.js`, `app/space.js`, `app/bakery.js`, `app/roof.js`, `app/polar.js` and `app/snake.js` draw each scene. `app/moles.js` is the Mole band game.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -201,7 +201,31 @@ A block of four buildings has 16 lit windows, each in its pad's colour, with a c
 
 The muted trumpet is from sgossner's (the VCSL author's) CC0 pack on Freesound.
 
-The recipes for these three scenes share `tools/kit-builder/recipe-kit.mjs`, which holds the common sources, pad layout and chords, moved to each scene's key. The beats are the koi pond's, transposed, until the final pass on all the beats.
+The recipes for these scenes (and the two below) share `tools/kit-builder/recipe-kit.mjs`, which holds the common sources, pad layout and chords, moved to each scene's key. The beats are the koi pond's, transposed, until the final pass on all the beats.
+
+### Polar lights
+
+Sixteen spots on the ice under the northern lights: eight ice holes and eight snow mounds, each glowing in its pad's colour. A polar bear and her cub belly-slide to whichever spot is hit (never both on one spot). A hit on a hole splashes, a fish leaps out and the bear catches it. The aurora curtains ripple and brighten with the beat. Left alone, the bears curl up asleep and now and then a fish splashes in a hole. The key is F# minor (A major pentatonic).
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Aurora bells | brushes; ice tap, snow crunch, shaker, wind | Gentlekeys (glassy) | space bass as a sub | hand chimes | 80 |
+| 2 Warm igloo | Virtuosity lo-fi; side stick, snow crunch, shaker, wind | FM piano | Sneakybass | vibes | 88 |
+| 3 Deep snow | boom bap; ice tap, snow crunch, tambourine, wind | Juno pad | space bass | bell pad | 72 |
+| 4 Ice band (the extra) | boom bap; ice tap, ice crack, snow crunch, splash | hand chimes | double bass | hand chimes | 86 |
+
+I tried the VCSL glockenspiel for the bells, but its pitch couldn't be measured reliably, so hand chimes play the lead instead.
+
+### Snake jungle
+
+A bright jungle with 16 homes: baskets, branches and rocks, each with a little snake in its pad's colour. A hit makes that snake pop up out of its basket, drop and uncoil from its branch, or peek over its rock. One long stripy snake winds across the jungle, its head gliding to the gaps beside each spot that plays, so it never sits on a home. Round heads, big eyes, a flicking tongue, no fangs. Left alone, the snakes doze, and now and then one peeks out with a soft hiss. The key is C# minor (E major pentatonic).
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Jungle groove | cajon and shakers; bongo, conga, low bongo, jungle | marimba | Sneakybass plucked, bouncy | alto recorder (the flute) | 92 |
+| 2 Kalimba river | Virtuosity lo-fi; bongo, conga slap, shaker, jungle | kalimba | double bass | kalimba | 98 |
+| 3 Flute trail | brushes; frame drum, tumba, shaker, jungle | FM piano | Sneakybass | alto recorder | 76 |
+| 4 Hiss band (the extra) | boom bap; soft hiss, conga, shaker, jungle | marimba | Sneakybass plucked | alto recorder | 94 |
 
 ### Mole band (a grid game)
 
