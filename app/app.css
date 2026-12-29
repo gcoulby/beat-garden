@@ -77,3 +77,27 @@ button svg { width: 100%; height: 100%; display: block; }
 #panel .tools button:disabled { opacity: .3; cursor: default; }
 #panel .tools .orig { color: #ffe066; }
 @media (max-width: 1100px), (max-height: 640px) { #panel { transform: translateY(-50%) scale(.8); transform-origin: left center; } }
+
+/* Record into the sequence; its tools only show while recording */
+#recWrap { position: relative; }
+#recBtn { padding: 10px; }
+#recBtn.on { background: #ff4d6a; animation: armed .7s ease-in-out infinite alternate; }
+#recBtn.on svg circle { fill: #fff; }
+#recTools { position: absolute; bottom: 76px; left: 50%; transform: translate(-50%, 10px) scale(.9); display: flex; gap: 8px; padding: 8px;
+  border-radius: 20px; background: rgba(8, 26, 40, 0.7); box-shadow: 0 6px 18px rgba(0,0,0,.3); opacity: 0; pointer-events: none;
+  transition: opacity .2s, transform .2s; }
+#recTools.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0) scale(1); }
+#recTools button { width: 46px; height: 46px; padding: 10px; border-radius: 14px; background: rgba(255,255,255,.14); color: #fff; transition: opacity .2s, transform .08s; }
+#recTools button:active { transform: scale(.9); }
+#recTools button:disabled { opacity: .3; cursor: default; }
+.seq.mine::before { content: ""; position: absolute; top: -4px; left: -2px; width: 14px; height: 14px; border-radius: 50%;
+  background: #ff5c8a; box-shadow: 0 0 0 2px #fff; }
+
+/* Pad banks (SK12 Shift+16 / Shift+15): home in the middle, up is up */
+#banks { position: fixed; right: 18px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 10px; align-items: center;
+  padding: 10px 8px; border-radius: 22px; background: rgba(8, 26, 40, 0.45); }
+#banks .bank { position: relative; width: 22px; height: 22px; border-radius: 50%; background: var(--c); opacity: .45;
+  box-shadow: inset 0 -3px 0 rgba(0,0,0,.2); transition: transform .15s, opacity .15s; }
+#banks .bank.home { width: 30px; height: 30px; }
+#banks .bank.cur { opacity: 1; transform: scale(1.3); box-shadow: 0 0 0 3px #fff, 0 0 14px rgba(255,255,255,.5); }
+#banks .bank.has::after { content: ""; position: absolute; right: -4px; top: -4px; width: 9px; height: 9px; border-radius: 50%; background: #ff5c8a; box-shadow: 0 0 0 2px #fff; }

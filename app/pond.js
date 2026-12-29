@@ -47,6 +47,8 @@ export class Pond {
     this.bump = 0;
     this.sampling = null;        // { pad: -1 armed | i taking, level }
     this.own = new Set();        // pads (0-based) holding her own sound
+    this.empty = new Set();      // pads with no sound yet (her banks)
+    this.bank = 0;
     this.dropTarget = -1;
     const r = rand(7);
     this.jitter = [...Array(16)].map(() => ({ dx: (r() - 0.5) * 0.12, dy: (r() - 0.5) * 0.12, rot: r() * TAU, s: 0.92 + r() * 0.12 }));
@@ -295,7 +297,8 @@ export class Pond {
     this.pads.forEach((p, i) => {
       this.flash[i] *= Math.exp(-dt * 5);
       this.bob[i] *= Math.exp(-dt * 7);
-      const muted = this.muted.has(i + 1);
+      const muted = this.muted.has(this.bank * 16 + i + 1);
+      const empty = this.empty.has(i);
       const dimmed = seqMode && i > 3;
       const spr = this.sprites[i][muted ? 1 : 0];
       const fl = this.flash[i], b = this.bob[i];
@@ -308,13 +311,19 @@ export class Pond {
         g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
       }
       g.save();
-      g.globalAlpha = dimmed ? 0.35 : muted ? 0.75 : 1;
+      g.globalAlpha = dimmed ? 0.35 : empty ? 0.6 : muted ? 0.75 : 1;
       g.translate(p.x, p.y + b * 4); g.rotate(p.rot + Math.sin(now * 0.5 + i) * 0.02); g.scale(s, s);
       g.drawImage(spr.c, -spr.half, -spr.half, spr.half * 2, spr.half * 2);
       g.restore();
       if (i === this.selected) {
         g.beginPath(); g.arc(p.x, p.y, p.r * 1.08, 0, TAU);
         g.strokeStyle = 'rgba(255,255,255,0.7)'; g.lineWidth = 3; g.setLineDash([8, 8]); g.lineDashOffset = -now * 20; g.stroke(); g.setLineDash([]);
+      }
+      if (empty && !this.sampling) {
+        // A space for her own sound: a ghost pad with a little mic.
+        g.beginPath(); g.arc(p.x, p.y, p.r * 0.98, 0, TAU);
+        g.strokeStyle = 'rgba(255,255,255,0.45)'; g.lineWidth = 2.5; g.setLineDash([6, 8]); g.stroke(); g.setLineDash([]);
+        g.globalAlpha = 0.55; this.drawMic(p.x, p.y, p.r * 0.22, false); g.globalAlpha = 1;
       }
       if (muted) this.drawMuteMark(p, now);
       if (seqMode && i < 4) this.drawSeqLetter(p, 'ABCD'[i], now);

@@ -4,9 +4,10 @@ import { Sequencer } from './sequencer.js';
 import { Pond } from './pond.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
+import { Beat } from './beat.js';
 import { Mic, autoSettings } from './mic.js';
 import { ICONS } from './icons.js';
-import { connectSK12, Encoders } from '../lib/sk12-midi.js';
+import { connectSK12, Encoders, BANK_MIN, BANK_MAX } from '../lib/sk12-midi.js';
 import { decodeAudio, encodeWav, AUDIO_EXT } from '../lib/audio-file.js';
 
 const $ = s => document.querySelector(s);
@@ -29,20 +30,27 @@ const K = Object.fromEntries(KNOBS.map((k, i) => [k.id, i]));
 const engine = new Engine();
 const pond = new Pond($('#pond'), { onCroak: () => croak && engine.playBuffer(croak, 0.12) });
 const mic = new Mic(engine.ctx);
-let scene, project, edits, kits = [], charIndex = 0, croak = null, ready = false, wantStart = false;
+let scene, project, edits, beat, kits = [], charIndex = 0, croak = null, ready = false, wantStart = false;
 let mode = 'play', sel = 0, bpm = 80, swing = 0.5;
 const visualQueue = [];
 const liveQueue = [];
 const started = () => $('#start').classList.contains('gone');
 
-const kit = () => kits[charIndex];
+// Pad banks: the home bank holds the character's kit. The SK12's other banks (Shift+16 / Shift+15)
+// are spaces for her own sounds, shared by all characters of the scene.
+const bankKits = {};
+let bank = 0;
+const kitFor = b => (b ? bankKits[b] : kits[charIndex]);
+const kit = () => kitFor(bank);
+const muteKey = (b, i) => b * 16 + i + 1;          // home bank: 1-16, as before
+// The SK12's own bank colours, low to high.
+const BANK_COLOURS = { '-3': '#a8f0f4', '-2': '#ffd83d', '-1': '#ee4fd6', 0: '#3b7bff', 1: '#3fcf68', 2: '#ff4646', 3: '#0f8f9c' };
 
 const seq = new Sequencer(engine, {
-  getKit: kit,
-  onHits: (pads, t, vels, voices) => {
-    visualQueue.push({ t, pads });
-    const k = pads.indexOf(sel);
-    if (k >= 0) panel.playhead(voices[k]);
+  getKit: kitFor,
+  onHits: (pads, t, vels, voices, banks) => {
+    visualQueue.push({ t, pads, banks });
+    pads.forEach((p, k) => { if (p === sel && banks[k] === bank) panel.playhead(voices[k]); });
   },
   onBar: (id, bar, time) => {
     for (let k = 0; k < 4; k++) visualQueue.push({ t: time + k * 4 * seq.stepDur, beat: k === 0 });
@@ -54,7 +62,9 @@ const seq = new Sequencer(engine, {
 async function load() {
   scene = await (await fetch(SCENE + 'scene.json')).json();
   project = await (await fetch(SCENE + scene.projects[0])).json();
-  seq.load(project);
+  beat = new Beat(project, scene.id);
+  await beat.load();
+  seq.load(project, beat.sequences);
   edits = new Edits(engine, scene.id);
   const saved = localStorage.getItem('pond-character');
   const startChar = scene.characters.findIndex(c => c.id === (saved || project.character));
@@ -63,6 +73,9 @@ async function load() {
   buildSeqButtons();
   kits = await Promise.all(scene.characters.map(c => engine.loadKit(SCENE + c.kit)));
   await Promise.all(kits.map((k, i) => edits.attach(k, scene.characters[i].id)));
+  for (let b = BANK_MIN; b <= BANK_MAX; b++) if (b) bankKits[b] = emptyBank(b);
+  await Promise.all(Object.entries(bankKits).map(([b, k]) => edits.attach(k, `bank${b}`)));
+  buildBankDots();
   croak = await engine.loadBuffer(SCENE + scene.sfx.croak).catch(() => null);
   setTempo(+localStorage.getItem(tempoKey()) || project.bpm, false);
   setSwing(+localStorage.getItem(swingKey()) || (project.swing ?? 0.5), false);
@@ -86,7 +99,7 @@ function begin() {
 
 // ------------------------------------------------------------------ transport, sequences, mode, character
 function setPlaying(on) {
-  if (on) { engine.resume(); seq.start(); } else seq.stop();
+  if (on) { engine.resume(); seq.start(); } else { seq.stop(); setRecording(false); }
   pond.setPlaying(on);
   $('#playBtn').innerHTML = on ? ICONS.stop : ICONS.play;
   $('#playBtn').classList.toggle('on', on);
@@ -109,7 +122,9 @@ function renderSeqButtons() {
   document.querySelectorAll('.seq').forEach(b => {
     b.classList.toggle('cur', b.dataset.seq === seq.current);
     b.classList.toggle('pend', b.dataset.seq === seq.pending);
+    b.classList.toggle('mine', !!beat?.mine.has(b.dataset.seq));
   });
+  renderRecTools();
   pond.seq = { current: seq.current, pending: seq.pending };
 }
 
@@ -127,7 +142,7 @@ function buildCharacterButtons() {
 function setCharacter(i) {
   charIndex = (i + scene.characters.length) % scene.characters.length;
   const c = scene.characters[charIndex];
-  if (kits[charIndex]) { pond.setPads(kits[charIndex]); refreshOwn(); }
+  if (kits[charIndex] && !bank) { pond.setPads(kit()); refreshOwn(); }
   pond.setLook(c.look);
   localStorage.setItem('pond-character', c.id);
   document.querySelectorAll('.char').forEach(b => b.classList.toggle('cur', +b.dataset.i === charIndex));
@@ -179,6 +194,50 @@ function setSelected(i) {
   refreshPanel();
 }
 
+// ------------------------------------------------------------------ pad banks
+function emptyBank(b) {
+  // The bank's colour, a little lighter row by row up the grid.
+  const pads = [...Array(16)].map((_, i) => ({ pad: i + 1, colour: tint(BANK_COLOURS[b], Math.floor(i / 4) * 0.08 - 0.08 + (i % 4) * 0.02), volume: 1, role: '' }));
+  return { name: `bank ${b}`, gain: 1, byPad: pads };
+}
+/** Lighten (k > 0) or darken (k < 0) a hex colour. */
+function tint(hex, k) {
+  const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255];
+  return '#' + c.map(v => Math.round(k > 0 ? v + (255 - v) * k : v * (1 + k)).toString(16).padStart(2, '0')).join('');
+}
+function setBank(b) {
+  b = Math.max(BANK_MIN, Math.min(BANK_MAX, b));
+  if (b === bank || !ready) return;
+  bank = b;
+  pond.bank = b;
+  pond.setPads(kit());
+  pond.bumpScene();
+  refreshOwn();
+  setSelected(sel);
+  renderBankDots();
+}
+function buildBankDots() {
+  const el = $('#banks');
+  el.innerHTML = '';
+  for (let b = BANK_MAX; b >= BANK_MIN; b--) {
+    const d = document.createElement('button');
+    d.className = 'bank' + (b ? '' : ' home');
+    d.dataset.b = b;
+    d.setAttribute('aria-label', b ? `Bank ${b > 0 ? '+' : ''}${b}` : 'Home bank');
+    d.style.setProperty('--c', BANK_COLOURS[b]);
+    d.addEventListener('click', () => { pond.touch(); setBank(b); });
+    el.append(d);
+  }
+  renderBankDots();
+}
+function renderBankDots() {
+  document.querySelectorAll('#banks .bank').forEach(d => {
+    const b = +d.dataset.b;
+    d.classList.toggle('cur', b === bank);
+    d.classList.toggle('has', !!b && [...Array(16).keys()].some(i => edits.ownSound(bankKits[b], i)));
+  });
+}
+
 function knobStates() {
   const p = kit().byPad[sel], b = p.base, d = p.buffer?.duration || 1;
   const st = {
@@ -206,6 +265,8 @@ function refreshPanel() {
 
 function refreshOwn() {
   pond.own = new Set([...Array(16).keys()].filter(i => edits.ownSound(kit(), i)));
+  pond.empty = new Set([...Array(16).keys()].filter(i => !kit().byPad[i]?.buffer));
+  renderBankDots();
 }
 
 function turnKnob(k, d) {
@@ -243,18 +304,66 @@ function audition(force) {
   if (force || wait <= 0) go(); else auditionTimer = setTimeout(go, wait);
 }
 
+// ------------------------------------------------------------------ recording into the sequence
+// Press record: the beat plays (if it wasn't) and what she plays is added to the sequence playing,
+// pulled most of the way onto the swung grid. Each record pass is one undo step. The editing tools
+// (clear, undo, original) only show while recording, so the play screen stays simple.
+const QUANTISE = 0.75;     // 1 = hard on the grid, 0 = exactly as played
+const INPUT_LAG = 0.015;   // seconds from her hit to the event reaching us (pad, keyboard or mouse)
+let recording = false, recSnapped = new Set(), clearHeld = null;
+
+function setRecording(on) {
+  if (on === recording) return;
+  recording = on;
+  recSnapped = new Set();
+  if (on && !seq.playing) setPlaying(true);
+  $('#recBtn').classList.toggle('on', on);
+  renderRecTools();
+}
+function recordHit(i, vel) {
+  const loc = seq.locate(engine.now - engine.latency - INPUT_LAG, QUANTISE);
+  if (!loc) return;
+  if (!recSnapped.has(loc.id)) { beat.snapshot(loc.id); recSnapped.add(loc.id); }
+  const hit = beat.add(loc.id, loc.i, i, vel, loc.nudge, bank);
+  if (loc.ahead && loc.nudge >= 0) hit.skip = true;    // that step is about to play: she just heard it live
+  renderSeqButtons();
+}
+function renderRecTools() {
+  const t = $('#recTools');
+  if (!t || !beat) return;
+  t.classList.toggle('show', recording);
+  t.querySelector('.undo').disabled = !beat.canUndo(seq.current);
+  t.querySelector('.orig').disabled = !beat.mine.has(seq.current);
+}
+$('#recBtn').innerHTML = ICONS.rec;
+$('#recBtn').addEventListener('click', () => { pond.touch(); setRecording(!recording); });
+$('#recTools').innerHTML = `<button class="clear" aria-label="Clear">${ICONS.bin}</button>
+  <button class="undo" aria-label="Undo">${ICONS.undo}</button><button class="orig" aria-label="Original beat">${ICONS.star}</button>`;
+// Clear: tap empties the sequence; hold it and hit pads to clear just those pads.
+$('#recTools .clear').addEventListener('pointerdown', () => { clearHeld = { used: false }; });
+addEventListener('pointerup', () => {
+  if (!clearHeld) return;
+  const h = clearHeld; clearHeld = null;
+  if (!h.used && ready) { beat.clear(seq.current); renderSeqButtons(); }
+});
+$('#recTools .undo').addEventListener('click', () => { recSnapped.delete(seq.current); if (beat.undoLast(seq.current)) renderSeqButtons(); });
+$('#recTools .orig').addEventListener('click', () => { recSnapped.delete(seq.current); if (beat.original(seq.current)) renderSeqButtons(); });
+
 // ------------------------------------------------------------------ pads (sound first, then pictures)
-function pressPad(i, vel = 1) {
+function pressPad(i, vel = 1, padBank = bank) {
   if (!ready) return;
+  if (padBank !== bank) setBank(padBank);     // the SK12 changed bank: follow it
   if (sampling) { if (sampling.pad < 0) takeOn(i); return; }
   if (mode === 'mute') {
-    seq.toggleMute(i + 1);
+    seq.toggleMute(muteKey(bank, i));
     pond.touch();
     pond.ripple(i, 0.4);
     return;
   }
   if (mode === 'seq' && i < 4) { selectSequence('ABCD'[i]); return; }
+  if (clearHeld) { clearHeld.used = true; beat.clear(seq.current, i, bank); pond.ripple(i, 0.5); renderSeqButtons(); return; }
   const v = engine.play(kit(), i, 0, vel);
+  if (recording) recordHit(i, vel);
   liveQueue.push(i);
   if (i !== sel) setSelected(i);
   panel.playhead(v);
@@ -286,6 +395,7 @@ async function armSampling(via) {
 }
 function takeOn(i) {
   sampling.pad = i;
+  sampling.kit = kit();
   pond.sampling.pad = i;
   setSelected(i);
   mic.take();
@@ -306,11 +416,11 @@ async function endSampling() {
   if (!data || s.pad < 0) return;
   const buffer = engine.ctx.createBuffer(1, data.length, engine.ctx.sampleRate);
   buffer.copyToChannel(data, 0);
-  const auto = autoSettings(buffer, kit().gain);
+  const auto = autoSettings(buffer, s.kit.gain);
   if (!auto) { pond.ripple(s.pad, 0.3); return; }   // nothing heard: keep the old sound
-  await edits.setSample(kit(), s.pad, encodeWav(buffer, 24), { kind: 'mic', name: 'mic.wav' }, buffer, auto);
+  await edits.setSample(s.kit, s.pad, encodeWav(buffer, 24), { kind: 'mic', name: 'mic.wav' }, buffer, auto);
   afterEdit(false);
-  const v = engine.play(kit(), s.pad, 0, 0.9);
+  const v = engine.play(s.kit, s.pad, 0, 0.9);
   panel.playhead(v);
   liveQueue.push(s.pad);
 }
@@ -363,6 +473,9 @@ addEventListener('keydown', e => {
   else if (k === 'arrowright') setCharacter(charIndex + 1);
   else if (k === 'arrowleft') setCharacter(charIndex - 1);
   else if (e.code >= 'Digit5' && e.code <= 'Digit8') selectSequence('ABCD'[+e.code.slice(5) - 5]);
+  else if (k === 'enter') { pond.touch(); setRecording(!recording); e.preventDefault(); }
+  else if (k === '=' || k === '+') setBank(bank + 1);
+  else if (k === '-') setBank(bank - 1);
   else if (k === 'm') setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]);
   else if (k === 'escape') { if (sampling) cancelSampling(); else setMode('play'); }
 });
@@ -373,7 +486,7 @@ addEventListener('blur', () => { if (sampling?.via === 'key') endSampling(); });
 // ------------------------------------------------------------------ SK12
 // Knobs 1-8 are CC 30-37. Their counters stop at 0 and 127, so Encoders keeps them centred
 // and turns them into clicks (docs/sk12-hardware.md).
-const KNOB_CC = 30, CC_PREV = 25, CC_NEXT = 26, CC_PLAY = 27, CC_SAMPLE = 29;
+const KNOB_CC = 30, CC_PREV = 25, CC_NEXT = 26, CC_PLAY = 27, CC_RECORD = 28, CC_SAMPLE = 29;
 let midi = null;
 const encoders = new Encoders((port, cc, v) => midi?.sendCC(port, cc, v), [...Array(8)].map((_, k) => KNOB_CC + k), { log: m => console.info(m) });
 let centred = new Set();
@@ -384,7 +497,7 @@ midi = connectSK12({
     encoders.centreAll(ports.filter(p => !centred.has(p)));
     centred = new Set(ports);
   },
-  onPad: (i, v) => { if (started()) pressPad(i, v / 127); },
+  onPad: (i, v, b) => { if (started()) pressPad(i, v / 127, b); },
   onCC: (cc, v, port) => {
     if (cc >= KNOB_CC && cc < KNOB_CC + 8) {
       const k = cc - KNOB_CC, d = encoders.delta(cc, v, port);
@@ -396,7 +509,7 @@ midi = connectSK12({
     if (v < 64) return;
     if (cc === CC_PREV || cc === CC_NEXT) { pond.touch(); pond.bumpScene(); setCharacter(charIndex + (cc === CC_NEXT ? 1 : -1)); }
     else if (cc === CC_PLAY) { pond.touch(); setPlaying(!seq.playing); }
-    // CC 28 is kept for recording into the sequence (step 5).
+    else if (cc === CC_RECORD) { pond.touch(); setRecording(!recording); }
   },
 });
 
@@ -409,7 +522,8 @@ function frame(ms) {
   const heard = engine.now - engine.latency;
   while (visualQueue.length && visualQueue[0].t <= heard) {
     const ev = visualQueue.shift();
-    if (ev.pads) pond.hit(ev.pads, false); else pond.beat(ev.beat);
+    if (ev.pads) { const here = ev.pads.filter((p, k) => ev.banks[k] === bank); if (here.length) pond.hit(here, false); }
+    else pond.beat(ev.beat);
   }
   if (!seq.playing) visualQueue.length = 0;
   else if (seq.pending !== pond.seq.pending || seq.current !== pond.seq.current) renderSeqButtons();
@@ -423,4 +537,4 @@ requestAnimationFrame(frame);
 load().catch(e => { console.error(e); $('#startBtn').classList.remove('loading'); });
 
 // Hook for the automated browser test only.
-if (location.hash === '#test') window.__t = { pond, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders };
+if (location.hash === '#test') window.__t = { pond, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, encoders, get beat() { return beat; }, get bank() { return bank; }, setBank, bankKits, pressPad, get recording() { return recording; } };

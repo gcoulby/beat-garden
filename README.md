@@ -45,6 +45,19 @@ Then open, in Chrome or Edge:
 | Character | top-right pictures | ← → | `<` `>` |
 | Sample: hold, hit a pad, make a noise, let go | mic button, then tap a pad, tap again to stop | hold Shift + pad key | hold transport CC 29 (a guess) + pad |
 | Replace a pad's sound | drop an audio file on a lily pad | – | – |
+| Record into the sequence (overdub) | red record button | Enter | transport CC 28 |
+| Pad bank | dots on the right | `-` / `=` | Shift+15 / Shift+16, then hit a pad (the screen follows) |
+
+### Pad banks
+
+The home bank (middle dot) holds the character's kit. The three banks above and three below start empty: ghost lily pads with a little mic. They're for her own sounds (sampled with the mic or dropped files) and are shared by all characters in the scene. Hits from any bank can be recorded into sequences and play back from there, whatever bank is on screen. A dot with a heart is a bank holding her sounds.
+
+### Recording
+
+- Record starts the beat if it isn't playing. What she plays is added to the sequence playing (A–D), on top of what's there. Each hit is pulled 75% of the way onto the swung 16th grid, so it stays tight but keeps some feel.
+- Clear, undo and "original beat" (star) only appear while recording. Tap clear to empty the sequence. Hold clear and hit pads (on the SK12 or keyboard) to clear just those pads. Undo steps back one record pass or clear at a time.
+- A sequence she has changed gets a pink dot and is saved as her copy (IndexedDB `pad-sampler-mine`, key `beat:<scene>/<project>`). The project file is never changed. The star puts the demo's version back, and that can be undone too.
+- No step editor, by design.
 
 ### Knobs (they always do the same thing)
 

@@ -872,7 +872,6 @@ const midi = connectSK12({
   onCC: (cc, v) => { if (v < 64) return; if (cc === 25) move(-1); else if (cc === 26) move(1); },
   onStatus: s => {
     const el = $('#midiState');
-    $('#padBase').value = localStorage.getItem('sk12-pad-base') || '52';
     if (!s.ok) { el.textContent = 'MIDI: ' + s.error; el.className = 'chip bad'; return; }
     const pad = s.inputs.filter(n => /SMC/i.test(n));
     el.textContent = pad.length ? 'SK12 connected' : 'SK12 not connected';
@@ -880,8 +879,6 @@ const midi = connectSK12({
     $('#midiPorts').textContent = s.inputs.length ? 'Inputs: ' + s.inputs.join(', ') : 'No MIDI inputs.';
   },
 });
-$('#padBase').value = String(midi.padBase);
-$('#padBase').addEventListener('change', e => midi.setPadBase(+e.target.value));
 $('#followHits').checked = localStorage.getItem('sk12-browser-follow') !== '0';
 $('#followHits').addEventListener('change', e => localStorage.setItem('sk12-browser-follow', e.target.checked ? '1' : '0'));
 
