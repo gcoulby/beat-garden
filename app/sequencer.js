@@ -24,7 +24,7 @@ export class Sequencer {
   constructor(engine, { getKit, onHits, onBar }) {
     this.engine = engine;
     this.getKit = getKit;
-    this.onHits = onHits;       // (pads[], time, velocities[]) for animation
+    this.onHits = onHits;       // (pads[], time, velocities[], voices[]) for animation
     this.onBar = onBar;         // (sequenceId, bar) at each bar start
     this.playing = false;
     this.muted = new Set();
@@ -91,13 +91,13 @@ export class Sequencer {
     const idx = (this.bar % seq.bars) * this.spb + step;
     const t = time + (step % 2 ? (this.swing - 0.5) * 2 * this.stepDur : 0);
     const kit = this.getKit();
-    const pads = [], vels = [];
+    const pads = [], vels = [], voices = [];
     for (const [pad, steps] of Object.entries(seq.tracks)) {
       const v = steps[idx];
       if (!v || this.muted.has(+pad)) continue;
-      this.engine.play(kit, +pad - 1, t, v);
+      voices.push(this.engine.play(kit, +pad - 1, t, v));
       pads.push(+pad - 1); vels.push(v);
     }
-    if (pads.length) this.onHits?.(pads, t, vels);
+    if (pads.length) this.onHits?.(pads, t, vels, voices);
   }
 }

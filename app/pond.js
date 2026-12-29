@@ -45,6 +45,9 @@ export class Pond {
     this.fly = null;
     this.nextIdle = 6;
     this.bump = 0;
+    this.sampling = null;        // { pad: -1 armed | i taking, level }
+    this.own = new Set();        // pads (0-based) holding her own sound
+    this.dropTarget = -1;
     const r = rand(7);
     this.jitter = [...Array(16)].map(() => ({ dx: (r() - 0.5) * 0.12, dy: (r() - 0.5) * 0.12, rot: r() * TAU, s: 0.92 + r() * 0.12 }));
     this.fireflies = [...Array(26)].map(() => ({ x: r(), y: r(), p: r() * TAU, sp: 0.2 + r() * 0.5 }));
@@ -315,6 +318,27 @@ export class Pond {
       }
       if (muted) this.drawMuteMark(p, now);
       if (seqMode && i < 4) this.drawSeqLetter(p, 'ABCD'[i], now);
+      if (this.own.has(i)) this.drawHeart(p.x - p.r * 0.5, p.y - p.r * 0.5, p.r * 0.17);
+      if (i === this.dropTarget) {
+        g.beginPath(); g.arc(p.x, p.y, p.r * (1.12 + 0.04 * Math.sin(now * 8)), 0, TAU);
+        g.strokeStyle = 'rgba(255,255,255,0.95)'; g.lineWidth = 5; g.stroke();
+      }
+      const smp = this.sampling;
+      if (smp) {
+        if (smp.pad === i) {
+          const R = p.r * (1.06 + Math.min(1, smp.level) * 0.35);
+          g.beginPath(); g.arc(p.x, p.y, R, 0, TAU);
+          g.fillStyle = 'rgba(255,70,90,0.18)'; g.fill();
+          g.strokeStyle = 'rgba(255,80,100,0.95)'; g.lineWidth = 5; g.stroke();
+          this.drawMic(p.x + p.r * 0.5, p.y - p.r * 0.55, p.r * 0.28, true);
+        } else if (smp.pad < 0) {
+          // Armed: every pad waits for a hit, with a glowing red ring and a little mic.
+          const k = 0.5 + 0.5 * Math.sin(now * 5 - i * 0.35);
+          g.beginPath(); g.arc(p.x, p.y, p.r * (1.04 + 0.03 * k), 0, TAU);
+          g.strokeStyle = `rgba(255,70,95,${0.65 + 0.35 * k})`; g.lineWidth = 4 + 2 * k; g.stroke();
+          this.drawMic(p.x + p.r * 0.5, p.y - p.r * 0.55, p.r * 0.22, true);
+        }
+      }
     });
 
     // Fireflies (night) and sparkles (day)
@@ -360,6 +384,26 @@ export class Pond {
     g.font = `bold ${s * 1.1}px ui-rounded, system-ui`; g.fillStyle = 'white'; g.textAlign = 'center'; g.textBaseline = 'middle';
     g.fillText('z', -s * 0.15, s * 0.1 + Math.sin(now * 3) * s * 0.06);
     g.font = `bold ${s * 0.7}px ui-rounded, system-ui`; g.fillText('z', s * 0.42, -s * 0.35 + Math.sin(now * 3 + 1) * s * 0.06);
+    g.restore();
+  }
+
+  drawHeart(x, y, s) {
+    const g = this.g;
+    g.save(); g.translate(x, y); g.scale(s / 10, s / 10);
+    g.beginPath(); g.moveTo(0, 9); g.bezierCurveTo(-14, 0, -8, -11, 0, -4); g.bezierCurveTo(8, -11, 14, 0, 0, 9);
+    g.fillStyle = '#ff5c8a'; g.strokeStyle = 'white'; g.lineWidth = 2.4; g.fill(); g.stroke();
+    g.restore();
+  }
+
+  drawMic(x, y, s, live) {
+    const g = this.g;
+    g.save(); g.translate(x, y);
+    g.fillStyle = live ? '#ff4d6a' : 'rgba(20,30,40,0.8)'; g.beginPath(); g.arc(0, 0, s, 0, TAU); g.fill();
+    g.fillStyle = 'white'; g.strokeStyle = 'white'; g.lineWidth = s * 0.12; g.lineCap = 'round';
+    const w = s * 0.32, hgt = s * 0.62;
+    g.beginPath(); g.roundRect(-w / 2, -hgt * 0.75, w, hgt, w / 2); g.fill();
+    g.beginPath(); g.arc(0, -hgt * 0.2, w * 0.95, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke();
+    g.beginPath(); g.moveTo(0, hgt * 0.42); g.lineTo(0, hgt * 0.62); g.stroke();
     g.restore();
   }
 

@@ -7,8 +7,10 @@ See [CLAUDE.md](CLAUDE.md) for what this is and the plan.
 Web MIDI and the microphone need localhost or https:
 
 ```
-python3 -m http.server 8000
+python3 tools/serve.py
 ```
+
+(Same as `python3 -m http.server 8000`, but it tells the browser not to cache. A plain reload then always picks up changes. With the plain server, use Cmd+Shift+R after an update.)
 
 Then open, in Chrome or Edge:
 
@@ -40,4 +42,28 @@ Then open, in Chrome or Edge:
 | Play / stop | orange button | Space | transport CC 27 (a guess, to be checked) |
 | Sequence A–D (changes at the end of the bar) | tadpoles | `5 6 7 8` | in seq mode, pads 1–4 |
 | Mode: play → mute → seq | round button | `M`, Esc for play | – |
-| Character | top-right pictures | ← → | knob 7 |
+| Character | top-right pictures | ← → | `<` `>` |
+| Sample: hold, hit a pad, make a noise, let go | mic button, then tap a pad, tap again to stop | hold Shift + pad key | hold transport CC 29 (a guess) + pad |
+| Replace a pad's sound | drop an audio file on a lily pad | – | – |
+
+### Knobs (they always do the same thing)
+
+The panel on the left matches the SK12: two knobs across, four high, knob 1 bottom left. The numbers are shown, the printed words on the SK12 are not used.
+
+| Knob | Does |
+|---|---|
+| 1 | tempo, 50–140 BPM, saved per project (the metronome swings in time) |
+| 2 | swing, 50–75%, saved per project |
+| 3 | pitch of the selected pad, ±12 semitones |
+| 4 | echo of the selected pad, timed to the beat |
+| 5 / 6 | start / end of the selected pad's sound (trim). The white lines on the waveform can be dragged too. |
+| 7 | volume of the selected pad, −24 to +6 dB |
+| 8 | filter of the selected pad: left darker (low-pass), right thinner (high-pass) |
+
+Yellow dials (1, 2) affect the whole beat. Pad-coloured dials affect the selected pad, which is the last one played. Character is on `<` `>` and the top-right pictures.
+
+- Mouse: drag a dial up or down (the cursor hides and keeps turning past the screen edge; Esc gets it back), or scroll. Double-click a dial to put that setting back.
+- When the beat is stopped, turning a pad knob plays the pad so she hears the change.
+- Undo (↶) steps back through that pad's changes. The star puts the original sound and settings back, and can itself be undone.
+- Her changes and sounds are stored in this browser's IndexedDB (`pad-sampler-mine`), apart from the kits. Kit files are never changed. Recordings keep the raw take; the silence trim and level are only settings.
+- Pads with her own sound show a heart.
