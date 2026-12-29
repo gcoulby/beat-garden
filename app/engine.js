@@ -34,21 +34,52 @@ export class Engine {
   /** Seconds between a scheduled time and when it is heard. */
   get latency() { return (this.ctx.outputLatency || 0) + (this.ctx.baseLatency || 0); }
 
-  async loadKit(url) {
+  /**
+   * `track` (optional) counts the audio files, { id, total, done, onChange }, for a loading bar. Its id
+   * groups the files in the fetch queue, so the scene she is waiting for can go first (see `urgent`).
+   */
+  async loadKit(url, track, getBytes = u => this.fetchBytes(u, track?.id)) {
     const kit = await (await fetch(url)).json();
     const base = url.slice(0, url.lastIndexOf('/') + 1);
-    return this.loadKitFrom(kit, async name => (await fetch(base + name)).arrayBuffer());
+    return this.loadKitFrom(kit, (name, retry) => getBytes(base + name, retry), track);
+  }
+
+  /**
+   * Audio files go through one queue, a few at a time, so hundreds of background requests never stall the
+   * scene she is waiting for: files of the `urgent` group jump the queue, the rest go in order.
+   */
+  fetchBytes(url, group) {
+    this._queue ??= []; this._running ??= 0;
+    return new Promise((resolve, reject) => { this._queue.push({ url, group, resolve, reject }); this._pump(); });
+  }
+  _pump() {
+    while (this._running < 8 && this._queue.length) {
+      let i = this.urgent != null ? this._queue.findIndex(q => q.group === this.urgent) : -1;
+      if (i < 0) i = 0;
+      const job = this._queue.splice(i, 1)[0];
+      this._running++;
+      fetch(job.url).then(r => { if (!r.ok) throw new Error(`${r.status} ${job.url}`); return r.arrayBuffer(); })
+        .then(job.resolve, job.reject)
+        .finally(() => { this._running--; this._pump(); });
+    }
   }
 
   /** A kit from its kit.json and a way to get each file's bytes (fetch, or a downloaded zip). */
-  async loadKitFrom(kit, getFile) {
+  async loadKitFrom(kit, getFile, track) {
     kit.gain = 10 ** ((kit.makeup_db || 0) / 20);
+    if (track) {
+      track.total += [kit.pads, ...Object.values(kit.sets || {}).map(s => s.pads)].flat().filter(p => p.file).length;
+      track.onChange?.();
+    }
     const decodePads = async pads => {
       const byPad = Array(16).fill(null);
       await Promise.all(pads.map(async p => {
         if (p.file) {
-          p.buffer = await this.ctx.decodeAudioData(await getFile(p.file));
+          // A file that will not decode (from a pack) gets one more try straight from the network.
+          p.buffer = await this.ctx.decodeAudioData(await getFile(p.file))
+            .catch(async e => { console.warn('decode', p.file, e); return this.ctx.decodeAudioData(await getFile(p.file, true)); });
           p.end = Math.min(p.end ?? p.buffer.duration, p.buffer.duration);
+          if (track) { track.done++; track.onChange?.(); }
         }
         byPad[p.pad - 1] = p;
       }));
@@ -63,8 +94,8 @@ export class Engine {
     return kit;
   }
 
-  async loadBuffer(url) {
-    return this.ctx.decodeAudioData(await (await fetch(url)).arrayBuffer());
+  async loadBuffer(url, getBytes) {
+    return this.ctx.decodeAudioData(getBytes ? await getBytes(url) : await (await fetch(url)).arrayBuffer());
   }
 
   /**

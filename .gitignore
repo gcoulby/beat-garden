@@ -25,3 +25,7 @@ reports/
 # If dependencies or a build step ever appear
 node_modules/
 dist/
+
+# Scene packs: built by the deploy workflow (tools/pack/build.py), not committed
+/scenes/*/pack-*.zip
+/scenes/packs.json

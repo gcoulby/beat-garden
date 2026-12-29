@@ -50,6 +50,7 @@ Then open, in Chrome or Edge:
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `tools/beats/`: writes the demo beats. `beatlib.py` holds the grooves, chord, bass, keys and lead parts; `compose.py` holds each beat's settings. `python3 tools/beats/compose.py [scene]` rewrites the four `projects/*.json` of the recipe-kit scenes (dino to snake). Frog, shop, den and koi keep their own beats.
+- `tools/pack/`: builds the hosted sound packs (see Loading below).
 - `tools/og/`: the social card and icons. With the server running on 8765, `node tools/og/render.mjs` screenshots the app and writes `assets/og.png`, `favicon-32.png`, `icon-192.png`, `icon-512.png` and `apple-touch-icon.png` from `assets/favicon.svg`.
 - `docs/sk12-hardware.md`: what our SK12 really sends.
 
@@ -278,6 +279,10 @@ The jar picture. A summer night with 16 flowers, one per pad. Press play: a bar 
 - **It adapts** like Mole band (more fireflies after three stars, fewer after one). Same timing window and speed gauge, and a speed change applies mid-round.
 
 Top left shows one picture at a time, between `<` and `>` buttons drawn like the SK12's, with its name and a Scene or Game tag underneath. `<` `>` (on screen, on the SK12 or the arrow keys) go through the 12 scenes, then the 3 games, then round again. A long press on the picture opens grown-up settings.
+
+Loading: the first visit shows a 4x4 pad grid that lights up, pad 1 first, as the first scene's sounds arrive, with a bar underneath. After that the other scenes load in the background, one at a time. Picking a scene that is not ready yet goes to its picture at once, with the same loading screen over it (see-through, with the scene's icon); the scene card stays usable on top, and going back cancels it.
+
+Sound packs: on the hosted site each scene's sounds come as one zip of FLAC files (`scenes/<id>/pack-<hash>.zip`, listed in `scenes/packs.json`), fetched once with a byte-accurate bar and kept in IndexedDB (`beat-garden-packs`), so later visits load the sounds without the network. A new hash fetches the pack again. FLAC is lossless: `tools/pack/build.py` decodes every file back and checks it matches the WAV sample for sample, and packs the WAV itself when it does not (macOS afconvert fails on a few very short files). 634 MB of WAV becomes 188 MB. The deploy workflow builds the packs and leaves the packed WAVs out of the site; they stay in the repo as the masters. Packs are not committed (`.gitignore`). Locally, without `scenes/packs.json`, the app fetches the WAVs one by one through a queue (8 at a time, the scene she is waiting for first); run `python3 tools/pack/build.py` to try the packs locally, and delete `scenes/packs.json` and `scenes/*/pack-*.zip` afterwards, or the app keeps using packs that go stale when kits change.
 
 ### Grown-up settings
 

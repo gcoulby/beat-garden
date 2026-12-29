@@ -25,6 +25,12 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+      # Each scene's sounds become one zip of FLAC files (lossless, ~3.5x smaller), fetched once and kept
+      # in IndexedDB by the app. The packed WAVs are left out of the site (they stay in the repo).
+      - name: Pack the scene sounds
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q flac
+          python3 tools/pack/build.py --strip
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

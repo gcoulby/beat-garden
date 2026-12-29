@@ -25,6 +25,8 @@ import { ICONS } from './icons.js';
 import { longPress, openSettings, addDownloadedSounds } from './settings.js';
 import { connectSK12, Encoders, BANK_MIN, BANK_MAX } from '../lib/sk12-midi.js';
 import { decodeAudio, encodeWav, AUDIO_EXT } from '../lib/audio-file.js';
+import { readZip } from '../lib/zip.js';
+import { kvStore } from '../lib/kv-store.js';
 
 const $ = s => document.querySelector(s);
 
@@ -88,19 +90,140 @@ const seq = new Sequencer(engine, {
 // ------------------------------------------------------------------ loading
 async function load() {
   const ids = (await (await fetch('scenes/index.json')).json()).scenes;
-  sceneInfo = await Promise.all(ids.map(async id => { const j = await (await fetch(`scenes/${id}/scene.json`)).json(); return { id, name: j.name, icon: j.icon }; }));
+  // Hosted: each scene's sounds come as one pack (FLAC in a zip, see tools/pack). Local dev has none: WAVs one by one.
+  packs = (await fetch('scenes/packs.json').then(r => r.ok ? r.json() : null).catch(() => null))?.packs || null;
+  sceneInfo = await Promise.all(ids.map(async id => { const j = await (await fetch(`scenes/${id}/scene.json`)).json(); return { id, name: j.name, icon: j.icon, look: j.look }; }));
   const want = localStorage.getItem('pad-scene');
   buildSceneButtons();
-  await activateScene(await loadScene(ids.includes(want) ? want : ids[0]));
+  const first = ids.includes(want) ? want : ids[0];
+  showLoader(first);
+  engine.urgent = first;
+  await activateScene(await loadScene(first));
+  engine.urgent = null;
   ready = true;
   document.body.classList.add('ready');
+  hideLoader();
   // Get the other scenes ready in the background, so changing scene is one quick press.
-  setTimeout(() => { for (const { id } of sceneInfo) loadScene(id).catch(e => console.warn('scene', id, e)); }, 2500);
+  // One scene at a time, so a scene she picks meanwhile only waits behind a few files (it jumps the queue).
+  setTimeout(async () => { for (const { id } of sceneInfo) await loadScene(id).catch(e => console.warn('scene', id, e)); }, 2500);
+}
+
+// Loading progress per scene, for the first-load picture and the scene card's bar: the pack's bytes when it
+// downloads (most of the wait), then the audio files decoded.
+const sceneProgress = new Map();
+const progressOf = id => {
+  const t = sceneProgress.get(id);
+  if (!t) return 0;
+  const dec = t.total ? t.done / t.total : 0;
+  return t.size ? 0.85 * Math.min(1, t.bytes / t.size) + 0.15 * dec : dec;
+};
+
+// Scene packs, kept in IndexedDB so the sounds load without the network next time. One entry per scene,
+// replaced when packs.json names a new hash.
+let packs = null;
+const packStore = kvStore('beat-garden-packs');
+async function loadPack(id, track) {
+  const info = packs[id];
+  let buf = await packStore.get(id).then(v => v?.hash === info.hash ? v.data : null).catch(() => null);
+  if (!buf) {
+    track.size = info.size; track.bytes = 0;
+    const res = await fetch(`scenes/${id}/${info.file}`);
+    if (!res.ok) throw new Error(`pack ${id}: ${res.status}`);
+    const reader = res.body.getReader(), parts = [];
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      parts.push(value); track.bytes += value.length; track.onChange();
+    }
+    buf = await new Blob(parts).arrayBuffer();
+    navigator.storage?.persist?.().catch(() => {});
+    packStore.set(id, { hash: info.hash, data: buf }).catch(e => console.warn('could not keep pack', id, e));
+  }
+  return readZip(buf);
+}
+let loaderScene = null;
+const sceneReady = new Set();   // scenes whose sounds are loaded and decoded
+function onSceneProgress(id) {
+  if (id === loaderScene) renderLoader();
+  if (id === switching) renderSwitchBar();
+}
+
+/**
+ * The loading screen: a 4x4 pad grid that lights up as the sounds arrive (pad 1 first, as on the hardware)
+ * and a bar. Pictures, no words. On the first load it covers everything; when she picks a scene that is not
+ * ready yet it shows over that scene's picture with its icon, and the scene card stays usable on top.
+ */
+const LOADER_COLOURS = ['#ff8a3d', '#ff6fa8', '#b18cff', '#7be38f', '#ff6fa8', '#ffc94d', '#7be38f', '#6fd8ec', '#6fd8ec', '#7be38f', '#ffc94d', '#b18cff', '#b18cff', '#6fd8ec', '#ff6fa8', '#ffc94d'];
+let loaderShown = 0, loaderHide = 0;
+function showLoader(id, over = false) {
+  loaderScene = id; loaderShown = 0;
+  clearTimeout(loaderHide);
+  const el = $('#loader');
+  if (!el) return;
+  const info = sceneInfo.find(x => x.id === id);
+  el.querySelector('.icon').innerHTML = over && info ? (ICONS[info.icon] || '') : '';
+  el.querySelector('.grid').innerHTML = LOADER_COLOURS.map((c, i) => `<span style="--c:${c};order:${(3 - (i >> 2)) * 4 + (i & 3)}"></span>`).join('');
+  el.classList.toggle('over', over);
+  el.classList.remove('done');
+  el.hidden = false;
+  renderLoader();
+}
+function renderLoader() {
+  const el = $('#loader');
+  if (!el || !loaderScene) return;
+  loaderShown = Math.max(loaderShown, progressOf(loaderScene));   // never runs backwards as kits announce their files
+  el.style.setProperty('--f', loaderShown.toFixed(3));
+  const lit = Math.floor(loaderShown * 16 + 0.0001);
+  [...el.querySelectorAll('.grid span')].forEach((s, i) => s.classList.toggle('on', i < lit));
+}
+function hideLoader() {
+  loaderScene = null;
+  const el = $('#loader');
+  if (!el || el.hidden) return;
+  el.style.setProperty('--f', '1');
+  el.querySelectorAll('.grid span').forEach(s => s.classList.add('on'));
+  el.classList.add('done');
+  loaderHide = setTimeout(() => { el.hidden = true; }, 500);
+}
+/** Show a scene's picture at once, before its sounds are ready (activateScene makes it the real one). */
+function previewScene(id) {
+  const info = sceneInfo.find(x => x.id === id);
+  if (!info || !VIEWS[id]) return;
+  const old = view;
+  view = new VIEWS[id]($('#pond'), {});
+  view.takeOver(old); old.destroy();
+  view.muted = seq.muted;
+  if (info.look) view.setLook(info.look);
+}
+/** Give up on a scene still loading (it keeps loading in the background) and show the current one again. */
+function cancelSwitch() {
+  if (!switching) return;
+  switching = null; engine.urgent = null;
+  hideLoader();
+  if (view.constructor !== VIEWS[scene.id]) {
+    previewScene(scene.id);
+    view.bank = bank;
+    view.setPads(kit());
+    view.setAccent?.(scene.characters[charIndex].colour);
+  }
+  renderSceneButtons();
+}
+function renderSwitchBar() {
+  const card = $('#scenes');
+  if (card) card.style.setProperty('--load', switching ? progressOf(switching).toFixed(3) : '0');
 }
 
 /** Everything a scene needs, loaded and decoded once: its sounds (kits + beats), her edits, her banks. */
 function loadScene(id) {
   if (!sceneCache.has(id)) sceneCache.set(id, (async () => {
+    const track = { id, total: 0, done: 0, size: 0, bytes: 0, onChange: () => onSceneProgress(id) };
+    sceneProgress.set(id, track);
+    // With a pack, files come out of it by their path in the scene folder; anything missing is fetched.
+    const pack = packs?.[id] ? loadPack(id, track).catch(e => { console.warn('pack', id, e); return null; }) : null;
+    const getBytes = pack ? async (url, retry) => {
+      const f = !retry && (await pack)?.get(url.slice(`scenes/${id}/`.length));
+      return f ? f.slice().buffer : engine.fetchBytes(url, id);
+    } : undefined;
     const dir = `scenes/${id}/`;
     const sc = await (await fetch(dir + 'scene.json')).json();
     await addDownloadedSounds(sc, engine);
@@ -110,7 +233,7 @@ function loadScene(id) {
     const loaded = new Map();
     const ks = await Promise.all(sc.characters.map(async c => {
       if (c.kitData) return c.kitData();
-      if (!loaded.has(c.kit)) loaded.set(c.kit, engine.loadKit(dir + c.kit));
+      if (!loaded.has(c.kit)) loaded.set(c.kit, engine.loadKit(dir + c.kit, track, getBytes));
       return cloneKit(await loaded.get(c.kit));
     }));
     await Promise.all(ks.map((k, i) => ed.attach(k, sc.characters[i].id)));
@@ -119,7 +242,8 @@ function loadScene(id) {
     for (let b = BANK_MIN; b <= BANK_MAX; b++) if (b) banks[b] = emptyBank(b);
     await Promise.all(Object.entries(banks).map(([b, k]) => ed.attach(k, `bank${b}`)));
     const sfx = Object.values(sc.sfx || {})[0];
-    return { scene: sc, projects: projs, edits: ed, kits: ks, bankKits: banks, sfx: sfx ? await engine.loadBuffer(dir + sfx).catch(() => null) : null };
+    sceneReady.add(id);
+    return { scene: sc, projects: projs, edits: ed, kits: ks, bankKits: banks, sfx: sfx ? await engine.loadBuffer(dir + sfx, getBytes).catch(() => null) : null };
   })().catch(e => { sceneCache.delete(id); throw e; }));
   return sceneCache.get(id);
 }
@@ -152,15 +276,25 @@ async function activateScene(e) {
 }
 
 async function switchScene(id) {
-  if (!ready || id === scene.id || switching === id) return;
+  if (!ready || switching === id) return;
+  if (id === scene.id) return cancelSwitch();   // back to the scene she is in: nothing to load
   switching = id;
+  engine.urgent = id;
   renderSceneButtons();
+  // Not loaded yet: go to its picture now, with the loading screen over it, so the press is answered at once.
+  if (!sceneReady.has(id)) { previewScene(id); showLoader(id, true); }
+  else hideLoader();
   try {
     const e = await loadScene(id);
     if (switching !== id) return;          // she picked another meanwhile
     await activateScene(e);
-  } catch (err) { console.warn('could not open scene', id, err); }
-  finally { if (switching === id) switching = null; renderSceneButtons(); }
+  } catch (err) {
+    console.warn('could not open scene', id, err);
+    if (switching === id) cancelSwitch();   // back to where she was
+  } finally {
+    if (switching === id) { switching = null; engine.urgent = null; hideLoader(); }
+    renderSceneButtons();
+  }
 }
 
 /** A copy of a loaded kit with its own pad list, sharing the decoded audio. */
@@ -281,6 +415,8 @@ function renderSceneButtons() {
     b.classList.toggle('cur', b.dataset.id === scene?.id && !gaming);
     b.classList.toggle('loading', b.dataset.id === switching);
   });
+  $('#scenes')?.classList.toggle('switching', !!switching);
+  renderSwitchBar();
   document.querySelectorAll('#scenes .game').forEach(b => b.classList.toggle('cur', gaming && b.dataset.game === gameId));
   // Under the picture: its name, and whether it is a scene or a game.
   const gm = gaming && GAMES.find(x => x.id === gameId), sc = sceneInfo.find(x => x.id === (switching || scene?.id));
@@ -695,6 +831,7 @@ function openGame(id = 'moles') {
   const gm = GAMES.find(x => x.id === id);
   if (!gm) return;
   if (gaming) game.close();
+  cancelSwitch();
   game = gm.game; gameId = id;
   view.touch();
   if (sampling) cancelSampling();
