@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<!-- favicon.svg at one size, for tools/og/render.mjs: icon.html?px=192&bg=%231f3d3a -->
+<html><head><meta charset="utf-8"><style>html, body { margin: 0; }</style></head>
+<body><img id="i" src="../../assets/favicon.svg" alt="">
+<script>
+  const q = new URLSearchParams(location.search), px = +q.get('px') || 64, bg = q.get('bg'), pad = bg ? Math.round(px * 0.1) : 0;
+  document.body.style.background = bg || 'transparent';
+  Object.assign(document.getElementById('i').style, { display: 'block', width: px - pad * 2 + 'px', height: px - pad * 2 + 'px', margin: pad + 'px' });
+</script></body></html>

@@ -1,6 +1,28 @@
-# Pad sampler
+# Beat Garden
 
-See [CLAUDE.md](CLAUDE.md) for what this is and the plan.
+**Tap the pads, play a beat.** A free browser beat maker and pad sampler for kids (and anyone else), with twelve animated worlds of proper sounds.
+
+**Play it: <https://gcoulby.github.io/beat-garden/>**
+
+![Beat Garden: the frog pond scene, a 4x4 grid of lily pads with frogs](assets/og.png)
+
+I made it for my 8-year-old, who wanted to make real hip hop and lo-fi beats but found grown-up apps slow to get into. It opens on a finished beat that plays with one press. Every pad makes a good sound by itself, and there are no menus or file names on the play screen.
+
+- **12 scenes**, each an animated picture you play: frog pond, record shop, fox den, koi pond, dino valley, night garden, underwater band, space station, night bakery, rooftops, polar lights and snake jungle. The animals react to every hit, live or in a sequence.
+- **Proper sounds**: recorded CC0 drum kits, electric piano, bass, chords and melody phrases, all in one key per sound so anything you press fits. Each scene has four sounds to switch between, plus a keys mode that plays one instrument across all 16 pads in a scale.
+- **Demo beats**: every sound comes with a finished beat in four variations (A to D). Tap along, mute parts, switch sequence and swap sounds; the original is always one press away.
+- **Record and sample**: record into the sequence with light quantise and swing, or sample from the mic onto a pad.
+- **Three music games**: Mole band (whack the beat), Echo frogs (copy the tune) and Firefly catch (play the melody to build the song).
+- **Works with what you have**: mouse, keyboard or a MIDI pad controller over USB or Bluetooth. Made for the M-VAVE SK12 / SMC-PAD (16 pads, 8 knobs); other pad controllers that send notes 36 to 51 also work.
+- **Private**: no accounts, no analytics, nothing uploaded. Her beats and recordings stay in the browser, with a backup file to export.
+
+Best in Chrome or Edge on a laptop. Web MIDI is needed for a pad controller.
+
+Built with plain JavaScript, Web Audio, Web MIDI, IndexedDB and canvas. No framework, no build step. See [CLAUDE.md](CLAUDE.md) for the design rules and the plan.
+
+## Credits
+
+All sounds are CC0 (public domain) recordings or made by us. Each kit's `CREDITS.md` (in `scenes/<scene>/characters/<sound>/`) lists every source file and how its licence was checked. Main sources: [Freesound](https://freesound.org) (CC0 only), [VCSL](https://github.com/sgossner/VCSL) and smpldsnds. All art, animation and beats are original.
 
 ## Run
 
@@ -14,7 +36,7 @@ python3 tools/serve.py
 
 Then open, in Chrome or Edge:
 
-- Her app (frog pond): <http://localhost:8000/>
+- Her app (Beat Garden): <http://localhost:8000/>
 - MIDI monitor: <http://localhost:8000/tools/midi-monitor/>
 - Sound browser: <http://localhost:8000/tools/sound-browser/>
 
@@ -27,6 +49,8 @@ Then open, in Chrome or Edge:
 - `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js`, `app/sea.js`, `app/space.js`, `app/bakery.js`, `app/roof.js`, `app/polar.js` and `app/snake.js` draw each scene. `app/moles.js`, `app/echo.js` and `app/fireflies.js` are the games.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
+- `tools/beats/`: writes the demo beats. `beatlib.py` holds the grooves, chord, bass, keys and lead parts; `compose.py` holds each beat's settings. `python3 tools/beats/compose.py [scene]` rewrites the four `projects/*.json` of the recipe-kit scenes (dino to snake). Frog, shop, den and koi keep their own beats.
+- `tools/og/`: the social card and icons. With the server running on 8765, `node tools/og/render.mjs` screenshots the app and writes `assets/og.png`, `favicon-32.png`, `icon-192.png`, `icon-512.png` and `apple-touch-icon.png` from `assets/favicon.svg`.
 - `docs/sk12-hardware.md`: what our SK12 really sends.
 
 ## Sound browser notes
@@ -201,7 +225,7 @@ A block of four buildings has 16 lit windows, each in its pad's colour, with a c
 
 The muted trumpet is from sgossner's (the VCSL author's) CC0 pack on Freesound.
 
-The recipes for these scenes (and the two below) share `tools/kit-builder/recipe-kit.mjs`, which holds the common sources, pad layout and chords, moved to each scene's key. The beats are the koi pond's, transposed, until the final pass on all the beats.
+The recipes for these scenes (and the two below) share `tools/kit-builder/recipe-kit.mjs`, which holds the common sources, pad layout and chords, moved to each scene's key. Each scene has its own four beats, written by `tools/beats/compose.py`.
 
 ### Polar lights
 
@@ -313,3 +337,7 @@ Dials 1 and 2 choose what plays. The pad-coloured dials affect the selected pad,
 - Undo (↶) steps back through that pad's changes. The star puts the original sound and settings back, and can itself be undone.
 - Her changes and sounds are stored in this browser's IndexedDB (`pad-sampler-mine`), apart from the kits. Kit files are never changed. Recordings keep the raw take; the silence trim and level are only settings.
 - Pads with her own sound show a heart.
+
+## Hosting (GitHub Pages)
+
+No build step. In the repo's Settings, open Pages, choose "Deploy from a branch", then `main` and `/ (root)`. The app is then at <https://gcoulby.github.io/beat-garden/> (after renaming the repo from `smc-sample` to `beat-garden`; GitHub redirects the old repo URL, but not the old Pages URL). `.nojekyll` stops Jekyll from skipping any files. Pages serves https, so MIDI and the microphone work. The social card, icons, search metadata (description, keywords, canonical link, schema.org `WebApplication`) are set in `index.html`, with `manifest.webmanifest`, `robots.txt` and `sitemap.xml` alongside. After the first deploy, you can add the site to Google Search Console and submit the sitemap. Suggested repo topics: `beat-maker`, `sampler`, `web-audio`, `web-midi`, `music-education`, `kids`, `lo-fi`, `hip-hop`, `midi-controller`. Free Pages needs a public repo. The app loads each scene from the site, so for now it needs a connection on first visit (there is no service worker yet).

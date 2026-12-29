@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Beat Garden: the 4x4 pad grid (pad 1 bottom left), with a leaf sprouting from the top corner -->
+  <rect x="1" y="7" width="56" height="56" rx="14" fill="#1f3d3a"/>
+  <g transform="translate(5.5 11.5)">
+    <rect x="0"    y="0"    width="10.5" height="10.5" rx="3.5" fill="#b39dff"/>
+    <rect x="12.5" y="0"    width="10.5" height="10.5" rx="3.5" fill="#7bdff2"/>
+    <rect x="25"   y="0"    width="10.5" height="10.5" rx="3.5" fill="#ff8fab"/>
+    <rect x="37.5" y="0"    width="10.5" height="10.5" rx="3.5" fill="#ffd166"/>
+    <rect x="0"    y="12.5" width="10.5" height="10.5" rx="3.5" fill="#7bdff2"/>
+    <rect x="12.5" y="12.5" width="10.5" height="10.5" rx="3.5" fill="#80ed99"/>
+    <rect x="25"   y="12.5" width="10.5" height="10.5" rx="3.5" fill="#ffd166"/>
+    <rect x="37.5" y="12.5" width="10.5" height="10.5" rx="3.5" fill="#b39dff"/>
+    <rect x="0"    y="25"   width="10.5" height="10.5" rx="3.5" fill="#ff8fab"/>
+    <rect x="12.5" y="25"   width="10.5" height="10.5" rx="3.5" fill="#ffd166"/>
+    <rect x="25"   y="25"   width="10.5" height="10.5" rx="3.5" fill="#80ed99"/>
+    <rect x="37.5" y="25"   width="10.5" height="10.5" rx="3.5" fill="#7bdff2"/>
+    <rect x="0"    y="37.5" width="10.5" height="10.5" rx="3.5" fill="#ff9f43"/>
+    <rect x="12.5" y="37.5" width="10.5" height="10.5" rx="3.5" fill="#ff8fab"/>
+    <rect x="25"   y="37.5" width="10.5" height="10.5" rx="3.5" fill="#b39dff"/>
+    <rect x="37.5" y="37.5" width="10.5" height="10.5" rx="3.5" fill="#80ed99"/>
+  </g>
+  <!-- the sprout -->
+  <path d="M48 11 C49 7 52 4 56 2.5" stroke="#4f9d4a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M55 3 C62 0.5 64.5 8 58.5 11 C54.5 13 51.5 8.5 55 3 Z" fill="#8be07a"/>
+  <path d="M50 7.5 C43.5 2.5 39 7.5 42.5 10.5 C45.5 13 49 11 50 7.5 Z" fill="#5cb85c"/>
+</svg>

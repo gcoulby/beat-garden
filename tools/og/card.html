@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Beat Garden social card</title>
+<!-- Rendered to assets/og.png (1200x630) by tools/og/render.mjs. shot.png is a fresh screenshot of the app. -->
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: system-ui, -apple-system, sans-serif; color: #fff;
+    background: radial-gradient(900px 500px at 85% 20%, #3b3f7a 0%, transparent 60%), linear-gradient(160deg, #14204a 0%, #1f3d3a 70%, #2b5a3e 100%); position: relative; }
+  .stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: #fff; opacity: .5; }
+  .text { position: absolute; left: 64px; top: 70px; width: 470px; }
+  .logo { display: flex; align-items: center; gap: 20px; }
+  .logo img { width: 104px; height: 104px; }
+  h1 { margin: 0; font-size: 76px; line-height: .95; font-weight: 900; letter-spacing: -1.5px; }
+  p { margin: 30px 0 0; font-size: 30px; line-height: 1.3; font-weight: 600; color: #dff5e8; }
+  .shot { position: absolute; right: -40px; top: 64px; width: 640px; border-radius: 22px; overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,.45), 0 0 0 4px rgba(255,255,255,.15); transform: rotate(-3deg); }
+  .shot img { display: block; width: 100%; }
+  .scenes { position: absolute; left: 64px; bottom: 56px; display: flex; gap: 10px; flex-wrap: wrap; width: 520px; }
+  .scenes span { width: 54px; height: 54px; padding: 6px; border-radius: 16px; background: rgba(255,255,255,.88); box-sizing: border-box; box-shadow: 0 4px 10px rgba(0,0,0,.25); }
+  .scenes svg { width: 100%; height: 100%; display: block; }
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="text">
+  <div class="logo"><img src="../../assets/favicon.svg" alt=""><h1>Beat<br>Garden</h1></div>
+  <p>Tap the pads, play a beat. Twelve animated worlds of proper sounds.</p>
+</div>
+<div class="shot"><img src="shot.png" alt=""></div>
+<div class="scenes"></div>
+<script type="module">
+  import { ICONS } from '../../app/icons.js';
+  const ids = ['frog', 'cat', 'fox', 'koi', 'dino', 'garden', 'sea', 'space', 'bakery', 'roof', 'polar', 'snake'];
+  document.querySelector('.scenes').innerHTML = ids.filter(k => ICONS[k]).map(k => `<span>${ICONS[k]}</span>`).join('');
+  let s = '';
+  for (let k = 0; k < 40; k++) s += `<i style="left:${(k * 137) % 1200}px; top:${(k * 89) % 260}px; opacity:${0.2 + (k % 5) * 0.12}"></i>`;
+  document.querySelector('.stars').innerHTML = s;
+  document.body.dataset.ready = '1';
+</script>
+</body>
+</html>
