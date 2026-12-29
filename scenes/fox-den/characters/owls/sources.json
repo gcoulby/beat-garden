@@ -1,0 +1,1344 @@
+[
+  {
+    "pad": 1,
+    "file": "01-kick.wav",
+    "name": "Kick",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_kick_snoff_vl4_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 2,
+    "file": "02-snare.wav",
+    "name": "Snare",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_snare_center_vl30.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 3,
+    "file": "03-hat.wav",
+    "name": "Hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_closed_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 4,
+    "file": "04-open-hat.wav",
+    "name": "Open hat",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "lofi_hh_open_vl3_rr1.flac",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/virtuosity_drums",
+        "url": "https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 5,
+    "file": "05-owl.wav",
+    "name": "Owl",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 1.400 s for 0.55 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 6,
+    "file": "06-twig.wav",
+    "name": "Twig",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.044 s for 0.38 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "twig snap classic.wav",
+        "author": "martian",
+        "source": "freesound",
+        "freesound_id": 251464,
+        "url": "https://freesound.org/people/martian/sounds/251464/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 7,
+    "file": "07-leaves.wav",
+    "name": "Leaves",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 0.000 s for 0.45 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "LeavesRustlingFast07",
+        "author": "falcospizaetus",
+        "source": "freesound",
+        "freesound_id": 489941,
+        "url": "https://freesound.org/people/falcospizaetus/sounds/489941/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 8,
+    "file": "08-night-wood.wav",
+    "name": "Night wood",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "cut from 9.600 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Forest At Night Ambience",
+        "author": "fribergmusic2024",
+        "source": "freesound",
+        "freesound_id": 719558,
+        "url": "https://freesound.org/people/fribergmusic2024/sounds/719558/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "pad": 9,
+    "file": "09-em9.wav",
+    "name": "Em9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from EWHarp_Normal_E2_v3_RR1.wav (-0.1 st); G3 from EWHarp_Normal_G#2_v3_RR1.wav (-1.1 st); B3 from EWHarp_Normal_A#2_v3_RR1.wav (+0.93 st); D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_E2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E2_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_G#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_A#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_D3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_F#3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 10,
+    "file": "10-cmaj9.wav",
+    "name": "Cmaj9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C3 from EWHarp_Normal_C2_v3_RR1.wav (-0.06 st); G3 from EWHarp_Normal_G#2_v3_RR1.wav (-1.1 st); B3 from EWHarp_Normal_A#2_v3_RR1.wav (+0.93 st); D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_C2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C2_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_G#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_A#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_D3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_E3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 11,
+    "file": "11-am9.wav",
+    "name": "Am9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from EWHarp_Normal_G#2_v3_RR1.wav (+0.9 st); C4 from EWHarp_Normal_C3_v3_RR1.wav (+0.01 st); E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); G4 from EWHarp_Normal_G#3_v3_RR1.wav (-1.1 st); B4 from EWHarp_Normal_A#3_v3_RR1.wav (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_G#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_C3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_E3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_G#3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%233_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_A#3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 12,
+    "file": "12-d6-9.wav",
+    "name": "D6/9",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from EWHarp_Normal_D2_v3_RR1.wav; F#3 from EWHarp_Normal_F#2_v3_RR1.wav (-0.08 st); A3 from EWHarp_Normal_G#2_v3_RR1.wav (+0.9 st); B3 from EWHarp_Normal_C3_v3_RR1.wav (-0.99 st); E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_D2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D2_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_F#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_G#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_C3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      },
+      {
+        "title": "EWHarp_Normal_E3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 13,
+    "file": "13-bass-e.wav",
+    "name": "Bass E",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 14,
+    "file": "14-bass-c.wav",
+    "name": "Bass C",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "C2 from pizz_bb1_fa.wav (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "pizz_bb1_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "pad": 15,
+    "name": "Call",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "pad": 16,
+    "name": "Answer",
+    "made_by": "kit-builder",
+    "processing": "phrase played live from the \"lead\" keys set",
+    "sources": []
+  },
+  {
+    "set": "keys",
+    "pad": 1,
+    "file": "keys/keys-01-g2.wav",
+    "name": "G2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G2 from EWHarp_Normal_F#1_v3_RR1.wav (+0.85 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_F#1_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%231_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 2,
+    "file": "keys/keys-02-a2.wav",
+    "name": "A2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from EWHarp_Normal_G#1_v3_RR1.wav (+0.84 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_G#1_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%231_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 3,
+    "file": "keys/keys-03-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from EWHarp_Normal_A#1_v3_RR1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_A#1_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%231_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 4,
+    "file": "keys/keys-04-d3.wav",
+    "name": "D3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from EWHarp_Normal_D2_v3_RR1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_D2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D2_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 5,
+    "file": "keys/keys-05-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from EWHarp_Normal_E2_v3_RR1.wav (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_E2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E2_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 6,
+    "file": "keys/keys-06-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from EWHarp_Normal_F#2_v3_RR1.wav (+0.92 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_F#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 7,
+    "file": "keys/keys-07-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from EWHarp_Normal_G#2_v3_RR1.wav (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_G#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 8,
+    "file": "keys/keys-08-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from EWHarp_Normal_A#2_v3_RR1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_A#2_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 9,
+    "file": "keys/keys-09-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_D3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 10,
+    "file": "keys/keys-10-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_E3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 11,
+    "file": "keys/keys-11-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from EWHarp_Normal_F#3_v3_RR1.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_F#3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 12,
+    "file": "keys/keys-12-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from EWHarp_Normal_G#3_v3_RR1.wav (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_G#3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%233_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 13,
+    "file": "keys/keys-13-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from EWHarp_Normal_A#3_v3_RR1.wav (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_A#3_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 14,
+    "file": "keys/keys-14-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from EWHarp_Normal_D4_v3_RR1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_D4_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D4_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 15,
+    "file": "keys/keys-15-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from EWHarp_Normal_E4_v3_RR1.wav (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_E4_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E4_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "keys",
+    "pad": 16,
+    "file": "keys/keys-16-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from EWHarp_Normal_F#4_v3_RR1.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "EWHarp_Normal_F#4_v3_RR1.wav",
+        "author": "sgossner",
+        "source": "github:sgossner/VCSL",
+        "url": "https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%234_v3_RR1.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sgossner/VCSL/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 1,
+    "file": "keys/bass-01-g1.wav",
+    "name": "G1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G1 from pizz_g1_fa.wav (-0.28 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g1_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g1_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 2,
+    "file": "keys/bass-02-a1.wav",
+    "name": "A1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A1 from pizz_bb1_fa.wav (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_bb1_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 3,
+    "file": "keys/bass-03-b1.wav",
+    "name": "B1",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B1 from pizz_bb1_fa.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_bb1_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 4,
+    "file": "keys/bass-04-d2.wav",
+    "name": "D2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D2 from pizz_d2_fa.wav (-0.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_d2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 5,
+    "file": "keys/bass-05-e2.wav",
+    "name": "E2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 6,
+    "file": "keys/bass-06-g2.wav",
+    "name": "G2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G2 from pizz_f2_fa.wav (+1.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_f2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 7,
+    "file": "keys/bass-07-a2.wav",
+    "name": "A2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A2 from pizz_a2_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a2_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 8,
+    "file": "keys/bass-08-b2.wav",
+    "name": "B2",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B2 from pizz_c3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_c3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 9,
+    "file": "keys/bass-09-d3.wav",
+    "name": "D3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from pizz_c3_fa.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_c3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 10,
+    "file": "keys/bass-10-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 11,
+    "file": "keys/bass-11-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 12,
+    "file": "keys/bass-12-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from pizz_a3_fa.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 13,
+    "file": "keys/bass-13-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from pizz_a3_fa.wav (+1.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_a3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 14,
+    "file": "keys/bass-14-d3.wav",
+    "name": "D3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D3 from pizz_c3_fa.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_c3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 15,
+    "file": "keys/bass-15-e3.wav",
+    "name": "E3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_e3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "bass",
+    "pad": 16,
+    "file": "keys/bass-16-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "pizz_g3_fa.wav",
+        "author": "sfzinstruments",
+        "source": "github:sfzinstruments/dsmolken.double-bass",
+        "url": "https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav",
+        "licence": "CC0-1.0",
+        "licence_check": "Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.",
+        "quality": "original"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 1,
+    "file": "keys/lead-01-g3.wav",
+    "name": "G3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G3 from freesound:398734 (-10.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 2,
+    "file": "keys/lead-02-a3.wav",
+    "name": "A3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A3 from freesound:398734 (-8.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 3,
+    "file": "keys/lead-03-b3.wav",
+    "name": "B3",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B3 from freesound:398734 (-6.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 4,
+    "file": "keys/lead-04-d4.wav",
+    "name": "D4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D4 from freesound:398734 (-3.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 5,
+    "file": "keys/lead-05-e4.wav",
+    "name": "E4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E4 from freesound:398734 (-1.4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 6,
+    "file": "keys/lead-06-g4.wav",
+    "name": "G4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G4 from freesound:398734 (+1.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 7,
+    "file": "keys/lead-07-a4.wav",
+    "name": "A4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A4 from freesound:398734 (+3.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 8,
+    "file": "keys/lead-08-b4.wav",
+    "name": "B4",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B4 from freesound:398734 (+5.6 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 9,
+    "file": "keys/lead-09-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from freesound:415153 (-7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 10,
+    "file": "keys/lead-10-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:415153 (-5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 11,
+    "file": "keys/lead-11-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from freesound:415153 (-2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 12,
+    "file": "keys/lead-12-a5.wav",
+    "name": "A5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "A5 from freesound:415153; peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 13,
+    "file": "keys/lead-13-b5.wav",
+    "name": "B5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "B5 from freesound:415153 (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 14,
+    "file": "keys/lead-14-d5.wav",
+    "name": "D5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "D5 from freesound:415153 (-7 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 15,
+    "file": "keys/lead-15-e5.wav",
+    "name": "E5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "E5 from freesound:415153 (-5 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  },
+  {
+    "set": "lead",
+    "pad": 16,
+    "file": "keys/lead-16-g5.wav",
+    "name": "G5",
+    "made_by": "kit-builder from the sources listed",
+    "processing": "G5 from freesound:415153 (-2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono",
+    "sources": [
+      {
+        "title": "Owl Hooting.mp3",
+        "author": "howebzar",
+        "source": "freesound",
+        "freesound_id": 415153,
+        "url": "https://freesound.org/people/howebzar/sounds/415153/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

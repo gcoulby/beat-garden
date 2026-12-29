@@ -1,0 +1,137 @@
+# Moonlit wood: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_kick_snoff_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_center_vl30.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_closed_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_open_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 5 Log**: cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - log-wood-timber-knock-hit.wav by LeavidenceDesign (https://freesound.org/people/LeavidenceDesign/sounds/522111/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 6 Twig**: cut from 0.044 s for 0.38 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - twig snap classic.wav by martian (https://freesound.org/people/martian/sounds/251464/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Leaves**: cut from 0.000 s for 0.45 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - LeavesRustlingFast07 by falcospizaetus (https://freesound.org/people/falcospizaetus/sounds/489941/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 8 Crickets**: cut from 1.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Night crickets by Vrymaa (https://freesound.org/people/Vrymaa/sounds/734642/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Em9**: E2 from freesound:465915 (-4.97 st); G3 from freesound:465914 (-1.99 st); B3 from freesound:465914 (+2.01 st); D4 from freesound:465914 (+5.01 st); F#4 from freesound:465913 (-3.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 10 Cmaj9**: C2 from freesound:465915 (-8.97 st); E3 from freesound:465914 (-4.99 st); G3 from freesound:465914 (-1.99 st); B3 from freesound:465914 (+2.01 st); D4 from freesound:465914 (+5.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 11 Am9**: A2 from freesound:465915 (+0.03 st); G3 from freesound:465914 (-1.99 st); C4 from freesound:465914 (+3.01 st); E4 from freesound:465913 (-5.01 st); B4 from freesound:465913 (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 12 D6/9**: D2 from freesound:465915 (-6.97 st); F#3 from freesound:465914 (-2.99 st); A3 from freesound:465914 (+0.01 st); B3 from freesound:465914 (+2.01 st); E4 from freesound:465913 (-5.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - 001-Pianet T A1.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465915/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 13 Bass E**: E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 14 Bass C**: C2 from pizz_bb1_fa.wav (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 G3**: G3 from freesound:465914 (-1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 2 A3**: A3 from freesound:465914 (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 3 B3**: B3 from freesound:465914 (+2.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 4 D4**: D4 from freesound:465914 (+5.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 002-Pianet T A2.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465914/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 5 E4**: E4 from freesound:465913 (-5.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 6 G4**: G4 from freesound:465913 (-2.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 7 A4**: A4 from freesound:465913 (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 8 B4**: B4 from freesound:465913 (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 9 D5**: D5 from freesound:465913 (+4.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 003-Pianet T A3.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465913/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 10 E5**: E5 from freesound:465912 (-5.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 11 G5**: G5 from freesound:465912 (-2.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 12 A5**: A5 from freesound:465912 (-0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 13 B5**: B5 from freesound:465912 (+1.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 14 D6**: D6 from freesound:465912 (+4.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 15 E6**: E6 from freesound:465912 (+6.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "keys" 16 G6**: G6 from freesound:465912 (+9.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - 004-Pianet T A4.wav by tarane468 (https://freesound.org/people/tarane468/sounds/465912/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Keys "bass" 1 G1**: G1 from pizz_g1_fa.wav (-0.28 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 2 A1**: A1 from pizz_bb1_fa.wav (-1.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 3 B1**: B1 from pizz_bb1_fa.wav (+0.98 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_bb1_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_bb1_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 4 D2**: D2 from pizz_d2_fa.wav (-0.23 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_d2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_d2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 5 E2**: E2 from pizz_f2_fa.wav (-1.13 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 6 G2**: G2 from pizz_f2_fa.wav (+1.87 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_f2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_f2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 7 A2**: A2 from pizz_a2_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a2_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a2_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 8 B2**: B2 from pizz_c3_fa.wav (-1.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 9 D3**: D3 from pizz_c3_fa.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 10 E3**: E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 11 G3**: G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 12 A3**: A3 from pizz_a3_fa.wav (-0.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 13 B3**: B3 from pizz_a3_fa.wav (+1.88 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_a3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_a3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 14 D3**: D3 from pizz_c3_fa.wav (+1.89 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_c3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_c3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 15 E3**: E3 from pizz_e3_fa.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_e3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_e3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "bass" 16 G3**: G3 from pizz_g3_fa.wav (-0.16 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - pizz_g3_fa.wav by sfzinstruments (https://github.com/sfzinstruments/dsmolken.double-bass/blob/master/pizz/pizz_g3_fa.wav): CC0-1.0, original. Licence file sfzinstruments/dsmolken.double-bass/LICENSE reads as CC0.
+- **Keys "lead" 1 G4**: G4 from StdOcarina_Sus_A3.wav (-1.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_A3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 A4**: A4 from StdOcarina_Sus_A3.wav (+0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_A3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 B4**: B4 from StdOcarina_Sus_B3.wav (+0.02 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_B3.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_B3.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 D5**: D5 from StdOcarina_Sus_D4.wav (+0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_D4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_D4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 E5**: E5 from StdOcarina_Sus_E4.wav (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_E4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_E4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 G5**: G5 from StdOcarina_Sus_F#4.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_F#4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_F%234.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 A5**: A5 from StdOcarina_Sus_A4.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_A4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 B5**: B5 from StdOcarina_Sus_A#4.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_A#4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A%234.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 D6**: D6 from StdOcarina_Sus_C#5.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_C#5.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_C%235.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 E5**: E5 from StdOcarina_Sus_E4.wav (+0.07 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_E4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_E4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 G5**: G5 from StdOcarina_Sus_F#4.wav (+0.96 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_F#4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_F%234.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 A5**: A5 from StdOcarina_Sus_A4.wav (-0.11 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_A4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A4.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 B5**: B5 from StdOcarina_Sus_A#4.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_A#4.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_A%234.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 D6**: D6 from StdOcarina_Sus_C#5.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_C#5.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_C%235.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 E6**: E6 from StdOcarina_Sus_C#5.wav (+2.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_C#5.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_C%235.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 G6**: G6 from StdOcarina_Sus_C#5.wav (+5.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - StdOcarina_Sus_C#5.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Typical/Sustains/Sus/StdOcarina_Sus_C%235.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

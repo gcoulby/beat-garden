@@ -4,6 +4,7 @@ import { Sequencer, muteKey } from './sequencer.js';
 import { Pond } from './pond.js';
 import { SceneView } from './scene-view.js';
 import { Shop } from './shop.js';
+import { Den } from './den.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
 import { Beat } from './beat.js';
@@ -33,7 +34,7 @@ const engine = new Engine();
 const mic = new Mic(engine.ctx);
 let scene, project, projects = [], edits, beat, pendingChar = null, kits = [], charIndex = 0, idleSfx = null, ready = false, wantStart = false;
 // Scenes (h1's presets): each has its own picture. The view is swapped when the scene changes.
-const VIEWS = { 'frog-pond': Pond, 'record-shop': Shop };
+const VIEWS = { 'frog-pond': Pond, 'record-shop': Shop, 'fox-den': Den };
 let view = new SceneView($('#pond')), sceneInfo = [], switching = null;   // an empty view until the first scene loads
 const sceneCache = new Map();
 let mode = 'play', sel = 0, bpm = 80, swing = 0.5;

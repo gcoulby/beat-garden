@@ -3,7 +3,7 @@
 // join when several pads play at once. Rain runs down the window, the turntable spins while the beat
 // plays, and the string lights pulse on the beat. Left alone, the cat blinks, yawns or meows quietly.
 // All art is drawn here; nothing is copied from anywhere.
-import { SceneView, TAU, clamp, lerp, easeOut, hexRgb, rgb, mix, shade, rand } from './scene-view.js';
+import { SceneView, keepApart, TAU, clamp, lerp, easeOut, hexRgb, rgb, mix, shade, rand } from './scene-view.js';
 
 const FUR = [
   { fur: hexRgb('#f0a04b'), stripe: hexRgb('#c9712a'), eye: hexRgb('#6fcf7f') },   // the shop cat: ginger tabby
@@ -231,7 +231,7 @@ export class Shop extends SceneView {
   }
   sendCats(pads, now, live) {
     const order = [...pads].sort((a, b) => (ROLE_PRIORITY[this.roles[a]] ?? 5) - (ROLE_PRIORITY[this.roles[b]] ?? 5));
-    const free = this.cats.filter(f => !f.leaving), main = free.find(f => f.main), used = new Set();
+    const free = this.cats.filter(f => !f.leaving), main = free.find(f => f.main), used = new Set(), was = new Map(free.map(f => [f, f.pad]));
     order.forEach((pad, k) => {
       let f;
       if (k === 0) f = main;
@@ -250,6 +250,7 @@ export class Shop extends SceneView {
       if (f.pad === pad && !f.air) { f.pawT = now; f.used = now; }       // already here: a paw tap
       else this.jump(f, pad, now, () => { f.pawT = performance.now() / 1000; });
     });
+    keepApart(this.cats, used, was, (f, to) => this.jump(f, to, now, null), f => this.leave(f, now));
     if (live && main) main.used = now;
   }
   updateCat(f, now, dt) {
@@ -260,12 +261,15 @@ export class Shop extends SceneView {
     }
     f.nextBlink -= dt;
     if (f.nextBlink <= 0) { f.blinkT = now; f.nextBlink = 2.5 + Math.random() * 4; }
-    if (!f.main && !f.air && !f.leaving && now - f.used > 3.5) {
-      f.leaving = true;
-      const edge = f.x < this.w / 2 ? -60 : this.w + 60;
-      f.dir = edge > f.x ? 1 : -1;
-      f.air = { x0: f.x, y0: f.y, x1: edge, y1: f.y + 20, t0: now, dur: 0.45, h: this.cell * 0.5 };
-    }
+    if (!f.main && !f.air && !f.leaving && now - f.used > 3.5) this.leave(f, now);
+  }
+  leave(f, now) {
+    const pos = this.catPos(f, now);
+    f.leaving = true; f.onLand = null;
+    const edge = pos.x < this.w / 2 ? -60 : this.w + 60;
+    f.dir = edge > pos.x ? 1 : -1;
+    f.air = { x0: pos.x, y0: pos.y, x1: edge, y1: pos.y + 20, t0: now, dur: 0.45, h: this.cell * 0.5 };
+    f.pad = -1;
   }
   updateIdle(now, dt) {
     const idle = !this.playing && now - this.lastInput > 8;

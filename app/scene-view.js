@@ -15,6 +15,19 @@ export const shade = (c, k) => k >= 0 ? mix(c, [255, 255, 255], k) : mix(c, [0, 
 
 export function rand(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 
+// One animal per pad. After a hit has sent some animals off, anyone left sitting (or landing) where a
+// sent one is going moves aside: to a pad a sent animal just left, or out of the picture.
+export function keepApart(all, sent, was, move, leave) {
+  const going = new Set([...sent].map(a => a.pad));
+  const taken = new Set(all.filter(a => !a.leaving).map(a => a.pad));
+  const vacated = [...sent].map(a => was.get(a)).filter(p => p != null && p >= 0 && !going.has(p));
+  for (const a of all) {
+    if (a.leaving || sent.has(a) || !going.has(a.pad)) continue;
+    const to = vacated.find(p => !taken.has(p));
+    if (to != null) { taken.add(to); move(a, to); } else leave(a);
+  }
+}
+
 export class SceneView {
   constructor(canvas, opts = {}) {
     this.canvas = canvas;

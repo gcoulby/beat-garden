@@ -140,7 +140,7 @@ async function loadInstrument(name, def) {
     const samples = [];
     if (def.freesound) {
       // A handful of Freesound notes: [{ id, note }]
-      for (const s of def.freesound) samples.push({ src: { freesound: s.id }, path: `freesound:${s.id}`, nominal: D.noteToMidi(s.note), layer: 1, rr: 0, ...(s.tune ? { tuned: s.tune } : {}) });   // tune: measured MIDI pitch, for sounds that glide
+      for (const s of def.freesound) samples.push({ src: { freesound: s.id }, path: `freesound:${s.id}`, nominal: D.noteToMidi(s.note), layer: 1, rr: 0, ...(s.tune ? { tuned: s.tune } : {}), ...(s.start != null ? { slice: [s.start, s.length ?? null] } : {}) });   // tune: measured MIDI pitch, for sounds that glide; start/length: one call out of a longer recording
     } else {
       const tree = await repoTree(def.repo, def.branch || 'master');
       for (const x of tree.tree) {
@@ -156,7 +156,7 @@ async function loadInstrument(name, def) {
     // Verify pitch on a few samples to catch octave-naming differences.
     const offsets = [];
     for (const s of samples.filter((_, i) => i % Math.max(1, Math.floor(samples.length / 8)) === 0).slice(0, 10)) {
-      const { audio } = await loadSource(s.src);
+      const audio = sliceOf(s, (await loadSource(s.src)).audio);
       const hz = D.detectPitch(audio);
       if (hz) offsets.push(Math.round(D.hzToMidi(hz) - s.nominal));
     }
@@ -176,6 +176,9 @@ async function loadInstrument(name, def) {
   return p;
 }
 
+/** A sample's own part of its file (Freesound entries may name one call out of a longer recording). */
+const sliceOf = (s, audio) => (s.slice ? D.cut(audio, s.slice[0], s.slice[1], 0.004, 0.04) : audio);
+
 /** Nearest sample for a MIDI note at velocity 0..1, pitched to fit. */
 async function instNote(inst, midi, vel, rrSeed = 0) {
   const layer = inst.layers[Math.min(inst.layers.length - 1, Math.round(vel * (inst.layers.length - 1)))];
@@ -186,7 +189,8 @@ async function instNote(inst, midi, vel, rrSeed = 0) {
   // Prefer the sample below when equidistant (pitching up sounds brighter but thinner); vary round robins.
   cands.sort((a, b) => a.midi - b.midi || a.rr - b.rr);
   const s = cands[rrSeed % cands.length];
-  const { audio, credit } = await loadSource(s.src);
+  const { credit } = await loadSource(s.src);
+  const audio = sliceOf(s, (await loadSource(s.src)).audio);
   // Tune from the sample's measured pitch when it agrees with its name (within 0.7 st).
   if (s.tuned == null) {
     const hz = D.detectPitch(audio);

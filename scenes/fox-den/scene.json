@@ -1,0 +1,15 @@
+{
+  "id": "fox-den",
+  "name": "Fox den",
+  "look": "night",
+  "icon": "fox",
+  "characters": [
+    { "id": "moonlit", "name": "Moonlit wood", "kit": "characters/moonlit/kit.json", "project": "projects/moonlit-wood.json", "colour": "#7c8cff" },
+    { "id": "campfire", "name": "Campfire", "kit": "characters/campfire/kit.json", "project": "projects/campfire.json", "colour": "#ff9a4d" },
+    { "id": "burrow", "name": "Sleepy burrow", "kit": "characters/burrow/kit.json", "project": "projects/sleepy-burrow.json", "colour": "#4fc3d9" },
+    { "id": "owls", "name": "Night calls", "kit": "characters/owls/kit.json", "project": "projects/night-calls.json", "colour": "#e48cff" }
+  ],
+  "sfx": {
+    "hoot": "sfx/hoot.wav"
+  }
+}

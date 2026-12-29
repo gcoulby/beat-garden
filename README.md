@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads). `app/pond.js` and `app/shop.js` draw each scene.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js` and `app/den.js` draw each scene.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -73,6 +73,17 @@ A **scene** is the world and its look (the frog pond, top left). A **sound** is 
 | 4 Meow mix (the extra) | Virtuosity lo-fi, mews and a purr | guitar | Sneakybass | five tuned meows | 88 |
 
 All sounds are CC0. Each kit's `CREDITS.md` lists every source file and how its licence was checked. Build them with `node tools/kit-builder/build.mjs scenes/record-shop/recipe.mjs`. The beats come from a small composing script; their notes are all in the scale.
+
+**Fox den** (key E minor / G major pentatonic). A moonlit clearing with 16 woodland spots: stumps, stones, a log and leaf piles for the drums, mushrooms for the chords, two burrows for the bass and two low branches for the melody. A hit makes its spot jump and puff (spores from mushrooms, leaves from leaves and branches), and the fox trots to near spots and pounces on far ones. When several pads play at once, cubs tumble out of the burrows, and they go back in after a few seconds. Fireflies gather as the beat gets busier, and the moon glows on the beat. Left alone, the owl in the big tree hoots quietly and the fox's ears prick up. After a while the fox curls up asleep, and the next hit or play wakes it.
+
+| Sound | Drums | Chords | Bass | Lead (keys mode) | BPM |
+|---|---|---|---|---|---|
+| 1 Moonlit wood | Virtuosity lo-fi; log knock, twig snap, leaves, crickets | Pianet electric piano | double bass, pizz | ocarina (VCSL) | 82 |
+| 2 Campfire | Big Rusty Drums; log drum, twig, shaker, fire crackle | guitar (Emilyguitar) | Sneakybass, plucked | guitar | 92 |
+| 3 Sleepy burrow | Big Rusty brushes; woodblock, snap, bush rustle, crickets | FM electric piano (VCSL) | Sneakybass | folk harp (VCSL) | 70 |
+| 4 Night calls (the extra) | Virtuosity lo-fi; an owl hoot, twig, leaves, night wood | folk harp | double bass, pizz | two tuned owl hoots | 86 |
+
+CC0 fox calls on Freesound were too poor to use (one noisy bark), so the extra is owls. She can record her own fox yip onto a pad with the mic. Build the kits with `node tools/kit-builder/build.mjs scenes/fox-den/recipe.mjs`.
 
 Tap a scene picture (top left) to change scene. The beat keeps playing in the new scene, with that scene's last sound and its own beat. Each scene remembers its sound and her edits, and her pad banks belong to the scene. The other scenes load in the background after start, so changing is quick. `<` `>` change the sound, not the scene.
 

@@ -2,7 +2,7 @@
 // ripples, splashes, reeds that sway with the beat, fireflies at night and sparkles by day.
 // All art is drawn here; nothing is copied from anywhere.
 
-import { SceneView, TAU, clamp, lerp, easeOut, hexRgb, rgb, mix, shade, rand } from './scene-view.js';
+import { SceneView, keepApart, TAU, clamp, lerp, easeOut, hexRgb, rgb, mix, shade, rand } from './scene-view.js';
 
 const LOOKS = {
   night: { top: hexRgb('#0b2440'), bottom: hexRgb('#10404f'), light: hexRgb('#9fd8ff'), lightA: 0.05, reed: hexRgb('#1f5a3a'), reedTip: hexRgb('#5a3b22'), stone: hexRgb('#2c3a46'), padDim: -0.22 },
@@ -157,7 +157,7 @@ export class Pond extends SceneView {
     const order = [...pads].sort((a, b) => (ROLE_PRIORITY[this.roles[a]] ?? 5) - (ROLE_PRIORITY[this.roles[b]] ?? 5));
     const free = this.frogs.filter(f => !f.leaving);
     const main = free.find(f => f.main);
-    const assigned = new Set();
+    const assigned = new Set(), was = new Map(free.map(f => [f, f.pad]));
     order.forEach((pad, k) => {
       let f;
       if (k === 0) f = main;
@@ -180,6 +180,7 @@ export class Pond extends SceneView {
         f.used = now;
       } else this.jump(f, pad, now, () => this.splash(pad));
     });
+    keepApart(this.frogs, assigned, was, (f, to) => this.jump(f, to, now, () => this.splashSmall(to)), f => this.leave(f, now));
     if (live && main) main.used = now;
   }
   splashSmall(i) { this.bob[i] = Math.max(this.bob[i], 0.5); this.ripple(i, 0.5); }
@@ -367,12 +368,15 @@ export class Pond extends SceneView {
     f.croak = Math.max(0, f.croak - dt * 1.6);
     f.tongue = Math.max(0, f.tongue - dt * 4);
     // extra frogs leave after a while unused
-    if (!f.main && !f.air && !f.leaving && now - f.used > 3.5) {
-      f.leaving = true;
-      const edge = f.x < this.w / 2 ? -60 : this.w + 60;
-      f.air = { x0: f.x, y0: f.y, x1: edge, y1: f.y + 30, t0: now, dur: 0.45, h: this.cell * 0.6 };
-      this.ripple(f.pad, 0.6);
-    }
+    if (!f.main && !f.air && !f.leaving && now - f.used > 3.5) this.leave(f, now);
+  }
+  leave(f, now) {
+    const pos = this.frogPos(f, now);
+    if (!f.air && f.pad >= 0) this.ripple(f.pad, 0.6);
+    f.leaving = true; f.onLand = null;
+    const edge = pos.x < this.w / 2 ? -60 : this.w + 60;
+    f.air = { x0: pos.x, y0: pos.y, x1: edge, y1: pos.y + 30, t0: now, dur: 0.45, h: this.cell * 0.6 };
+    f.pad = -1;
   }
 
   updateIdle(now, dt) {
