@@ -6,7 +6,7 @@
 
 ![Beat Garden: the frog pond scene, a 4x4 grid of lily pads with frogs](assets/og.png)
 
-I made it for my 8-year-old, who wanted to make real hip hop and lo-fi beats but found grown-up apps slow to get into. It opens on a finished beat that plays with one press. Every pad makes a good sound by itself, and there are no menus or file names on the play screen.
+I made it for my 8-year-old, who wanted to make real hip hop and lo-fi beats but found grown-up apps slow to get into. It is designed around the M-Vave SK12 SMC sampler pad. It opens on a finished beat that plays with one press. Every pad makes a good sound by itself, and there are no menus or file names on the play screen.
 
 - **12 scenes**, each an animated picture you play: frog pond, record shop, fox den, koi pond, dino valley, night garden, underwater band, space station, night bakery, rooftops, polar lights and snake jungle. The animals react to every hit, live or in a sequence.
 - **Proper sounds**: recorded CC0 drum kits, electric piano, bass, chords and melody phrases, all in one key per sound so anything you press fits. Each scene has four sounds to switch between, plus a keys mode that plays one instrument across all 16 pads in a scale.
@@ -64,62 +64,62 @@ Then open, in Chrome or Edge:
 
 The app opens on the last scene and sound with the beat stopped; press play to hear it. Browsers keep sound off until the first click or key press on the page (a hit on the SK12 doesn't count), and any one turns it on.
 
-| | Mouse | Keyboard | SK12 |
-|---|---|---|---|
-| Play a pad | tap a lily pad | `z x c v` / `a s d f` / `q w e r` / `1 2 3 4` (bottom row first) | pads |
-| Play / stop | orange button | Space | transport CC 27 (a guess, to be checked) |
-| Sequence A–D (changes at the end of the bar) | tadpoles, or knob 2 | `5 6 7 8` | knob 2, or in seq mode pads 1–4 |
-| Mode: play → mute → seq | round button | `M`, Esc for play | – |
-| Sound (kit + its beat, changes at the end of the bar) | numbers top right, or knob 1 | – | knob 1 |
-| Scene (the pictures top left, then the Mole band game) | tap a picture | ← → | `<` `>` |
-| Sample: hold, hit a pad, make a noise, let go | mic button, then tap a pad, tap again to stop | hold Shift + pad key | hold transport CC 29 (a guess) + pad |
-| Replace a pad's sound | drop an audio file on a lily pad | – | – |
-| Record into the sequence (overdub) | red record button | Enter | transport CC 28 |
-| Pad bank | dots on the right | `-` / `=` | Shift+15 / Shift+16, then hit a pad (the screen follows) |
-| Grown-up settings | hold the scene picture (top left) 1.5 s | – | – |
-| Keys mode: off → keys → bass → lead | piano button | `K` | – (home bank only) |
+|                                                        | Mouse                                         | Keyboard                                                         | SK12                                                     |
+| ------------------------------------------------------ | --------------------------------------------- | ---------------------------------------------------------------- | -------------------------------------------------------- |
+| Play a pad                                             | tap a lily pad                                | `z x c v` / `a s d f` / `q w e r` / `1 2 3 4` (bottom row first) | pads                                                     |
+| Play / stop                                            | orange button                                 | Space                                                            | transport CC 27 (a guess, to be checked)                 |
+| Sequence A–D (changes at the end of the bar)           | tadpoles, or knob 2                           | `5 6 7 8`                                                        | knob 2, or in seq mode pads 1–4                          |
+| Mode: play → mute → seq                                | round button                                  | `M`, Esc for play                                                | –                                                        |
+| Sound (kit + its beat, changes at the end of the bar)  | numbers top right, or knob 1                  | –                                                                | knob 1                                                   |
+| Scene (the pictures top left, then the Mole band game) | tap a picture                                 | ← →                                                              | `<` `>`                                                  |
+| Sample: hold, hit a pad, make a noise, let go          | mic button, then tap a pad, tap again to stop | hold Shift + pad key                                             | hold transport CC 29 (a guess) + pad                     |
+| Replace a pad's sound                                  | drop an audio file on a lily pad              | –                                                                | –                                                        |
+| Record into the sequence (overdub)                     | red record button                             | Enter                                                            | transport CC 28                                          |
+| Pad bank                                               | dots on the right                             | `-` / `=`                                                        | Shift+15 / Shift+16, then hit a pad (the screen follows) |
+| Grown-up settings                                      | hold the scene picture (top left) 1.5 s       | –                                                                | –                                                        |
+| Keys mode: off → keys → bass → lead                    | piano button                                  | `K`                                                              | – (home bank only)                                       |
 
 ### Scenes and sounds (as on h1: presets and algorithms)
 
 A **scene** is the world and its look (the frog pond, top left). A **sound** is a kit plus its own beat, A to D (the numbers, top right). Picking a sound while the beat plays waits for the end of the bar (the number pulses), then the new kit and beat start together. Each sound keeps her own copy of its beat, edits, tempo and swing.
 
-| Sound | Kit | Beat | BPM |
-|---|---|---|---|
-| 1 | lo-fi | Pond at night | 80 |
-| 2 | lo-fi (same samples, its own pads and edits) | Rainy day | 72 |
-| 3 | boom bap | Boom bap | 90 |
-| 4 | marimba | Sunny pond | 100 |
+| Sound | Kit                                          | Beat          | BPM |
+| ----- | -------------------------------------------- | ------------- | --- |
+| 1     | lo-fi                                        | Pond at night | 80  |
+| 2     | lo-fi (same samples, its own pads and edits) | Rainy day     | 72  |
+| 3     | boom bap                                     | Boom bap      | 90  |
+| 4     | marimba                                      | Sunny pond    | 100 |
 
 **Cat's record shop** (key A minor / C major pentatonic). Sixteen record sleeves stand in four crates. A hit pops the sleeve and slides its record out. The shop cat hops over and paws it, and kittens join when several pads play at once. Rain runs down the window, the turntable spins while the beat plays, and the string lights pulse on the beat. Left alone, the cat blinks, yawns, washes or meows quietly, never while music plays.
 
-| Sound | Drums | Chords | Bass | Lead (keys mode) | BPM |
-|---|---|---|---|---|---|
-| 1 Crate digger | Virtuosity Drums, lo-fi mic | Osiris piano | Sneakybass | alto sax (Weresax) | 90 |
-| 2 Soul shop | Big Rusty Drums | guitar (Emilyguitar) | Sneakybass, plucked | guitar | 96 |
-| 3 Rainy window | Big Rusty brushes, rain | Osiris piano, soft | Sneakybass | vibes | 74 |
-| 4 Meow mix (the extra) | Virtuosity lo-fi, mews and a purr | guitar | Sneakybass | five tuned meows | 88 |
+| Sound                  | Drums                             | Chords               | Bass                | Lead (keys mode)   | BPM |
+| ---------------------- | --------------------------------- | -------------------- | ------------------- | ------------------ | --- |
+| 1 Crate digger         | Virtuosity Drums, lo-fi mic       | Osiris piano         | Sneakybass          | alto sax (Weresax) | 90  |
+| 2 Soul shop            | Big Rusty Drums                   | guitar (Emilyguitar) | Sneakybass, plucked | guitar             | 96  |
+| 3 Rainy window         | Big Rusty brushes, rain           | Osiris piano, soft   | Sneakybass          | vibes              | 74  |
+| 4 Meow mix (the extra) | Virtuosity lo-fi, mews and a purr | guitar               | Sneakybass          | five tuned meows   | 88  |
 
 All sounds are CC0. Each kit's `CREDITS.md` lists every source file and how its licence was checked. Build them with `node tools/kit-builder/build.mjs scenes/record-shop/recipe.mjs`. The beats come from a small composing script; their notes are all in the scale.
 
 **Fox den** (key E minor / G major pentatonic). A moonlit clearing with 16 woodland spots: stumps, stones, a log and leaf piles for the drums, mushrooms for the chords, two burrows for the bass and two low branches for the melody. A hit makes its spot jump and puff (spores from mushrooms, leaves from leaves and branches), and the fox trots to near spots and pounces on far ones. When several pads play at once, cubs tumble out of the burrows, and they go back in after a few seconds. Fireflies gather as the beat gets busier, and the moon glows on the beat. Left alone, the owl in the big tree hoots quietly and the fox's ears prick up. After a while the fox curls up asleep, and the next hit or play wakes it.
 
-| Sound | Drums | Chords | Bass | Lead (keys mode) | BPM |
-|---|---|---|---|---|---|
-| 1 Moonlit wood | Virtuosity lo-fi; log knock, twig snap, leaves, crickets | Pianet electric piano | double bass, pizz | ocarina (VCSL) | 82 |
-| 2 Campfire | Big Rusty Drums; log drum, twig, shaker, fire crackle | guitar (Emilyguitar) | Sneakybass, plucked | guitar | 92 |
-| 3 Sleepy burrow | Big Rusty brushes; woodblock, snap, bush rustle, crickets | FM electric piano (VCSL) | Sneakybass | folk harp (VCSL) | 70 |
-| 4 Night calls (the extra) | Virtuosity lo-fi; an owl hoot, twig, leaves, night wood | folk harp | double bass, pizz | two tuned owl hoots | 86 |
+| Sound                     | Drums                                                     | Chords                   | Bass                | Lead (keys mode)    | BPM |
+| ------------------------- | --------------------------------------------------------- | ------------------------ | ------------------- | ------------------- | --- |
+| 1 Moonlit wood            | Virtuosity lo-fi; log knock, twig snap, leaves, crickets  | Pianet electric piano    | double bass, pizz   | ocarina (VCSL)      | 82  |
+| 2 Campfire                | Big Rusty Drums; log drum, twig, shaker, fire crackle     | guitar (Emilyguitar)     | Sneakybass, plucked | guitar              | 92  |
+| 3 Sleepy burrow           | Big Rusty brushes; woodblock, snap, bush rustle, crickets | FM electric piano (VCSL) | Sneakybass          | folk harp (VCSL)    | 70  |
+| 4 Night calls (the extra) | Virtuosity lo-fi; an owl hoot, twig, leaves, night wood   | folk harp                | double bass, pizz   | two tuned owl hoots | 86  |
 
 CC0 fox calls on Freesound were too poor to use (one noisy bark), so the extra is owls. She can record her own fox yip onto a pad with the mic. Build the kits with `node tools/kit-builder/build.mjs scenes/fox-den/recipe.mjs`.
 
 **Koi pond** (key G# minor / B major pentatonic, the tuning the zither was sampled in). Seen from above at dusk: 16 smooth stones glow under the water in their pads' colours. A hit sends ripples out at once, and the nearest koi glides over and circles that stone (never two on one stone), so over a beat the five koi swim the pattern. Paper lanterns float round the edge and glow on the beat, and blossom petals fall and float. Left alone, the koi slow down and one now and then flicks its tail with a quiet splash.
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | BPM |
-|---|---|---|---|---|---|
-| 1 Lantern light | Virtuosity lo-fi; plink, drop, shaker, stream | Dan Tranh zither (koto-style) | Sneakybass | zither | 78 |
-| 2 Blossom | Big Rusty Drums; claves, drop, tambourine, wind chimes | marimba | double bass, pizz | hand chimes | 96 |
-| 3 Still water | Big Rusty brushes; side stick, snap, shaker, creek | Pianet electric piano | Sneakybass | vibes | 70 |
-| 4 Drip drop (the extra) | Virtuosity lo-fi; bubbles, splash, shaker, stream | zither | Sneakybass, plucked | tuned water drops | 88 |
+| Sound                   | Drums and pads 5–8                                     | Chords                        | Bass                | Lead (keys mode)  | BPM |
+| ----------------------- | ------------------------------------------------------ | ----------------------------- | ------------------- | ----------------- | --- |
+| 1 Lantern light         | Virtuosity lo-fi; plink, drop, shaker, stream          | Dan Tranh zither (koto-style) | Sneakybass          | zither            | 78  |
+| 2 Blossom               | Big Rusty Drums; claves, drop, tambourine, wind chimes | marimba                       | double bass, pizz   | hand chimes       | 96  |
+| 3 Still water           | Big Rusty brushes; side stick, snap, shaker, creek     | Pianet electric piano         | Sneakybass          | vibes             | 70  |
+| 4 Drip drop (the extra) | Virtuosity lo-fi; bubbles, splash, shaker, stream      | zither                        | Sneakybass, plucked | tuned water drops | 88  |
 
 Build the kits with `node tools/kit-builder/build.mjs scenes/koi-pond/recipe.mjs`. A recipe can set the measured pitch of one note that sits off its name (`tunes: { 'C#3': 61.7 }`); the zither needs it for one string.
 
@@ -138,12 +138,12 @@ Its spots are eggs, ferns, rocks and puddles, each with a little dinosaur in its
 
 A long-necked dinosaur sways to the beat, and the volcano puffs on the first beat of each bar. Left alone, they doze, and now and then one peeks out with a small chirp. The key is C minor (Eb major pentatonic). The four beats are the koi pond's, moved up to C minor.
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Stomp valley | boom bap; log drum, stomp, shaker, jungle | Pianet electric piano | Sneakybass | vibes | 90 |
-| 2 Fern hop | Big Rusty; high log, woodblock, tambourine, jungle | marimba | double bass | hand chimes | 98 |
-| 3 Misty morning | Virtuosity lo-fi; side stick, log drum, shaker, jungle | FM piano | Sneakybass | vibes | 74 |
-| 4 Roar band (the extra) | boom bap; three friendly roars (pitched up), egg crack | marimba | double bass | marimba | 92 |
+| Sound                   | Drums and pads 5–8                                     | Chords                | Bass        | Lead (keys mode) | Tempo |
+| ----------------------- | ------------------------------------------------------ | --------------------- | ----------- | ---------------- | ----- |
+| 1 Stomp valley          | boom bap; log drum, stomp, shaker, jungle              | Pianet electric piano | Sneakybass  | vibes            | 90    |
+| 2 Fern hop              | Big Rusty; high log, woodblock, tambourine, jungle     | marimba               | double bass | hand chimes      | 98    |
+| 3 Misty morning         | Virtuosity lo-fi; side stick, log drum, shaker, jungle | FM piano              | Sneakybass  | vibes            | 74    |
+| 4 Roar band (the extra) | boom bap; three friendly roars (pitched up), egg crack | marimba               | double bass | marimba          | 92    |
 
 Build the kits with `node tools/kit-builder/build.mjs scenes/dino-valley/recipe.mjs`.
 
@@ -151,12 +151,12 @@ Build the kits with `node tools/kit-builder/build.mjs scenes/dino-valley/recipe.
 
 There are 16 flower buds on stems under the moon, one in each pad's colour. A hit opens that bud into a flower at once and lets a firefly go. The more she plays, the fuller the garden gets: flowers stay open longer, and the fireflies gather and glow on the beat. Left alone, it dozes. The flowers fold up, the fireflies drift off, and now and then the owl in the tree hoots softly. The key is B minor (D major pentatonic). The four beats are the koi pond's, moved up to B minor.
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Moon harp | Virtuosity lo-fi; side stick, snap, shaker, crickets | folk harp | Sneakybass | harp | 82 |
-| 2 Firefly kalimba | Big Rusty brushes; woodblock, twig, shaker, crickets | kalimba | double bass | kalimba | 92 |
-| 3 Music box | lo-fi kick, brushes, ride; side stick, wind chimes, shaker, crickets | FM piano | Sneakybass | music box | 70 |
-| 4 Owl brushes (the extra) | Big Rusty brushes; owl hoot, twig, shaker, night wood | Pianet electric piano | double bass | vibes | 86 |
+| Sound                     | Drums and pads 5–8                                                   | Chords                | Bass        | Lead (keys mode) | Tempo |
+| ------------------------- | -------------------------------------------------------------------- | --------------------- | ----------- | ---------------- | ----- |
+| 1 Moon harp               | Virtuosity lo-fi; side stick, snap, shaker, crickets                 | folk harp             | Sneakybass  | harp             | 82    |
+| 2 Firefly kalimba         | Big Rusty brushes; woodblock, twig, shaker, crickets                 | kalimba               | double bass | kalimba          | 92    |
+| 3 Music box               | lo-fi kick, brushes, ride; side stick, wind chimes, shaker, crickets | FM piano              | Sneakybass  | music box        | 70    |
+| 4 Owl brushes (the extra) | Big Rusty brushes; owl hoot, twig, shaker, night wood                | Pianet electric piano | double bass | vibes            | 86    |
 
 The kalimba comes from ttptp (Freesound pack 5736) plus dvdfu's C6. The music box is folkman's 16 chromatic notes (pack 4540). All are CC0, and every note was measured within 0.15 semitone of its name. This kalimba is in tune, unlike the VCSL one. Build the kits with `node tools/kit-builder/build.mjs scenes/night-garden/recipe.mjs`.
 
@@ -171,12 +171,12 @@ A band of sea creatures sits on the seabed, one player per pad, each in its pad'
 
 A hit wakes that player at once. Kelp sways to the beat, light ripples down from the surface, and a big whale glides past at the back, singing whenever the bass plays. Left alone, the band dozes and the whale sings softly now and then. The key is G minor (Bb major pentatonic). The four beats are the koi pond's, moved down to G minor.
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Deep blue | Virtuosity lo-fi; side stick, drop, shaker, deep sea | Pianet electric piano | Sneakybass | vibes | 86 |
-| 2 Coral mallets | Big Rusty; claves, plink, shaker, deep sea | marimba | double bass | vibes | 96 |
-| 3 Whale bass | Big Rusty brushes; side stick, whale song, shaker, deep sea | FM piano | Sneakybass (round, dark) | hand chimes | 74 |
-| 4 Bubble band (the extra) | boom bap; bubbles, drop, plink, splash | marimba | double bass | tuned water drops | 94 |
+| Sound                     | Drums and pads 5–8                                          | Chords                | Bass                     | Lead (keys mode)  | Tempo |
+| ------------------------- | ----------------------------------------------------------- | --------------------- | ------------------------ | ----------------- | ----- |
+| 1 Deep blue               | Virtuosity lo-fi; side stick, drop, shaker, deep sea        | Pianet electric piano | Sneakybass               | vibes             | 86    |
+| 2 Coral mallets           | Big Rusty; claves, plink, shaker, deep sea                  | marimba               | double bass              | vibes             | 96    |
+| 3 Whale bass              | Big Rusty brushes; side stick, whale song, shaker, deep sea | FM piano              | Sneakybass (round, dark) | hand chimes       | 74    |
+| 4 Bubble band (the extra) | boom bap; bubbles, drop, plink, splash                      | marimba               | double bass              | tuned water drops | 94    |
 
 The whale is taure's "Whalesong" (Freesound 361423, CC0). The part used sings on Bb, so it sits in key without pitching. Build the kits with `node tools/kit-builder/build.mjs scenes/underwater-band/recipe.mjs`.
 
@@ -184,12 +184,12 @@ The whale is taure's "Whalesong" (Freesound 361423, CC0). The part used sings on
 
 A station floats over a ringed planet with 16 portholes. Each porthole has a small alien in its pad's colour, with one, two or three eyes. A hit lights that porthole and wakes the alien at once, and it does its own move: a wave, a bounce, a spin or a gum bubble. Little ships drift past on the first beat of each bar, and the busier the beat, the more ships come. The beacon on the antenna blinks in time. Left alone, the aliens doze and now and then one peeks up with a soft blip. The key is F minor (Ab major pentatonic).
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Soft pads | Virtuosity lo-fi; side stick, blip, shaker, space | Roland Juno 6 pad | CS-30L Space Bass, filtered to a sub | Chroma Polaris "Gentlekeys" | 84 |
-| 2 Deep bass | boom bap; bleep, blip, shaker, engine hum | Roland JX-8P dark pad | CS-30L Space Bass | Korg Z1 bell pad | 94 |
-| 3 Glassy keys | Big Rusty; woodblock, blip, tambourine, space | Gentlekeys | Juno 6 saw bass | Korg Z1 bell pad | 72 |
-| 4 Bleeps (the extra) | boom bap; bleep, blip, digital, rocket | Korg Z1 bell pad | CS-30L Space Bass, filtered | Jupiter 4 blips | 90 |
+| Sound                | Drums and pads 5–8                                | Chords                | Bass                                 | Lead (keys mode)            | Tempo |
+| -------------------- | ------------------------------------------------- | --------------------- | ------------------------------------ | --------------------------- | ----- |
+| 1 Soft pads          | Virtuosity lo-fi; side stick, blip, shaker, space | Roland Juno 6 pad     | CS-30L Space Bass, filtered to a sub | Chroma Polaris "Gentlekeys" | 84    |
+| 2 Deep bass          | boom bap; bleep, blip, shaker, engine hum         | Roland JX-8P dark pad | CS-30L Space Bass                    | Korg Z1 bell pad            | 94    |
+| 3 Glassy keys        | Big Rusty; woodblock, blip, tambourine, space     | Gentlekeys            | Juno 6 saw bass                      | Korg Z1 bell pad            | 72    |
+| 4 Bleeps (the extra) | boom bap; bleep, blip, digital, rocket            | Korg Z1 bell pad      | CS-30L Space Bass, filtered          | Jupiter 4 blips             | 90    |
 
 The synths are recorded multisamples of real hardware, from modularsamples' CC0 packs on Freesound. The packs' note labels slip a semitone from E# upwards, so the recipe uses the MIDI number in each file name. The kit builder now warns when a note measures away from its name.
 
@@ -205,23 +205,23 @@ Shelves at night hold 16 things: loaves, buns, cakes, jars, bells and whisks, ea
 
 The sleepy baker hops over to it, and a new hit sends the baker straight to the next. Loaves and buns rise a little with every beat. Left alone, the baker goes back to the oven and nods off, and the oven dings now and then. The key is D minor (F major pentatonic).
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Dusty dough | Virtuosity lo-fi; side stick, pot, whisk, kitchen at night | Pianet electric piano | Sneakybass | vibes | 84 |
-| 2 Warm oven | Big Rusty brushes; wooden spoon, flour thump, shaker, ticking clock | FM piano | double bass | hand chimes | 92 |
-| 3 Kitchen band (the extra) | boom bap; pan, jar pop, whisk, oven ding | marimba | double bass | marimba | 72 |
-| 4 Bell bakery | Big Rusty; triangle, glass ding, sleigh bells, hand bell | hand chimes | Sneakybass | vibes | 90 |
+| Sound                      | Drums and pads 5–8                                                  | Chords                | Bass        | Lead (keys mode) | Tempo |
+| -------------------------- | ------------------------------------------------------------------- | --------------------- | ----------- | ---------------- | ----- |
+| 1 Dusty dough              | Virtuosity lo-fi; side stick, pot, whisk, kitchen at night          | Pianet electric piano | Sneakybass  | vibes            | 84    |
+| 2 Warm oven                | Big Rusty brushes; wooden spoon, flour thump, shaker, ticking clock | FM piano              | double bass | hand chimes      | 92    |
+| 3 Kitchen band (the extra) | boom bap; pan, jar pop, whisk, oven ding                            | marimba               | double bass | marimba          | 72    |
+| 4 Bell bakery              | Big Rusty; triangle, glass ding, sleigh bells, hand bell            | hand chimes           | Sneakybass  | vibes            | 90    |
 
 ### City rooftops
 
 A block of four buildings has 16 lit windows, each in its pad's colour, with a cat, a kid, a plant or a DJ inside. A hit lights a window up at once, and whoever is inside dances. A train crosses the bridge at the back on the first beat of each bar, and pigeons on the window sills bob to the beat. Left alone, the windows dim one by one and a pigeon coos. The key is Bb minor (Db major pentatonic).
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Rooftop hip hop | boom bap; snap, scratch, tambourine, city | Pianet electric piano | Sneakybass as a sub | harmon-muted trumpet | 90 |
-| 2 Vinyl chops | Virtuosity lo-fi; side stick, vinyl pop, shaker, crackle | FM piano, short chopped stabs | Sneakybass | vibes | 96 |
-| 3 Muted horn | Big Rusty; side stick, snap, shaker, city | Pianet | double bass | harmon-muted trumpet | 76 |
-| 4 Pigeon party (the extra) | boom bap; pigeon coo, scratch, tambourine, train | marimba | Sneakybass as a sub | harmon-muted trumpet | 92 |
+| Sound                      | Drums and pads 5–8                                       | Chords                        | Bass                | Lead (keys mode)     | Tempo |
+| -------------------------- | -------------------------------------------------------- | ----------------------------- | ------------------- | -------------------- | ----- |
+| 1 Rooftop hip hop          | boom bap; snap, scratch, tambourine, city                | Pianet electric piano         | Sneakybass as a sub | harmon-muted trumpet | 90    |
+| 2 Vinyl chops              | Virtuosity lo-fi; side stick, vinyl pop, shaker, crackle | FM piano, short chopped stabs | Sneakybass          | vibes                | 96    |
+| 3 Muted horn               | Big Rusty; side stick, snap, shaker, city                | Pianet                        | double bass         | harmon-muted trumpet | 76    |
+| 4 Pigeon party (the extra) | boom bap; pigeon coo, scratch, tambourine, train         | marimba                       | Sneakybass as a sub | harmon-muted trumpet | 92    |
 
 The muted trumpet is from sgossner's (the VCSL author's) CC0 pack on Freesound.
 
@@ -231,12 +231,12 @@ The recipes for these scenes (and the two below) share `tools/kit-builder/recipe
 
 Sixteen spots on the ice under the northern lights: eight ice holes and eight snow mounds, each glowing in its pad's colour. A polar bear and her cub belly-slide to whichever spot is hit (never both on one spot). A hit on a hole splashes, a fish leaps out and the bear catches it. The aurora curtains ripple and brighten with the beat. Left alone, the bears curl up asleep and now and then a fish splashes in a hole. The key is F# minor (A major pentatonic).
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Aurora bells | brushes; ice tap, snow crunch, shaker, wind | Gentlekeys (glassy) | space bass as a sub | hand chimes | 80 |
-| 2 Warm igloo | Virtuosity lo-fi; side stick, snow crunch, shaker, wind | FM piano | Sneakybass | vibes | 88 |
-| 3 Deep snow | boom bap; ice tap, snow crunch, tambourine, wind | Juno pad | space bass | bell pad | 72 |
-| 4 Ice band (the extra) | boom bap; ice tap, ice crack, snow crunch, splash | hand chimes | double bass | hand chimes | 86 |
+| Sound                  | Drums and pads 5–8                                      | Chords              | Bass                | Lead (keys mode) | Tempo |
+| ---------------------- | ------------------------------------------------------- | ------------------- | ------------------- | ---------------- | ----- |
+| 1 Aurora bells         | brushes; ice tap, snow crunch, shaker, wind             | Gentlekeys (glassy) | space bass as a sub | hand chimes      | 80    |
+| 2 Warm igloo           | Virtuosity lo-fi; side stick, snow crunch, shaker, wind | FM piano            | Sneakybass          | vibes            | 88    |
+| 3 Deep snow            | boom bap; ice tap, snow crunch, tambourine, wind        | Juno pad            | space bass          | bell pad         | 72    |
+| 4 Ice band (the extra) | boom bap; ice tap, ice crack, snow crunch, splash       | hand chimes         | double bass         | hand chimes      | 86    |
 
 I tried the VCSL glockenspiel for the bells, but its pitch couldn't be measured reliably, so hand chimes play the lead instead.
 
@@ -244,12 +244,12 @@ I tried the VCSL glockenspiel for the bells, but its pitch couldn't be measured 
 
 A bright jungle with 16 homes: baskets, branches and rocks, each with a little snake in its pad's colour. A hit makes that snake pop up out of its basket, drop and uncoil from its branch, or peek over its rock. One long stripy snake winds across the jungle, its head gliding to the gaps beside each spot that plays, so it never sits on a home. Round heads, big eyes, a flicking tongue, no fangs. Left alone, the snakes doze, and now and then one peeks out with a soft hiss. The key is C# minor (E major pentatonic).
 
-| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
-|---|---|---|---|---|---|
-| 1 Jungle groove | cajon and shakers; bongo, conga, low bongo, jungle | marimba | Sneakybass plucked, bouncy | alto recorder (the flute) | 92 |
-| 2 Kalimba river | Virtuosity lo-fi; bongo, conga slap, shaker, jungle | kalimba | double bass | kalimba | 98 |
-| 3 Flute trail | brushes; frame drum, tumba, shaker, jungle | FM piano | Sneakybass | alto recorder | 76 |
-| 4 Hiss band (the extra) | boom bap; soft hiss, conga, shaker, jungle | marimba | Sneakybass plucked | alto recorder | 94 |
+| Sound                   | Drums and pads 5–8                                  | Chords   | Bass                       | Lead (keys mode)          | Tempo |
+| ----------------------- | --------------------------------------------------- | -------- | -------------------------- | ------------------------- | ----- |
+| 1 Jungle groove         | cajon and shakers; bongo, conga, low bongo, jungle  | marimba  | Sneakybass plucked, bouncy | alto recorder (the flute) | 92    |
+| 2 Kalimba river         | Virtuosity lo-fi; bongo, conga slap, shaker, jungle | kalimba  | double bass                | kalimba                   | 98    |
+| 3 Flute trail           | brushes; frame drum, tumba, shaker, jungle          | FM piano | Sneakybass                 | alto recorder             | 76    |
+| 4 Hiss band (the extra) | boom bap; soft hiss, conga, shaker, jungle          | marimba  | Sneakybass plucked         | alto recorder             | 94    |
 
 ### Mole band (a grid game)
 
@@ -290,7 +290,18 @@ Hold a scene picture for 1.5 s (a ring fills). It has three parts:
 The `kits.json` format (each `url` is relative to the list; `scene` and `colour` are optional):
 
 ```json
-{ "kits": [{ "id": "night-keys", "name": "Night keys", "version": 1, "url": "night-keys.zip", "scene": "frog-pond", "colour": "#b48cff" }] }
+{
+  "kits": [
+    {
+      "id": "night-keys",
+      "name": "Night keys",
+      "version": 1,
+      "url": "night-keys.zip",
+      "scene": "frog-pond",
+      "colour": "#b48cff"
+    }
+  ]
+}
 ```
 
 Make a kit zip from a built kit folder, optionally with its beat:
@@ -320,15 +331,15 @@ The home bank (middle dot) holds the character's kit. The three banks above and 
 
 The panel on the left matches the SK12: two knobs across, four high, knob 1 bottom left. The numbers are shown, the printed words on the SK12 are not used.
 
-| Knob | Does |
-|---|---|
-| 1 | the sound: a step every 3 clicks (clockwise up, anticlockwise down, stopping at the first and last), showing its number in its colour (changes at the end of the bar, as the buttons do) |
-| 2 | the sequence A–D: a step every 3 clicks, stopping at A and D, showing its letter (changes at the end of the bar) |
-| 3 | pitch of the selected pad, ±12 semitones |
-| 4 | echo of the selected pad, timed to the beat |
-| 5 / 6 | start / end of the selected pad's sound (trim). The white lines on the waveform can be dragged too. |
-| 7 | volume of the selected pad, −24 to +6 dB |
-| 8 | filter of the selected pad: left darker (low-pass), right thinner (high-pass) |
+| Knob  | Does                                                                                                                                                                                     |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1     | the sound: a step every 3 clicks (clockwise up, anticlockwise down, stopping at the first and last), showing its number in its colour (changes at the end of the bar, as the buttons do) |
+| 2     | the sequence A–D: a step every 3 clicks, stopping at A and D, showing its letter (changes at the end of the bar)                                                                         |
+| 3     | pitch of the selected pad, ±12 semitones                                                                                                                                                 |
+| 4     | echo of the selected pad, timed to the beat                                                                                                                                              |
+| 5 / 6 | start / end of the selected pad's sound (trim). The white lines on the waveform can be dragged too.                                                                                      |
+| 7     | volume of the selected pad, −24 to +6 dB                                                                                                                                                 |
+| 8     | filter of the selected pad: left darker (low-pass), right thinner (high-pass)                                                                                                            |
 
 Dials 1 and 2 choose what plays. The pad-coloured dials affect the selected pad, which is the last one played. Each beat plays at its own tempo and swing; there are no knobs for them. `<` `>` change the scene.
 
@@ -340,4 +351,4 @@ Dials 1 and 2 choose what plays. The pad-coloured dials affect the selected pad,
 
 ## Hosting (GitHub Pages)
 
-No build step. In the repo's Settings, open Pages, choose "Deploy from a branch", then `main` and `/ (root)`. The app is then at <https://gcoulby.github.io/beat-garden/> (after renaming the repo from `smc-sample` to `beat-garden`; GitHub redirects the old repo URL, but not the old Pages URL). `.nojekyll` stops Jekyll from skipping any files. Pages serves https, so MIDI and the microphone work. The social card, icons, search metadata (description, keywords, canonical link, schema.org `WebApplication`) are set in `index.html`, with `manifest.webmanifest`, `robots.txt` and `sitemap.xml` alongside. After the first deploy, you can add the site to Google Search Console and submit the sitemap. Suggested repo topics: `beat-maker`, `sampler`, `web-audio`, `web-midi`, `music-education`, `kids`, `lo-fi`, `hip-hop`, `midi-controller`. Free Pages needs a public repo. The app loads each scene from the site, so for now it needs a connection on first visit (there is no service worker yet).
+No build step. Pages is set to "GitHub Actions", and `.github/workflows/pages.yml` publishes the repo root on every push to `main` (or run it by hand from the Actions tab). The app is at <https://gcoulby.github.io/beat-garden/>. Pages serves https, so MIDI and the microphone work. The social card, icons, search metadata (description, keywords, canonical link, schema.org `WebApplication`) are set in `index.html`, with `manifest.webmanifest`, `robots.txt` and `sitemap.xml` alongside. After the first deploy, you can add the site to Google Search Console and submit the sitemap. Suggested repo topics: `beat-maker`, `sampler`, `web-audio`, `web-midi`, `music-education`, `kids`, `lo-fi`, `hip-hop`, `midi-controller`. Free Pages needs a public repo. The app loads each scene from the site, so for now it needs a connection on first visit (there is no service worker yet).
