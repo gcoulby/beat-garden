@@ -48,10 +48,10 @@ export class Koi extends SceneView {
     });
     // the pond: a soft rounded shape a little larger than the grid
     const m = c * 0.45;
-    this.pond = { x: Math.max(8, this.gx - m * 1.6), y: 4, w: 0, h: 0 };
+    this.pond = { x: Math.max(8, this.gx - m * 1.6), y: 18, w: 0, h: 0 };
     this.pond.w = Math.min(this.w - 16, 4 * c + m * 3.2); this.pond.x = (this.w - this.pond.w) / 2;
-    this.pond.h = Math.min(this.h - 8, this.gy + 4 * c + m * 0.9);
-    for (const f of this.fish || []) { f.x = clamp(f.x, this.pond.x + 20, this.pond.x + this.pond.w - 20); f.y = clamp(f.y, 20, this.pond.h - 10); this.resetSpine(f); }
+    this.pond.h = Math.min(this.h - 8, this.gy + 4 * c + m * 0.9) - this.pond.y;
+    for (const f of this.fish || []) { f.x = clamp(f.x, this.pond.x + 20, this.pond.x + this.pond.w - 20); f.y = clamp(f.y, this.pond.y + 20, this.pond.y + this.pond.h - 10); this.resetSpine(f); }
     this.buildSprites();
     this.buildBackground();
   }

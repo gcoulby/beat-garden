@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js`, `app/sea.js`, `app/space.js`, `app/bakery.js`, `app/roof.js`, `app/polar.js` and `app/snake.js` draw each scene. `app/moles.js` is the Mole band game.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js`, `app/sea.js`, `app/space.js`, `app/bakery.js`, `app/roof.js`, `app/polar.js` and `app/snake.js` draw each scene. `app/moles.js`, `app/echo.js` and `app/fireflies.js` are the games.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -237,6 +237,23 @@ The mole picture sits after the scene pictures. Tap it for 16 molehills in the g
 - **Speed:** knob 3 (printed "tempo" on the SK12, a step every 3 clicks) or the buttons beside the gauge step the speed from 0.7× to 1.3× the sound's tempo. The gauge runs from a snail to a hare. A change applies straight away, even mid-round.
 - **Timing window:** a mole can be bopped from half a beat early to most of a beat late, which allows for Bluetooth latency.
 - **Other controls:** between rounds every hill plays its note. Play (or Space) starts a round or stops one. Tapping any scene picture, `<` `>` or the arrow keys (or Escape) go back to the music.
+
+### Echo frogs (a copy-me game)
+
+The frog picture after the mole one. Press play and the frogs sing a short phrase, each one jumping up and puffing its throat as it sings. An ear shows at the top while they sing, then a pointing hand for her turn, with a dot for each note. She plays it back on the pads. Get it right and the frogs cheer and the phrase grows by one note. Play a wrong pad and they just sing it again. After two goes at the same phrase, the next frog glows as a hint. Nine seconds of nothing and they sing it again. No fail sound, no lives, no end: play stops it.
+
+- **Starts small:** 4 frogs are awake in the middle of the pond. At five notes 8 are awake, and at eight notes all 16 (sleeping frogs snore little z's). This follows EXTENSIONS.md's open question: try 4 pads before all 16.
+- **The notes** are the current sound's keys set, like Mole band. The speed gauge (knob 3) sets how fast they sing.
+- **Her best phrase** is kept. When she beats it, a frog-to-D button appears beside play with the number of notes. Pressing it puts the phrase into sequence D of the sound she came from, as the tune on eighth notes (the old tune parts in D come out). Undo or the star on the music screen brings the old D back.
+
+### Firefly catch (a timing game)
+
+The jar picture. A summer night with 16 flowers, one per pad. Press play: a bar of drums counts in, then fireflies drift in and hover over flowers, glowing brighter until a ring lands on the beat. Catch one (hit its pad) and it sings its note and zips into a jar. Six fill a jar, and each full jar brings in another part of the song: drums only at first, then the bass, then the chords, then everything. The pictures beside the jars show what each one brings. Four full jars and the band plays two more bars, then one to three stars. Missed fireflies float away; nothing is ever lost.
+
+- **The song** is the current sound's fullest beat (D). The fireflies' tune is made fresh each round, a two-bar idea moved up and down, in the keys set.
+- **It adapts** like Mole band (more fireflies after three stars, fewer after one). Same timing window and speed gauge, and a speed change applies mid-round.
+
+Top left shows one picture at a time, between `<` and `>` buttons drawn like the SK12's, with its name and a Scene or Game tag underneath. `<` `>` (on screen, on the SK12 or the arrow keys) go through the 12 scenes, then the 3 games, then round again. A long press on the picture opens grown-up settings.
 
 ### Grown-up settings
 

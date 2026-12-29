@@ -15,6 +15,8 @@ import { Roof } from './roof.js';
 import { Polar } from './polar.js';
 import { Snake } from './snake.js';
 import { MoleBand, SPEEDS } from './moles.js';
+import { EchoFrogs } from './echo.js';
+import { FireflyCatch } from './fireflies.js';
 import { Panel } from './panel.js';
 import { Edits } from './edits.js';
 import { Beat } from './beat.js';
@@ -51,8 +53,15 @@ let mode = 'play', sel = 0, bpm = 80, swing = 0.5;
 const visualQueue = [];
 const liveQueue = [];
 // Mole band, the grid game: while it is open it has the screen, the pads and the play button.
+// The grid games sit after the scene pictures. One is open at a time (gaming); game is that one.
 const moles = new MoleBand(engine, $('#pond'));
-let gaming = false;
+const echo = new EchoFrogs(engine, $('#pond'));
+const GAMES = [
+  { id: 'moles', name: 'Mole band', icon: 'mole', game: moles },
+  { id: 'echo', name: 'Echo frogs', icon: 'echo', game: echo },
+  { id: 'fireflies', name: 'Firefly catch', icon: 'firefly', game: new FireflyCatch(engine, $('#pond')) },
+];
+let gaming = false, gameId = null, game = moles;
 
 // What the pads play ("view"): the home bank (0, the character's kit), one of the SK12's other banks
 // (−3…+3, spaces for her own sounds, shared by all characters), or in keys mode a keys set of the
@@ -254,8 +263,14 @@ function renderCharButtons() {
 let longPressAt = -Infinity;
 function buildSceneButtons() {
   $('#scenes').innerHTML = sceneInfo.map(sc => `<button class="scene" data-id="${sc.id}" aria-label="${sc.name}">${ICONS[sc.icon] || ICONS.frog}<i class="hold"></i></button>`).join('')
-    + `<button class="game" aria-label="Mole band">${ICONS.mole}</button>`;
-  $('#scenes .game').addEventListener('click', () => openGame());
+    + GAMES.map(gm => `<button class="game" data-game="${gm.id}" aria-label="${gm.name}">${ICONS[gm.icon]}</button>`).join('')
+    + `<button class="step next" aria-label="Next scene">${ICONS.right}</button>`;
+  // Only the current picture shows, between < and > (like the SK12's own buttons): a small corner, not a row.
+  $('#scenes').insertAdjacentHTML('afterbegin', `<button class="step prev" aria-label="Previous scene">${ICONS.left}</button>`);
+  $('#scenes').insertAdjacentHTML('beforeend', `<div class="label"><b></b><i></i></div>`);
+  $('#scenes .prev').addEventListener('click', () => { view?.touch(); stepScene(-1); });
+  $('#scenes .next').addEventListener('click', () => { view?.touch(); stepScene(1); });
+  $('#scenes').querySelectorAll('.game').forEach(b => b.addEventListener('click', () => openGame(b.dataset.game)));
   $('#scenes').querySelectorAll('.scene').forEach(b => {
     longPress(b, 1500, () => { longPressAt = performance.now(); openSettings({ onClose: changed => { if (changed) location.reload(); } }); });
     b.addEventListener('click', () => { if (performance.now() - longPressAt < 800) return; closeGame(); view?.touch(); switchScene(b.dataset.id); });
@@ -266,7 +281,11 @@ function renderSceneButtons() {
     b.classList.toggle('cur', b.dataset.id === scene?.id && !gaming);
     b.classList.toggle('loading', b.dataset.id === switching);
   });
-  $('#scenes .game')?.classList.toggle('cur', gaming);
+  document.querySelectorAll('#scenes .game').forEach(b => b.classList.toggle('cur', gaming && b.dataset.game === gameId));
+  // Under the picture: its name, and whether it is a scene or a game.
+  const gm = gaming && GAMES.find(x => x.id === gameId), sc = sceneInfo.find(x => x.id === (switching || scene?.id));
+  const label = $('#scenes .label');
+  if (label) { label.querySelector('b').textContent = gm ? gm.name : sc?.name || ''; label.querySelector('i').textContent = gm ? 'Game' : 'Scene'; label.classList.toggle('is-game', !!gm); }
 }
 
 function setTempo(b) {
@@ -279,13 +298,13 @@ function setSwing(v) {
   seq.swing = swing;
 }
 
-// < > (and the arrow keys) walk along the pictures at the top left: the scenes, then the game.
+// < > (and the arrow keys) walk along the pictures at the top left: the scenes, then the games.
 function stepScene(d) {
   if (!ready) return;
-  const slots = [...sceneInfo.map(s => s.id), 'game'];
-  const k = slots.indexOf(gaming ? 'game' : switching || scene.id);
+  const slots = [...sceneInfo.map(s => s.id), ...GAMES.map(gm => 'game:' + gm.id)];
+  const k = slots.indexOf(gaming ? 'game:' + gameId : switching || scene.id);
   const to = slots[(((k + d) % slots.length) + slots.length) % slots.length];
-  if (to === 'game') openGame();
+  if (to.startsWith('game:')) openGame(to.slice(5));
   else { closeGame(); view.touch(); switchScene(to); }
 }
 
@@ -524,7 +543,7 @@ $('#recTools .orig').addEventListener('click', () => { recSnapped.delete(seq.cur
 // ------------------------------------------------------------------ pads (sound first, then pictures)
 function pressPad(i, vel = 1, padBank = bank) {
   if (!ready) return;
-  if (gaming) { moles.hit(i, vel); return; }
+  if (gaming) { game.hit(i, vel); return; }
   // The SK12 says which bank it is on; keys mode applies to its home bank.
   const view = padBank === 0 && keysSlot ? keysSlot : padBank;
   if (view !== bank) { if (typeof padBank === 'number' && padBank !== 0) keysSlot = null; setView(view); }
@@ -546,7 +565,7 @@ function pressPad(i, vel = 1, padBank = bank) {
 
 $('#pond').addEventListener('pointerdown', e => {
   engine.resume();
-  if (gaming) { const i = moles.padAt(e.clientX, e.clientY); if (i >= 0) moles.hit(i, 0.9); return; }
+  if (gaming) { const i = game.padAt(e.clientX, e.clientY); if (i >= 0) game.hit(i, 0.9); return; }
   if (sampling?.via === 'mouse' && sampling.pad >= 0) { endSampling(); return; }
   const i = view.padAt(e.clientX, e.clientY);
   if (i >= 0) pressPad(i, 0.9);
@@ -645,7 +664,7 @@ addEventListener('keydown', e => {
   if (!ready) return;
   if (gaming) {
     if (e.code in KEYS) { pressPad(KEYS[e.code], 0.9); e.preventDefault(); }
-    else if (k === ' ' || k === 'enter') { moles.toggle(); e.preventDefault(); }
+    else if (k === ' ' || k === 'enter') { game.toggle(); e.preventDefault(); }
     else if (k === 'escape') closeGame();
     else if (k === 'arrowright') { stepScene(1); e.preventDefault(); }
     else if (k === 'arrowleft') { stepScene(-1); e.preventDefault(); }
@@ -668,26 +687,33 @@ addEventListener('keyup', e => { if (e.key === 'Shift' && sampling?.via === 'key
 addEventListener('pointermove', e => { if (sampling?.via === 'key' && !e.shiftKey) endSampling(); });   // missed keyup
 addEventListener('blur', () => { if (sampling?.via === 'key') endSampling(); });
 
-// ------------------------------------------------------------------ Mole band
-// Its picture sits with the scenes' and opens it like a scene, with this sound's beat and keys. A round
+// ------------------------------------------------------------------ the games
+// Their pictures sit with the scenes' and open like a scene, with this sound's beat and keys. A round
 // starts when she presses play. Tapping any scene picture goes back to the music, as normal.
-function openGame() {
-  if (!ready || gaming) return;
+function openGame(id = 'moles') {
+  if (!ready || (gaming && gameId === id)) return;
+  const gm = GAMES.find(x => x.id === id);
+  if (!gm) return;
+  if (gaming) game.close();
+  game = gm.game; gameId = id;
   view.touch();
   if (sampling) cancelSampling();
   setRecording(false);
   if (seq.playing) setPlaying(false);
   gaming = true;
   document.body.classList.add('gaming');
-  moles.start({ kit: kits[charIndex], project, bpm, swing });
+  game.start({ kit: kits[charIndex], project, bpm, swing });
   placeHud();
   renderGameGo();
+  renderSpeed(false);
+  renderKeep();
   renderSceneButtons();
 }
 function closeGame() {
   if (!gaming) return;
-  moles.close();
-  gaming = false;
+  game.close();
+  gaming = false; gameId = null;
+  renderKeep();
   document.body.classList.remove('gaming');
   engine.setTempo(bpm);
   view.resize();
@@ -695,15 +721,40 @@ function closeGame() {
   renderSceneButtons();
 }
 /** The game's row of tune dots goes to the right of the scene pictures. */
-function placeHud() { if (moles.view) moles.view.hudLeft = $('#scenes').getBoundingClientRect().right + 16; }
+function placeHud() { if (game.view) game.view.hudLeft = $('#scenes').getBoundingClientRect().right + 16; }
 addEventListener('resize', placeHud);
 function renderGameGo() {
   const b = $('#gameGo');
-  b.innerHTML = moles.playing ? ICONS.stop : ICONS.play;
-  b.classList.toggle('on', moles.playing);
-  b.classList.toggle('ready', !moles.playing);
+  b.innerHTML = game.playing ? ICONS.stop : ICONS.play;
+  b.classList.toggle('on', game.playing);
+  b.classList.toggle('ready', !game.playing);
 }
-moles.onChange = renderGameGo;
+for (const gm of GAMES) { gm.game.onChange = renderGameGo; gm.game.onSpeed = () => renderSpeed(true); }
+
+// Echo frogs keeps her longest phrase. This button (a frog on a D) puts it into sequence D of the
+// sound she is on, as the melody: undo and the star on the music screen bring the old D back.
+echo.onBest = () => renderKeep();
+function renderKeep() {
+  const b = echo.best, show = gaming && gameId === 'echo' && b && !b.kept;
+  $('#gameKeep').classList.toggle('show', !!show);
+  if (show) $('#gameKeep .n').textContent = b.len;
+}
+function keepPhrase() {
+  const b = echo.best;
+  if (!b || !beat) return;
+  const id = beat.sequences.D ? 'D' : seq.current, slot = kits[charIndex].setKits?.keys ? 'keys' : kits[charIndex].setKits?.lead ? 'lead' : null;
+  if (!slot) return;
+  beat.snapshot(id);
+  const steps = beat.sequences[id].steps;
+  for (let i = 0; i < steps.length; i++) steps[i] = steps[i].filter(h => (h.bank ? h.bank !== 'keys' && h.bank !== 'lead' : kits[charIndex].byPad[h.pad]?.role !== 'melody'));   // her phrase is the tune
+  b.phrase.forEach((pad, k) => { if (k * 2 < steps.length) steps[k * 2].push({ pad, vel: 0.8, nudge: 0, bank: slot }); });
+  beat.mine.add(id); beat.save();
+  echo.markKept();
+  const k = $('#gameKeep'); k.classList.add('kept');
+  setTimeout(() => { k.classList.remove('kept'); renderKeep(); }, 900);
+}
+$('#gameKeep').insertAdjacentHTML('afterbegin', ICONS.keep);
+$('#gameKeep').addEventListener('click', keepPhrase);
 
 // The game's speed: knob 3 (printed "tempo" on the SK12) or these buttons step it; a gauge from a snail to a hare shows it.
 function buildGauge() {
@@ -723,7 +774,7 @@ function buildGauge() {
   $('#gameSpeed .faster').innerHTML = ICONS.right;
 }
 function renderSpeed(poke) {
-  const n = SPEEDS.length, k = moles.speed;
+  const n = SPEEDS.length, k = game.speed;
   $('#gameSpeed .needle').style.transform = `rotate(${((k + 0.5) / n - 0.5) * 180}deg)`;
   document.querySelectorAll('#gameSpeed .seg').forEach(s => s.style.opacity = +s.dataset.k <= k ? 1 : 0.25);
   $('#gameSpeed .slower').disabled = k === 0;
@@ -732,10 +783,9 @@ function renderSpeed(poke) {
 }
 buildGauge();
 renderSpeed(false);
-moles.onSpeed = () => renderSpeed(true);
-$('#gameSpeed .slower').addEventListener('click', () => moles.setSpeed(-1));
-$('#gameSpeed .faster').addEventListener('click', () => moles.setSpeed(1));
-$('#gameGo').addEventListener('click', () => moles.toggle());
+$('#gameSpeed .slower').addEventListener('click', () => game.setSpeed(-1));
+$('#gameSpeed .faster').addEventListener('click', () => game.setSpeed(1));
+$('#gameGo').addEventListener('click', () => game.toggle());
 
 // ------------------------------------------------------------------ SK12
 // Knobs 1-8 are CC 30-37. Their counters stop at 0 and 127, so Encoders keeps them centred
@@ -757,14 +807,14 @@ midi = connectSK12({
     if (cc >= KNOB_CC && cc < KNOB_CC + 8) {
       const k = cc - KNOB_CC, d = encoders.delta(cc, v, port);
       if (!d || !ready) return;
-      if (gaming) { if (k === GAME_SPEED_KNOB) stepped('speed', d, s => moles.setSpeed(s)); return; }
+      if (gaming) { if (k === GAME_SPEED_KNOB) stepped('speed', d, s => game.setSpeed(s)); return; }
       panel.poke(k); turnKnob(k, d);
       return;
     }
     if (!ready) return;
     if (gaming) {
       if (v < 64) return;
-      if (cc === CC_PLAY) moles.toggle();
+      if (cc === CC_PLAY) game.toggle();
       else if (cc === CC_PREV || cc === CC_NEXT) stepScene(cc === CC_NEXT ? 1 : -1);
       return;
     }
@@ -781,7 +831,7 @@ let last = performance.now();
 function frame(ms) {
   const now = ms / 1000, dt = Math.min(0.05, (ms - last) / 1000);
   last = ms;
-  if (gaming) { liveQueue.length = 0; visualQueue.length = 0; moles.frame(now, dt); requestAnimationFrame(frame); return; }
+  if (gaming) { liveQueue.length = 0; visualQueue.length = 0; game.frame(now, dt); requestAnimationFrame(frame); return; }
   if (liveQueue.length) { view.hit([...new Set(liveQueue.splice(0))], true); }
   const heard = engine.now - engine.latency;
   while (visualQueue.length && visualQueue[0].t <= heard) {
@@ -801,4 +851,4 @@ requestAnimationFrame(frame);
 load().catch(e => console.error(e));
 
 // Hook for the automated browser test only.
-if (location.hash === '#test') window.__t = { get pond() { return view; }, get scene() { return scene; }, switchScene, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, stepScene, encoders, get beat() { return beat; }, get project() { return project; }, get charIndex() { return charIndex; }, get pendingChar() { return pendingChar; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, get bankKits() { return bankKits; }, pressPad, get recording() { return recording; }, moles, openGame, closeGame, get gaming() { return gaming; } };
+if (location.hash === '#test') window.__t = { get pond() { return view; }, get scene() { return scene; }, switchScene, panel, engine, mic, seq, get edits() { return edits; }, kit, get sel() { return sel; }, get bpm() { return bpm; }, get swing() { return swing; }, K, turnKnob, stepScene, encoders, get beat() { return beat; }, get project() { return project; }, get charIndex() { return charIndex; }, get pendingChar() { return pendingChar; }, setKeys, cycleKeys, get keysSlot() { return keysSlot; }, get bank() { return bank; }, setBank, get bankKits() { return bankKits; }, pressPad, get recording() { return recording; }, moles, echo, get game() { return game; }, get gameId() { return gameId; }, openGame, closeGame, get gaming() { return gaming; }, keepPhrase };

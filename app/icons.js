@@ -2,6 +2,22 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Game: Echo frogs (a frog singing a note on a lily pad)
+  echo: svg('<circle cx="32" cy="32" r="30" fill="#1d5c6e"/><ellipse cx="30" cy="46" rx="22" ry="8" fill="#4f9d5a"/><path d="M30 46 L52 42" stroke="#1d5c6e" stroke-width="3"/>'
+    + '<ellipse cx="30" cy="38" rx="14" ry="10" fill="#5cb85c"/><circle cx="23" cy="28" r="5" fill="#5cb85c"/><circle cx="37" cy="28" r="5" fill="#5cb85c"/>'
+    + '<circle cx="23" cy="28" r="3.2" fill="#fff"/><circle cx="37" cy="28" r="3.2" fill="#fff"/><circle cx="23.5" cy="28.5" r="1.8" fill="#1b1418"/><circle cx="37.5" cy="28.5" r="1.8" fill="#1b1418"/>'
+    + '<ellipse cx="30" cy="40" rx="6" ry="4.5" fill="#ffe9d2"/><ellipse cx="30" cy="35" rx="3" ry="2.2" fill="#7a2638"/>'
+    + '<ellipse cx="48" cy="20" rx="3.6" ry="2.8" fill="#ffd23f" transform="rotate(-20 48 20)"/><rect x="50.6" y="9" width="1.8" height="11" fill="#ffd23f"/><path d="M52 9 Q57 11 55 15" stroke="#ffd23f" stroke-width="1.8" fill="none"/>'),
+  // Game: Firefly catch (a glowing firefly by a jar under the moon)
+  firefly: svg('<circle cx="32" cy="32" r="30" fill="#232760"/><circle cx="18" cy="16" r="5" fill="#fff3c4"/><circle cx="21" cy="14" r="4.5" fill="#232760"/>'
+    + '<rect x="30" y="30" width="20" height="24" rx="5" fill="rgba(200,230,255,.25)" stroke="#dcefff" stroke-width="2"/><rect x="31" y="26" width="18" height="5" rx="2" fill="#d9a441"/>'
+    + '<circle cx="40" cy="44" r="7" fill="#e9ff70" opacity=".45"/><circle cx="37" cy="46" r="2" fill="#f4ffb0"/><circle cx="43" cy="40" r="2" fill="#f4ffb0"/><circle cx="41" cy="49" r="1.6" fill="#f4ffb0"/>'
+    + '<circle cx="18" cy="38" r="10" fill="#e9ff70" opacity=".35"/><ellipse cx="13" cy="33" rx="5" ry="3" fill="#dce9ff" opacity=".8" transform="rotate(-30 13 33)"/><ellipse cx="23" cy="33" rx="5" ry="3" fill="#dce9ff" opacity=".8" transform="rotate(30 23 33)"/>'
+    + '<circle cx="18" cy="34" r="3" fill="#3a3040"/><ellipse cx="18" cy="40" rx="3.4" ry="4.4" fill="#e9ff70"/>'),
+  // Keep my tune: a frog's note going into sequence D
+  keep: svg('<circle cx="22" cy="34" r="16" fill="#5cb85c"/><circle cx="16" cy="22" r="5" fill="#5cb85c"/><circle cx="28" cy="22" r="5" fill="#5cb85c"/><circle cx="16" cy="22" r="2.6" fill="#fff"/><circle cx="28" cy="22" r="2.6" fill="#fff"/><circle cx="16.4" cy="22.4" r="1.4" fill="#1b1418"/><circle cx="28.4" cy="22.4" r="1.4" fill="#1b1418"/><path d="M16 38 Q22 42 28 38" stroke="#1f4a22" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
+    + '<path d="M36 34 H44" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M41 29 L46 34 L41 39" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    + '<circle cx="54" cy="34" r="9" fill="#fff"/><text x="54" y="38.5" font-family="system-ui,sans-serif" font-weight="800" font-size="13" text-anchor="middle" fill="#1d2a33">D</text>'),
   // Scene: space station (an alien waving from a porthole, with a ringed planet)
   space: svg('<circle cx="32" cy="32" r="30" fill="#1a1440"/><circle cx="12" cy="14" r="1.4" fill="#fff"/><circle cx="52" cy="10" r="1.2" fill="#fff"/><circle cx="56" cy="50" r="1.3" fill="#fff"/>'
     + '<circle cx="50" cy="20" r="7" fill="#ff9fb7"/><ellipse cx="50" cy="20" rx="12" ry="3" fill="none" stroke="#ffe0b0" stroke-width="1.6" transform="rotate(-20 50 20)"/>'
