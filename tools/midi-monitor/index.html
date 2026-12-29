@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SK12 MIDI monitor</title>
+<style>
+  :root {
+    --bg: #14161b; --panel: #1c1f26; --line: #2c313b; --text: #e7e9ee; --dim: #8b93a3;
+    --usb: #3d9bff; --bt: #b36bff; --other: #e0c050; --unl: #c9ced8;
+    --ok: #3ccf7a; --warn: #ffb340; --bad: #ff5d5d;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, system-ui, sans-serif; background: var(--bg); color: var(--text); }
+  header { padding: 12px 20px; display: flex; gap: 16px; align-items: center; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  h1 { font-size: 18px; margin: 0; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .07em; color: var(--dim); margin: 0 0 10px; font-weight: 600; }
+  h3 { font-size: 13px; margin: 14px 0 6px; color: var(--dim); font-weight: 600; }
+  main { display: grid; grid-template-columns: minmax(440px, 1fr) minmax(440px, 1fr); gap: 16px; padding: 16px 20px 40px; }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; min-width: 0; }
+  .wide { grid-column: 1 / -1; }
+  button, select, input, textarea { font: inherit; color: var(--text); background: #262a33; border: 1px solid #3a404c; border-radius: 6px; padding: 5px 10px; }
+  button { cursor: pointer; }
+  button:hover { background: #2f3440; }
+  button.primary { background: #2d6cdf; border-color: #2d6cdf; }
+  button.danger { border-color: #7a3434; }
+  input[type=number] { width: 80px; }
+  textarea { width: 100%; min-height: 70px; resize: vertical; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+  .dim { color: var(--dim); }
+  .small { font-size: 12px; }
+  .chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line); }
+  .chip.ok { color: var(--ok); border-color: #285e3f; }
+  .chip.bad { color: var(--bad); border-color: #6a2f2f; }
+  .chip.warn { color: var(--warn); border-color: #6a5326; }
+  #status { margin-left: auto; }
+  details.help { background: #1a2230; border: 1px solid #2a3a55; border-radius: 10px; padding: 10px 14px; }
+  details.help summary { cursor: pointer; font-weight: 600; }
+  details.help ol { margin: 8px 0 4px 18px; padding: 0; }
+  details.help li { margin: 4px 0; }
+
+  /* Ports */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--dim); font-weight: 600; font-size: 12px; }
+  td.num { font-variant-numeric: tabular-nums; }
+  tr.unexpected td { color: var(--warn); }
+  .lab { font-weight: 600; }
+  .lab.usb { color: var(--usb); } .lab.bt { color: var(--bt); } .lab.other { color: var(--other); } .lab.unl { color: var(--unl); }
+
+  /* Hardware view */
+  .hw { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: start; }
+  .pads { display: grid; grid-template-columns: repeat(4, 74px); grid-template-rows: repeat(4, 74px); gap: 8px; }
+  .pad { position: relative; border-radius: 10px; border: 2px solid #343a46; background: #22262e; padding: 0; color: var(--text); overflow: hidden; }
+  .pad::before { content: ""; position: absolute; inset: 0; background: var(--c, #fff); opacity: 0; transition: opacity .25s; }
+  .pad.held::before { opacity: calc(.25 + .75 * var(--vel, 1)); transition: none; }
+  .pad.sent { border-color: #ff9a3d; box-shadow: 0 0 0 2px #ff9a3d55 inset; }
+  .pad .pn { position: absolute; left: 7px; top: 4px; font-weight: 700; font-size: 15px; }
+  .pad .pnote { position: absolute; right: 7px; top: 6px; font-size: 11px; color: var(--dim); }
+  .pad .pv { position: absolute; left: 7px; bottom: 5px; font-size: 12px; font-variant-numeric: tabular-nums; }
+  .pad > span { z-index: 1; }
+  .dots { position: absolute; right: 6px; bottom: 6px; display: flex; gap: 3px; z-index: 1; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .dot.usb { background: var(--usb); } .dot.bt { background: var(--bt); } .dot.other { background: var(--other); } .dot.unl { background: var(--unl); }
+  .knobs { display: grid; grid-template-columns: repeat(4, 76px); gap: 10px 12px; }
+  .knob { position: relative; text-align: center; padding-bottom: 4px; }
+  .dial { --a: 0deg; width: 52px; height: 52px; margin: 0 auto; border-radius: 50%;
+    background: conic-gradient(from -135deg, var(--c, var(--unl)) 0deg var(--a), #343a46 var(--a) 270deg, transparent 270deg); position: relative; }
+  .dial::after { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: var(--panel); }
+  .kv { font-variant-numeric: tabular-nums; font-weight: 700; margin-top: -34px; height: 30px; position: relative; }
+  .kl { font-size: 11px; color: var(--dim); margin-top: 4px; }
+  .knob .dots { position: static; justify-content: center; margin-top: 3px; height: 8px; }
+  .btns { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+  .hbtn { position: relative; width: 70px; height: 46px; border-radius: 8px; border: 2px solid #343a46; background: #22262e; text-align: center; font-size: 12px; padding-top: 4px; }
+  .hbtn b { display: block; font-size: 15px; }
+  .hbtn.down { background: var(--c, #fff); color: #111; }
+  .hbtn .dots { right: 4px; bottom: 4px; }
+  .progress { margin-top: 12px; }
+
+  /* Log */
+  #log { font: 12px/1.5 ui-monospace, Menlo, monospace; height: 330px; overflow: auto; background: #111318; border-radius: 6px; padding: 6px 8px; white-space: pre; }
+  #log .out { color: #ffb36b; }
+  #log .sys { color: var(--dim); }
+
+  /* Lights */
+  #testNow { font: 600 18px/1.3 ui-monospace, Menlo, monospace; background: #111318; border-radius: 6px; padding: 10px 12px; margin: 8px 0; min-height: 46px; }
+  #results li { margin: 2px 0; }
+  .note-safe { font-size: 12px; color: var(--ok); }
+</style>
+</head>
+<body>
+<header>
+  <h1>SK12 MIDI monitor</h1>
+  <span class="dim small">Grown-up tool. Sends only note on/off messages; never SysEx.</span>
+  <span id="status" class="chip">Starting…</span>
+  <button id="connectBtn" class="primary" hidden>Allow MIDI</button>
+</header>
+
+<main>
+  <details class="help wide" open>
+    <summary>How to run the test</summary>
+    <ol>
+      <li><b>USB:</b> plug the pad in. It should show up under Ports within a second.</li>
+      <li><b>Bluetooth:</b> open <i>Audio MIDI Setup</i> → <i>Window → Show MIDI Studio</i> → the Bluetooth button (“Configure Bluetooth”) → <i>Connect</i> next to the pad. It then appears here as another port.</li>
+      <li>Set each port's label to <b>USB</b> or <b>Bluetooth</b>. The page remembers the labels.</li>
+      <li>Press every pad, soft and then hard. Turn every knob fully left and fully right. Press every button: <code>&lt;</code>, <code>&gt;</code>, the three transport buttons, Shift and any bank or mode buttons. Do this once over USB only, once over Bluetooth only, then with both connected.</li>
+      <li>With <b>both</b> connected, hit pads for a while. The Latency panel compares when each hit arrives on each port.</li>
+      <li>Lights: pick an output port and work through the tests. Use the quick buttons to note what you saw. Run them once over USB and once over Bluetooth.</li>
+      <li>Click <b>Copy report</b> and paste it back to Claude.</li>
+    </ol>
+  </details>
+
+  <section>
+    <h2>Ports</h2>
+    <div id="ports" class="dim">Waiting for MIDI access…</div>
+  </section>
+
+  <section>
+    <h2>Latency (both connected)</h2>
+    <div id="latency" class="dim small">Connect the pad over USB and Bluetooth at once, then hit pads. Each hit that arrives on both ports is paired, and the gap between arrivals is measured.</div>
+  </section>
+
+  <section class="wide">
+    <h2>Pad as reported by spectalive/smc-pad (expected mapping)</h2>
+    <div class="hw">
+      <div>
+        <div class="pads" id="pads"></div>
+        <div class="small dim" style="margin-top:6px">Pads: notes <select id="padBase"><option value="36">36–51 (spectalive)</option><option value="52">52–67 (seen on our SK12)</option></select> ch 10. Pad 1 bottom left, assumed. Switches to 52–67 by itself if those notes arrive. Click a pad to send its note to the output in “Lights”.</div>
+      </div>
+      <div>
+        <div class="knobs" id="knobs"></div>
+        <div class="btns" id="btns"></div>
+        <div class="progress small" id="progress"></div>
+        <div class="small dim" style="margin-top:6px">Coloured dots mark which connection each control has been seen on. If something doesn't move here, check the table below: that shows what it really sends.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wide">
+    <div class="row" style="margin-top:0">
+      <h2 style="margin:0">Everything seen</h2>
+      <span class="dim small">One row per port, message type, channel and number. Orange rows don't match the expected mapping.</span>
+      <button id="resetBtn" class="danger" style="margin-left:auto">Reset</button>
+    </div>
+    <div id="seen" class="dim small" style="margin-top:8px">Nothing yet.</div>
+  </section>
+
+  <section>
+    <div class="row" style="margin-top:0">
+      <h2 style="margin:0">Live log</h2>
+      <label class="small"><input type="checkbox" id="showSys"> show clock / active sensing</label>
+      <label class="small"><input type="checkbox" id="pauseLog"> pause</label>
+      <button id="clearLog" style="margin-left:auto">Clear</button>
+    </div>
+    <div class="small dim" id="sysCounts"></div>
+    <div id="log"></div>
+  </section>
+
+  <section>
+    <h2>Lights: does an ordinary MIDI note light a pad?</h2>
+    <div class="note-safe">Only note on and note off are sent. No SysEx, no config or flash writes.</div>
+    <div class="row">
+      <label>Output <select id="outSel"></select></label>
+      <label>Channel <select id="chSel"></select></label>
+    </div>
+    <div class="row">
+      <label>Velocity <input type="range" id="vel" min="0" max="127" value="127"> <input type="number" id="velN" min="0" max="127" value="127"></label>
+    </div>
+    <div class="row">
+      <label>Turn off with <select id="offStyle">
+        <option value="noteoff">note off (0x8n)</option>
+        <option value="vel0">note on, velocity 0</option>
+      </select></label>
+      <label><input type="checkbox" id="hold" checked> keep lit (unticked: off after 400 ms)</label>
+    </div>
+    <div class="row">
+      <label>Step every <input type="number" id="interval" min="50" max="5000" value="700"> ms</label>
+      <label>Velocity step <select id="velStep"><option>1</option><option>4</option><option selected>8</option><option>16</option></select></label>
+    </div>
+    <div class="row">
+      <button id="tAll">All 16 on</button>
+      <button id="tOff">All off</button>
+      <button id="tVel" title="Steps one pad through velocities; many pads use velocity as a colour index">Velocity steps (pad 1)</button>
+      <button id="tCh">Channel steps 1–16 (pad 1)</button>
+      <button id="tScan">Note scan 0–127</button>
+      <button id="tPorts" title="Lights all 16 pads on each output port in turn, on ch 10 then ch 1">Every output port</button>
+      <button id="tStop" class="danger">Stop</button>
+    </div>
+    <div id="testNow" class="dim">Nothing sent yet.</div>
+    <div class="row">
+      <span class="small dim">What did you see?</span>
+      <button data-mark="Lit">Lit</button>
+      <button data-mark="Nothing">Nothing</button>
+      <button data-mark="Wrong pad lit">Wrong pad</button>
+      <button data-mark="Colour changed">Colour changed</button>
+      <input id="markText" placeholder="or type it…" style="flex:1; min-width:120px">
+      <button id="markBtn">Note</button>
+    </div>
+    <ul id="results" class="small" style="padding-left:18px; margin:6px 0"></ul>
+  </section>
+
+  <section class="wide">
+    <h2>Report</h2>
+    <textarea id="notes" placeholder="Anything else you noticed: Shift, bank buttons, how knobs feel, pad light behaviour, Bluetooth pairing hiccups…"></textarea>
+    <div class="row">
+      <button id="copyReport" class="primary">Copy report</button>
+      <button id="dlReport">Download report</button>
+      <span id="copyMsg" class="small dim"></span>
+    </div>
+  </section>
+</main>
+
+<script>
+'use strict';
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+// ---------- Expected mapping (spectalive/smc-pad, unconfirmed on SK12) ----------
+let PAD_NOTE0 = 36, padBaseManual = false;
+const PAD_CH = 10;
+const KNOB_CC0 = 30, KNOB_CH = 1;
+const BUTTONS = [
+  { cc: 25, label: '<' }, { cc: 26, label: '>' },
+  { cc: 27, label: 'T1' }, { cc: 28, label: 'T2' }, { cc: 29, label: 'T3' },
+];
+const EXPECTED_TOTAL = 16 + 8 + BUTTONS.length;
+
+function expected(group, num) {
+  if (group === 'note' && num >= PAD_NOTE0 && num < PAD_NOTE0 + 16)
+    return { kind: 'pad', index: num - PAD_NOTE0, label: `Pad ${num - PAD_NOTE0 + 1}`, ch: PAD_CH };
+  if (group === 'cc' && num >= KNOB_CC0 && num < KNOB_CC0 + 8)
+    return { kind: 'knob', index: num - KNOB_CC0, label: `Knob ${num - KNOB_CC0 + 1}`, ch: KNOB_CH };
+  const b = BUTTONS.findIndex(x => x.cc === num);
+  if (group === 'cc' && b >= 0) return { kind: 'button', index: b, label: `Button ${BUTTONS[b].label}`, ch: KNOB_CH };
+  return null;
+}
+
+// ---------- Port labels ----------
+const LABEL_NAMES = { usb: 'USB', bt: 'Bluetooth', other: 'Other', unl: 'Unlabelled' };
+const LABEL_STORE = 'sk12-monitor-port-labels';
+let labelStore = {};
+try { labelStore = JSON.parse(localStorage.getItem(LABEL_STORE) || '{}'); } catch { labelStore = {}; }
+const portKey = p => `${p.manufacturer || ''}|${p.name || ''}`;
+function labelOf(p) {
+  const k = portKey(p);
+  if (labelStore[k]) return labelStore[k];
+  if (/bluetooth|\bble\b/i.test(p.name || '')) return 'bt';
+  return /SMC/i.test(p.name || '') ? 'usb' : 'unl';
+}
+function setLabel(p, v) {
+  labelStore[portKey(p)] = v;
+  localStorage.setItem(LABEL_STORE, JSON.stringify(labelStore));
+  renderPorts();
+}
+const portTitle = p => `${p.name || '(no name)'}${p.manufacturer ? ' · ' + p.manufacturer : ''}`;
+
+// ---------- State ----------
+let access = null;
+const inCounts = new Map();          // port id -> messages
+const seen = new Map();              // key -> row
+const controlSeen = new Map();       // 'pad3' -> Set(label)
+const sysCounts = { clock: 0, active: 0 };
+const results = [];                  // lighting test notes
+const lit = new Set();               // 'ch:note' we turned on
+let lastSent = '';
+let currentTest = '';
+
+// ---------- Build hardware view ----------
+const padEls = [], knobEls = [], btnEls = [];
+(function buildHW() {
+  const pads = $('#pads');
+  for (let i = 0; i < 16; i++) {
+    const el = document.createElement('button');
+    el.className = 'pad';
+    el.style.gridRow = String(4 - Math.floor(i / 4));
+    el.style.gridColumn = String((i % 4) + 1);
+    el.innerHTML = `<span class="pn">${i + 1}</span><span class="pnote">${PAD_NOTE0 + i}</span><span class="pv"></span><span class="dots"></span>`;
+    el.addEventListener('click', () => padClick(i));
+    pads.appendChild(el);
+    padEls.push(el);
+  }
+  const knobs = $('#knobs');
+  for (let i = 0; i < 8; i++) {
+    const el = document.createElement('div');
+    el.className = 'knob';
+    el.innerHTML = `<div class="dial"></div><div class="kv">–</div><div class="kl">K${i + 1} · CC${KNOB_CC0 + i}</div><div class="dots"></div>`;
+    knobs.appendChild(el);
+    knobEls.push(el);
+  }
+  const btns = $('#btns');
+  BUTTONS.forEach(b => {
+    const el = document.createElement('div');
+    el.className = 'hbtn';
+    el.innerHTML = `<b>${b.label}</b>CC${b.cc}<span class="dots"></span>`;
+    btns.appendChild(el);
+    btnEls.push(el);
+  });
+})();
+
+function setPadBase(base, manual) {
+  if (manual) padBaseManual = true;
+  if (base === PAD_NOTE0) return;
+  PAD_NOTE0 = base;
+  $('#padBase').value = String(base);
+  padEls.forEach((el, i) => {
+    el.querySelector('.pnote').textContent = base + i;
+    el.querySelector('.dots').innerHTML = '';
+    el.querySelector('.pv').textContent = '';
+    el.classList.remove('held', 'sent');
+  });
+  for (const k of [...controlSeen.keys()]) if (k.startsWith('pad')) controlSeen.delete(k);
+  for (let i = 0; i < 16; i++) {          // re-mark pads already seen at the new base
+    for (const r of seen.values()) if (r.group === 'note' && r.num === base + i && r.hits) markControlSeen(expected('note', r.num), r.label);
+  }
+  $('#tVel').textContent = 'Velocity steps (pad 1)';
+  renderProgress(); renderSeen();
+}
+$('#padBase').addEventListener('change', e => setPadBase(+e.target.value, true));
+
+const LABEL_COLOUR = { usb: 'var(--usb)', bt: 'var(--bt)', other: 'var(--other)', unl: 'var(--unl)' };
+
+function markControlSeen(exp, label) {
+  const key = exp.kind + exp.index;
+  let s = controlSeen.get(key);
+  if (!s) controlSeen.set(key, s = new Set());
+  if (s.has(label)) return;
+  s.add(label);
+  const el = exp.kind === 'pad' ? padEls[exp.index] : exp.kind === 'knob' ? knobEls[exp.index] : btnEls[exp.index];
+  el.querySelector('.dots').innerHTML = [...s].map(l => `<span class="dot ${l}" title="${LABEL_NAMES[l]}"></span>`).join('');
+  renderProgress();
+}
+
+function renderProgress() {
+  const per = {};
+  for (const s of controlSeen.values()) for (const l of s) per[l] = (per[l] || 0) + 1;
+  const parts = Object.entries(per).map(([l, n]) => `<span class="lab ${l}">${LABEL_NAMES[l]}</span> ${n}/${EXPECTED_TOTAL}`);
+  $('#progress').innerHTML = parts.length
+    ? `Expected controls seen: ${parts.join(' · ')}`
+    : `Expected controls seen: 0/${EXPECTED_TOTAL}`;
+}
+renderProgress();
+
+// ---------- MIDI parsing ----------
+const hex = d => [...d].map(b => b.toString(16).padStart(2, '0').toUpperCase()).join(' ');
+const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+const noteName = n => NOTE_NAMES[n % 12] + (Math.floor(n / 12) - 1);
+
+function parse(d) {
+  const st = d[0];
+  if (st >= 0xF0) {
+    const names = { 0xF0: 'sysex', 0xF1: 'mtc', 0xF2: 'song pos', 0xF3: 'song sel', 0xF6: 'tune', 0xF8: 'clock', 0xFA: 'start', 0xFB: 'continue', 0xFC: 'stop', 0xFE: 'active', 0xFF: 'reset' };
+    return { group: 'sys', type: names[st] || 'sys ' + st.toString(16), ch: 0, num: st, value: d[1] ?? 0, text: names[st] || 'system' };
+  }
+  const t = st & 0xF0, ch = (st & 0x0F) + 1, a = d[1] ?? 0, b = d[2] ?? 0;
+  switch (t) {
+    case 0x80: return { group: 'note', type: 'noteoff', offStyle: 'noteoff', ch, num: a, value: b, text: `note off  ${a} (${noteName(a)}) vel ${b}` };
+    case 0x90: return b === 0
+      ? { group: 'note', type: 'noteoff', offStyle: 'vel0', ch, num: a, value: 0, text: `note on   ${a} (${noteName(a)}) vel 0 = off` }
+      : { group: 'note', type: 'noteon', ch, num: a, value: b, text: `note on   ${a} (${noteName(a)}) vel ${b}` };
+    case 0xA0: return { group: 'polyat', type: 'polyat', ch, num: a, value: b, text: `poly AT   ${a} = ${b}` };
+    case 0xB0: return { group: 'cc', type: 'cc', ch, num: a, value: b, text: `CC        ${a} = ${b}` };
+    case 0xC0: return { group: 'pc', type: 'pc', ch, num: a, value: a, text: `program   ${a}` };
+    case 0xD0: return { group: 'chat', type: 'chat', ch, num: 0, value: a, text: `chan AT   ${a}` };
+    case 0xE0: { const v = (b << 7 | a) - 8192; return { group: 'pb', type: 'pb', ch, num: 0, value: v, text: `pitchbend ${v}` }; }
+  }
+  return { group: 'unknown', type: 'unknown', ch, num: 0, value: 0, text: 'unknown' };
+}
+
+// ---------- Incoming ----------
+function onMessage(port, e) {
+  const d = e.data;
+  const t = e.timeStamp || performance.now();
+  const m = parse(d);
+  const label = labelOf(port);
+  inCounts.set(port.id, (inCounts.get(port.id) || 0) + 1);
+
+  if (m.type === 'clock' || m.type === 'active') {
+    sysCounts[m.type]++;
+    scheduleSysCounts();
+    if (!$('#showSys').checked) return;
+  }
+
+  logLine(`${fmtTime(t)}  ${LABEL_NAMES[label].padEnd(10)} ${(port.name || '').slice(0, 22).padEnd(22)}  ${hex(d).padEnd(9)}  ${m.ch ? 'ch' + String(m.ch).padStart(2) : '    '}  ${m.text}`, m.group === 'sys' ? 'sys' : '');
+  recordSeen(port, label, m);
+
+  if (!padBaseManual && PAD_NOTE0 === 36 && m.group === 'note' && m.ch === PAD_CH && m.num >= 52 && m.num < 68) setPadBase(52, false);
+  const exp = expected(m.group, m.num);
+  if (exp) {
+    markControlSeen(exp, label);
+    showOnHW(exp, m, label);
+  }
+  if (m.type === 'noteon') latencyIn(port, d, t);
+}
+
+function showOnHW(exp, m, label) {
+  const c = LABEL_COLOUR[label];
+  if (exp.kind === 'pad') {
+    const el = padEls[exp.index];
+    if (m.type === 'noteon') {
+      el.style.setProperty('--c', c);
+      el.style.setProperty('--vel', (m.value / 127).toFixed(3));
+      el.classList.add('held');
+      el.querySelector('.pv').textContent = 'vel ' + m.value;
+    } else if (m.type === 'noteoff') {
+      el.classList.remove('held');
+    }
+  } else if (exp.kind === 'knob') {
+    const el = knobEls[exp.index];
+    const dial = el.querySelector('.dial');
+    dial.style.setProperty('--a', (m.value / 127 * 270).toFixed(1) + 'deg');
+    dial.style.setProperty('--c', c);
+    el.querySelector('.kv').textContent = m.value;
+  } else {
+    const el = btnEls[exp.index];
+    el.style.setProperty('--c', c);
+    el.classList.toggle('down', m.value > 0);
+  }
+}
+
+function recordSeen(port, label, m) {
+  if (m.group === 'note' || m.group === 'polyat' || m.group === 'cc' || m.group === 'pc' || m.group === 'chat' || m.group === 'pb' || m.group === 'sys' || m.group === 'unknown') {
+    const num = (m.group === 'chat' || m.group === 'pb') ? 0 : m.num;
+    const key = `${port.id}|${m.group}|${m.ch}|${num}`;
+    let r = seen.get(key);
+    if (!r) {
+      r = { portName: port.name || '', label, group: m.group, ch: m.ch, num, count: 0, hits: 0, offStyles: new Set(), min: Infinity, max: -Infinity, values: new Set(), last: null, type: m.type };
+      seen.set(key, r);
+    }
+    r.label = label;
+    r.count++;
+    r.last = m.value;
+    if (m.type === 'noteoff') r.offStyles.add(m.offStyle);
+    else {
+      if (m.type === 'noteon') r.hits++;
+      r.min = Math.min(r.min, m.value);
+      r.max = Math.max(r.max, m.value);
+      if (r.values.size < 200) r.values.add(m.value);
+    }
+    scheduleSeen();
+  }
+}
+
+const GROUP_NAMES = { note: 'Note', cc: 'CC', pc: 'Program', polyat: 'Poly AT', chat: 'Chan AT', pb: 'Pitch bend', sys: 'System', unknown: '?' };
+
+function seenNotes(r) {
+  const exp = expected(r.group, r.num);
+  const notes = [];
+  if (exp && exp.ch !== r.ch) notes.push(`expected ch ${exp.ch}`);
+  if (r.group === 'note') {
+    if (r.offStyles.has('noteoff')) notes.push('release: note off');
+    if (r.offStyles.has('vel0')) notes.push('release: note on vel 0');
+    if (!r.offStyles.size) notes.push('no release seen');
+    if (r.hits >= 4) notes.push(r.min === r.max ? 'velocity fixed?' : 'velocity varies');
+  } else if (r.group === 'chat') {
+    notes.push('channel pressure (pad aftertouch?)');
+  } else if (r.group === 'cc') {
+    const vals = [...r.values];
+    if (vals.every(v => v === 0 || v === 127)) notes.push('looks like a button (0/127)');
+    else if (vals.length <= 4 && r.count >= 6) notes.push(`only values ${vals.sort((a, b) => a - b).join(', ')}: relative encoder or toggle?`);
+    else if (r.min <= 1 && r.max >= 126) notes.push('absolute, full range');
+    else notes.push(`range so far ${r.min}–${r.max}: turn fully both ways`);
+  }
+  return notes.join('; ');
+}
+
+function valuesText(r) {
+  if (r.group === 'note') return r.hits ? `vel ${r.min}–${r.max}` : '–';
+  if (r.group === 'sys') return '';
+  if (r.min === Infinity) return '–';
+  return `${r.min}–${r.max} (${r.values.size} distinct), last ${r.last}`;
+}
+
+function sortedSeen() {
+  const order = { note: 0, cc: 1, pc: 2, polyat: 3, chat: 4, pb: 5, sys: 6, unknown: 7 };
+  return [...seen.values()].sort((a, b) =>
+    (order[a.group] - order[b.group]) || (a.ch - b.ch) || (a.num - b.num) || a.label.localeCompare(b.label) || a.portName.localeCompare(b.portName));
+}
+
+function renderSeen() {
+  if (!seen.size) { $('#seen').textContent = 'Nothing yet.'; return; }
+  const rows = sortedSeen().map(r => {
+    const exp = expected(r.group, r.num);
+    const bad = r.group !== 'sys' && (!exp || exp.ch !== r.ch);
+    return `<tr class="${bad ? 'unexpected' : ''}">
+      <td><span class="lab ${r.label}">${LABEL_NAMES[r.label]}</span> <span class="dim">${esc(r.portName)}</span></td>
+      <td>${GROUP_NAMES[r.group]}${r.group === 'sys' ? ' ' + r.type : ''}</td>
+      <td class="num">${r.ch || ''}</td>
+      <td class="num">${r.group === 'sys' || r.group === 'chat' || r.group === 'pb' ? '' : r.num}${r.group === 'note' || r.group === 'polyat' ? ' <span class="dim">' + noteName(r.num) + '</span>' : ''}</td>
+      <td>${exp ? exp.label : '<span class="dim">–</span>'}</td>
+      <td class="num">${r.count}</td>
+      <td class="num">${valuesText(r)}</td>
+      <td>${seenNotes(r)}</td></tr>`;
+  }).join('');
+  $('#seen').innerHTML = `<table><thead><tr><th>Port</th><th>Type</th><th>Ch</th><th>Number</th><th>Expected as</th><th>Count</th><th>Values</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+// ---------- Latency between ports ----------
+const recent = [];                   // {portId, sig, t, paired}
+const pairs = new Map();             // 'idA|idB' (sorted) -> deltas (tB - tA)
+const unpaired = new Map();          // port id -> count
+const PAIR_WINDOW = 250;
+
+function latencyIn(port, d, t) {
+  pruneRecent(t);
+  const sig = d[0] + ',' + d[1] + ',' + d[2];
+  const sigNote = (d[0] & 0xF0) + ',' + d[1];   // tolerate velocity/channel differences
+  let match = recent.find(r => !r.paired && r.portId !== port.id && r.sig === sig && t - r.t <= PAIR_WINDOW);
+  if (!match) match = recent.find(r => !r.paired && r.portId !== port.id && r.sigNote === sigNote && t - r.t <= PAIR_WINDOW);
+  if (match) {
+    match.paired = true;
+    const [a, b] = [match.portId, port.id].sort();
+    const key = a + '|' + b;
+    const delta = port.id === b ? t - match.t : match.t - t;
+    if (!pairs.has(key)) pairs.set(key, []);
+    pairs.get(key).push(delta);
+    scheduleLatency();
+  } else {
+    recent.push({ portId: port.id, sig, sigNote, t, paired: false });
+  }
+}
+
+function pruneRecent(now) {
+  while (recent.length && now - recent[0].t > PAIR_WINDOW * 2) {
+    const r = recent.shift();
+    if (!r.paired && connectedInputs() >= 2) {
+      unpaired.set(r.portId, (unpaired.get(r.portId) || 0) + 1);
+      scheduleLatency();
+    }
+  }
+}
+setInterval(() => pruneRecent(performance.now()), 500);
+
+function connectedInputs() {
+  if (!access) return 0;
+  let n = 0;
+  for (const p of access.inputs.values()) if (p.state === 'connected') n++;
+  return n;
+}
+
+function stats(arr) {
+  const s = [...arr].sort((a, b) => a - b);
+  const n = s.length, mean = s.reduce((x, y) => x + y, 0) / n;
+  const sd = Math.sqrt(s.reduce((x, y) => x + (y - mean) ** 2, 0) / n);
+  return { n, mean, median: s[Math.floor(n / 2)], min: s[0], max: s[n - 1], sd };
+}
+
+function portById(id) { return access && (access.inputs.get(id) || null); }
+function portLabelText(id) {
+  const p = portById(id);
+  return p ? `<span class="lab ${labelOf(p)}">${LABEL_NAMES[labelOf(p)]}</span> <span class="dim">${esc(p.name || '')}</span>` : esc(id);
+}
+function portLabelPlain(id) {
+  const p = portById(id);
+  return p ? `${LABEL_NAMES[labelOf(p)]} (${p.name || ''})` : id;
+}
+
+function latencySummary(plain) {
+  const out = [];
+  for (const [key, arr] of pairs) {
+    const [a, b] = key.split('|');
+    const st = stats(arr);
+    const later = st.mean >= 0 ? b : a, earlier = st.mean >= 0 ? a : b;
+    const L = plain ? portLabelPlain : portLabelText;
+    out.push({
+      head: `${L(later)} arrives ${Math.abs(st.mean).toFixed(1)} ms after ${L(earlier)} on average`,
+      detail: `${st.n} paired hits · median ${fmtSigned(st.median)} · range ${fmtSigned(st.min)} to ${fmtSigned(st.max)} · jitter (sd) ${st.sd.toFixed(1)} ms   [positive = ${plain ? portLabelPlain(b) : LABEL_NAMES[labelOf(portById(b) || {})] || b} later]`,
+    });
+  }
+  const miss = [...unpaired].map(([id, n]) => `${plain ? portLabelPlain(id) : portLabelText(id)}: ${n}`);
+  return { out, miss };
+}
+const fmtSigned = x => (x >= 0 ? '+' : '') + x.toFixed(1) + ' ms';
+
+function renderLatency() {
+  const { out, miss } = latencySummary(false);
+  if (!out.length && !miss.length) return;
+  $('#latency').innerHTML = out.map(o => `<div style="margin-bottom:8px"><div style="color:var(--text);font-size:14px">${o.head}</div><div>${o.detail}</div></div>`).join('')
+    + (miss.length ? `<div>Note-ons seen on only one port (possible drops while both were connected): ${miss.join(' · ')}</div>` : '')
+    + `<div style="margin-top:6px">This is the difference between the two connections, not absolute latency. Each hit should still be played only once in the app.</div>`;
+}
+
+// ---------- Throttled rendering ----------
+function throttle(fn, ms) {
+  let pending = false;
+  return () => { if (pending) return; pending = true; setTimeout(() => { pending = false; fn(); }, ms); };
+}
+const scheduleSeen = throttle(renderSeen, 200);
+const scheduleLatency = throttle(renderLatency, 200);
+const scheduleSysCounts = throttle(() => {
+  $('#sysCounts').textContent = (sysCounts.clock || sysCounts.active) ? `Hidden: clock ${sysCounts.clock}, active sensing ${sysCounts.active}` : '';
+}, 300);
+
+// ---------- Log ----------
+const logQueue = [];
+let logScheduled = false;
+const LOG_MAX = 400;
+function logLine(text, cls) {
+  if ($('#pauseLog').checked) return;
+  logQueue.push([text, cls]);
+  if (!logScheduled) { logScheduled = true; requestAnimationFrame(flushLog); }
+}
+function flushLog() {
+  logScheduled = false;
+  const log = $('#log');
+  const frag = document.createDocumentFragment();
+  for (const [text, cls] of logQueue.splice(0)) {
+    const div = document.createElement('div');
+    if (cls) div.className = cls;
+    div.textContent = text;
+    frag.appendChild(div);
+  }
+  const atBottom = log.scrollHeight - log.scrollTop - log.clientHeight < 30;
+  log.appendChild(frag);
+  while (log.childElementCount > LOG_MAX) log.firstElementChild.remove();
+  if (atBottom) log.scrollTop = log.scrollHeight;
+}
+const fmtTime = t => (t / 1000).toFixed(3).padStart(9);
+
+// ---------- Ports ----------
+function renderPorts() {
+  if (!access) return;
+  const box = $('#ports');
+  const section = (title, map, isIn) => {
+    const list = [...map.values()];
+    if (!list.length) return `<h3>${title}</h3><div class="dim small">None</div>`;
+    return `<h3>${title}</h3><table><tbody>${list.map(p => {
+      const ok = p.state === 'connected';
+      const l = labelOf(p);
+      return `<tr>
+        <td><b>${esc(p.name || '(no name)')}</b><div class="dim small">${esc(p.manufacturer || '')}</div></td>
+        <td><span class="chip ${ok ? 'ok' : 'bad'}">${p.state}${ok ? ' · ' + p.connection : ''}</span></td>
+        <td><select data-port="${esc(p.id)}" data-in="${isIn ? 1 : 0}">${Object.entries(LABEL_NAMES).map(([k, v]) => `<option value="${k}" ${k === l ? 'selected' : ''}>${v}</option>`).join('')}</select></td>
+        <td class="num dim small">${isIn ? (inCounts.get(p.id) || 0) + ' msgs' : ''}</td></tr>`;
+    }).join('')}</tbody></table>`;
+  };
+  box.innerHTML = section('Inputs (pad → computer)', access.inputs, true) + section('Outputs (computer → pad)', access.outputs, false);
+  box.classList.remove('dim');
+  box.querySelectorAll('select[data-port]').forEach(sel => sel.addEventListener('change', () => {
+    const map = sel.dataset.in === '1' ? access.inputs : access.outputs;
+    const p = map.get(sel.dataset.port);
+    if (p) setLabel(p, sel.value);
+  }));
+  renderOutputs();
+  renderLatency();
+}
+setInterval(() => { if (access && !document.querySelector('#ports select:focus')) renderPorts(); }, 2000);
+
+function renderOutputs() {
+  const sel = $('#outSel');
+  const prev = sel.value;
+  const outs = [...access.outputs.values()].filter(p => p.state === 'connected');
+  sel.innerHTML = outs.length
+    ? outs.map(p => `<option value="${esc(p.id)}">${LABEL_NAMES[labelOf(p)]}: ${esc(portTitle(p))}</option>`).join('')
+    : '<option value="">No outputs connected</option>';
+  if (outs.some(p => p.id === prev)) sel.value = prev;
+}
+
+function hookInputs() {
+  for (const input of access.inputs.values()) {
+    if (input.state === 'connected') input.onmidimessage = e => onMessage(input, e);
+  }
+}
+
+async function connect() {
+  if (!navigator.requestMIDIAccess) {
+    setStatus('This browser has no Web MIDI. Use Chrome.', 'bad');
+    return;
+  }
+  if (!window.isSecureContext) {
+    setStatus('Needs localhost or https', 'bad');
+    return;
+  }
+  try {
+    access = await navigator.requestMIDIAccess({ sysex: false });
+  } catch (err) {
+    setStatus('MIDI blocked: ' + (err.message || err.name), 'bad');
+    $('#connectBtn').hidden = false;
+    return;
+  }
+  $('#connectBtn').hidden = true;
+  setStatus('MIDI ready', 'ok');
+  access.onstatechange = e => {
+    const p = e.port;
+    logLine(`${fmtTime(performance.now())}  ${p.type} “${p.name}” ${p.state} / ${p.connection}`, 'sys');
+    hookInputs();
+    renderPorts();
+  };
+  hookInputs();
+  renderPorts();
+}
+function setStatus(text, cls) { const s = $('#status'); s.textContent = text; s.className = 'chip ' + (cls || ''); }
+$('#connectBtn').addEventListener('click', connect);
+
+// ---------- Lights (note on/off only) ----------
+for (let c = 1; c <= 16; c++) $('#chSel').insertAdjacentHTML('beforeend', `<option value="${c}" ${c === PAD_CH ? 'selected' : ''}>${c}</option>`);
+$('#vel').addEventListener('input', () => { $('#velN').value = $('#vel').value; });
+$('#velN').addEventListener('input', () => { $('#vel').value = $('#velN').value; });
+
+const ch = () => +$('#chSel').value;
+const vel = () => Math.max(0, Math.min(127, +$('#velN').value || 0));
+const interval = () => Math.max(50, +$('#interval').value || 700);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function output() {
+  const id = $('#outSel').value;
+  return id && access ? access.outputs.get(id) : null;
+}
+let sendTarget = null;   // overrides the selected output during the port sweep
+function send(bytes) {
+  const o = sendTarget || output();
+  if (!o) { setTest('No output port selected.'); return false; }
+  // Guard: only ever note on (0x9n) or note off (0x8n) with 7-bit data.
+  const t = bytes[0] & 0xF0;
+  if (bytes.length !== 3 || (t !== 0x80 && t !== 0x90) || bytes[1] > 127 || bytes[2] > 127) throw new Error('refusing to send non-note message');
+  o.send(bytes);
+  logLine(`${fmtTime(performance.now())}  → ${LABEL_NAMES[labelOf(o)].padEnd(8)} ${(o.name || '').slice(0, 22).padEnd(22)}  ${hex(bytes).padEnd(9)}  ch${String((bytes[0] & 15) + 1).padStart(2)}  ${parse(bytes).text}`, 'out');
+  return true;
+}
+function noteOn(c, n, v) {
+  if (!send([0x90 | (c - 1), n, v])) return;
+  lit.add(c + ':' + n);
+  markSent(n, true);
+  lastSent = `note on ch ${c} note ${n} vel ${v} → ${outName()}`;
+}
+function noteOff(c, n) {
+  const ok = $('#offStyle').value === 'vel0' ? send([0x90 | (c - 1), n, 0]) : send([0x80 | (c - 1), n, 0]);
+  if (!ok) return;
+  lit.delete(c + ':' + n);
+  if (![...lit].some(k => +k.split(':')[1] === n)) markSent(n, false);
+}
+function markSent(n, on) {
+  const i = n - PAD_NOTE0;
+  if (i >= 0 && i < 16) padEls[i].classList.toggle('sent', on);
+}
+function outName() { const o = sendTarget || output(); return o ? `${LABEL_NAMES[labelOf(o)]} (${o.name})` : 'no output'; }
+function setTest(text) {
+  currentTest = text;
+  const el = $('#testNow');
+  el.textContent = text;
+  el.classList.remove('dim');
+}
+
+function padClick(i) {
+  const n = PAD_NOTE0 + i, c = ch();
+  if (lit.has(c + ':' + n)) { noteOff(c, n); setTest(`Off: ch ${c} note ${n}`); return; }
+  noteOn(c, n, vel());
+  setTest(`Pad ${i + 1}: ch ${c} note ${n} vel ${vel()}`);
+  if (!$('#hold').checked) setTimeout(() => noteOff(c, n), 400);
+}
+
+let runId = 0;
+async function runSteps(name, steps, cleanup) {
+  const my = ++runId;
+  for (const s of steps) {
+    if (my !== runId) return;
+    s.fn();
+    setTest(`${name}: ${s.desc}`);
+    await sleep(interval());
+  }
+  if (my !== runId) return;
+  if (cleanup) cleanup();
+  setTest(`${name} finished.`);
+}
+function stopRun() { runId++; }
+
+$('#tAll').addEventListener('click', () => {
+  stopRun();
+  const c = ch(), v = vel();
+  for (let i = 0; i < 16; i++) noteOn(c, PAD_NOTE0 + i, v);
+  setTest(`All 16 on: ch ${c} notes ${PAD_NOTE0}–${PAD_NOTE0 + 15} vel ${v}`);
+});
+$('#tOff').addEventListener('click', allOff);
+function allOff() {
+  stopRun();
+  const c = ch();
+  const todo = new Set([...lit]);
+  for (let i = 0; i < 16; i++) todo.add(c + ':' + (PAD_NOTE0 + i));
+  for (const k of todo) { const [cc, n] = k.split(':').map(Number); noteOff(cc, n); }
+  setTest('All off.');
+}
+$('#tStop').addEventListener('click', () => { stopRun(); setTest(currentTest + '  (stopped here)'); });
+
+$('#tVel').addEventListener('click', () => {
+  const c = ch(), n = PAD_NOTE0, step = +$('#velStep').value;
+  const vs = [1];
+  for (let v = step; v < 127; v += step) if (v > 1) vs.push(v);
+  vs.push(127);
+  runSteps('Velocity steps', vs.map(v => ({ desc: `pad 1, ch ${c} note ${n} vel ${v}`, fn: () => noteOn(c, n, v) })), () => noteOff(c, n));
+});
+$('#tCh').addEventListener('click', () => {
+  const n = PAD_NOTE0, v = vel();
+  const steps = [];
+  for (let c = 1; c <= 16; c++) steps.push({ desc: `pad 1, ch ${c} note ${n} vel ${v}`, fn: () => { if (c > 1) noteOff(c - 1, n); noteOn(c, n, v); } });
+  runSteps('Channel steps', steps, () => noteOff(16, n));
+});
+$('#tPorts').addEventListener('click', () => {
+  const outs = [...access.outputs.values()].filter(p => p.state === 'connected');
+  const v = vel(), base = PAD_NOTE0;
+  const steps = [];
+  for (const o of outs) for (const c of [PAD_CH, 1]) {
+    const desc = `${LABEL_NAMES[labelOf(o)]} “${o.name}”, ch ${c}, all 16 pads (notes ${base}–${base + 15}) vel ${v}`;
+    steps.push({ desc, fn: () => { sendTarget = o; for (let i = 0; i < 16; i++) noteOn(c, base + i, v); } });
+    steps.push({ desc: desc + ' (holding)', fn: () => {} });
+    steps.push({ desc: desc + ' → off', fn: () => { sendTarget = o; for (let i = 0; i < 16; i++) noteOff(c, base + i); } });
+  }
+  runSteps('Every output', steps, () => { sendTarget = null; }).finally(() => { sendTarget = null; });
+});
+$('#tScan').addEventListener('click', () => {
+  const c = ch(), v = vel();
+  const steps = [];
+  for (let n = 0; n <= 127; n++) steps.push({ desc: `ch ${c} note ${n} (${noteName(n)}) vel ${v}`, fn: () => { if (n > 0) noteOff(c, n - 1); noteOn(c, n, v); } });
+  runSteps('Note scan', steps, () => noteOff(c, 127));
+});
+
+function addResult(text) {
+  if (!text) return;
+  results.push({ at: new Date().toLocaleTimeString(), test: currentTest || lastSent || '(nothing sent)', result: text });
+  $('#results').innerHTML = results.map(r => `<li><span class="dim">${r.at}</span> ${esc(r.test)} → <b>${esc(r.result)}</b></li>`).join('');
+}
+$$('[data-mark]').forEach(b => b.addEventListener('click', () => addResult(b.dataset.mark)));
+$('#markBtn').addEventListener('click', () => { addResult($('#markText').value.trim()); $('#markText').value = ''; });
+$('#markText').addEventListener('keydown', e => { if (e.key === 'Enter') $('#markBtn').click(); });
+
+// ---------- Log controls / reset ----------
+$('#clearLog').addEventListener('click', () => { $('#log').innerHTML = ''; });
+$('#resetBtn').addEventListener('click', () => {
+  seen.clear(); controlSeen.clear(); pairs.clear(); unpaired.clear(); recent.length = 0;
+  sysCounts.clock = sysCounts.active = 0;
+  [...padEls, ...knobEls, ...btnEls].forEach(el => { el.querySelector('.dots').innerHTML = ''; el.classList.remove('held', 'down'); });
+  knobEls.forEach(el => { el.querySelector('.dial').style.setProperty('--a', '0deg'); el.querySelector('.kv').textContent = '–'; });
+  padEls.forEach(el => { el.querySelector('.pv').textContent = ''; });
+  $('#latency').textContent = 'Reset. Hit pads with both connections active.';
+  renderSeen(); renderProgress();
+});
+
+// ---------- Report ----------
+function buildReport() {
+  const L = [];
+  L.push('# SK12 MIDI monitor report', '');
+  L.push(`- Date: ${new Date().toString()}`);
+  L.push(`- Browser: ${navigator.userAgent}`, '');
+  L.push('## Ports');
+  if (access) {
+    for (const [title, map] of [['Input', access.inputs], ['Output', access.outputs]])
+      for (const p of map.values())
+        L.push(`- ${title}: "${p.name}" · manufacturer "${p.manufacturer || ''}" · label ${LABEL_NAMES[labelOf(p)]} · ${p.state}/${p.connection}${title === 'Input' ? ` · ${inCounts.get(p.id) || 0} msgs` : ''}`);
+  } else L.push('- No MIDI access');
+  L.push('');
+
+  const per = {};
+  for (const s of controlSeen.values()) for (const l of s) per[l] = (per[l] || 0) + 1;
+  L.push('## Expected controls seen');
+  L.push(Object.keys(per).length ? Object.entries(per).map(([l, n]) => `- ${LABEL_NAMES[l]}: ${n}/${EXPECTED_TOTAL}`).join('\n') : '- none');
+  const missing = [];
+  for (let i = 0; i < 16; i++) if (!controlSeen.has('pad' + i)) missing.push(`Pad ${i + 1}`);
+  for (let i = 0; i < 8; i++) if (!controlSeen.has('knob' + i)) missing.push(`Knob ${i + 1}`);
+  BUTTONS.forEach((b, i) => { if (!controlSeen.has('button' + i)) missing.push(`Button ${b.label}`); });
+  if (missing.length) L.push(`- Never seen on any port: ${missing.join(', ')}`);
+  L.push('');
+
+  L.push('## Messages seen');
+  L.push('| Port | Type | Ch | Number | Expected as | Count | Values | Notes |');
+  L.push('|---|---|---|---|---|---|---|---|');
+  for (const r of sortedSeen()) {
+    const exp = expected(r.group, r.num);
+    L.push(`| ${LABEL_NAMES[r.label]} (${r.portName}) | ${GROUP_NAMES[r.group]}${r.group === 'sys' ? ' ' + r.type : ''} | ${r.ch || ''} | ${r.group === 'sys' ? '' : r.num} | ${exp ? exp.label : '–'} | ${r.count} | ${valuesText(r)} | ${seenNotes(r)} |`);
+  }
+  if (sysCounts.clock || sysCounts.active) L.push('', `Clock messages: ${sysCounts.clock}, active sensing: ${sysCounts.active}`);
+  L.push('');
+
+  L.push('## Latency between connections');
+  const { out, miss } = latencySummary(true);
+  if (!out.length) L.push('- No paired hits (both connections were not active at once, or no pads hit).');
+  for (const o of out) L.push(`- ${o.head}`, `  - ${o.detail}`);
+  if (miss.length) L.push(`- Note-ons seen on only one port while both connected: ${miss.join(', ')}`);
+  L.push('');
+
+  L.push('## Lighting tests (note on/off only)');
+  if (!results.length) L.push('- none recorded');
+  for (const r of results) L.push(`- ${r.at} · ${r.test} → **${r.result}**`);
+  L.push('');
+
+  L.push('## Notes');
+  L.push($('#notes').value.trim() || '(none)');
+  return L.join('\n');
+}
+$('#copyReport').addEventListener('click', async () => {
+  const text = buildReport();
+  try { await navigator.clipboard.writeText(text); $('#copyMsg').textContent = 'Copied. Paste it to Claude.'; }
+  catch { $('#copyMsg').textContent = 'Clipboard blocked; use Download instead.'; }
+});
+$('#dlReport').addEventListener('click', () => {
+  const blob = new Blob([buildReport()], { type: 'text/markdown' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `sk12-report-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.md`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+window.addEventListener('beforeunload', () => { if (access && lit.size) allOff(); });
+connect();
+</script>
+</body>
+</html>

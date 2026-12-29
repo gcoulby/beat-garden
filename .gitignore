@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Secrets (the Freesound key lives in localStorage, but just in case)
+.env
+.env.*
+*.key
+
+# Raw exports from the MIDI monitor (findings go in docs/sk12-hardware.md)
+reports/
+
+# Scratch audio and test exports
+/scratch/
+/tmp/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# If dependencies or a build step ever appear
+node_modules/
+dist/

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound browser</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Sound browser</h1>
+  <span class="dim small">Grown-up tool: find, judge and collect sounds into a kit.</span>
+  <span id="audioState" class="chip warn">Click anywhere to turn sound on</span>
+  <span id="midiState" class="chip">MIDI…</span>
+  <label class="small"><input type="checkbox" id="matchLoud" checked> Match loudness</label>
+  <button id="settingsBtn">Settings</button>
+</header>
+
+<div id="settings" hidden>
+  <div class="set-col">
+    <h3>Freesound</h3>
+    <p class="small dim">Stored only in this browser. Get a key at <a href="https://freesound.org/apiv2/apply" target="_blank" rel="noopener">freesound.org/apiv2/apply</a>. The key is enough to search and hear previews (~192 kbps ogg). Logging in also gets the original files for export.</p>
+    <form onsubmit="return false"><label>API key <input type="password" id="fsKey" autocomplete="off" size="44"></label></form>
+    <h4>Original files (optional)</h4>
+    <label>Client ID <input id="fsClient" autocomplete="off" size="30"></label>
+    <label>Redirect URL <input id="fsRedirect" size="56"></label>
+    <p class="small dim">Use the same redirect URL as your Freesound API credential. The default Freesound page shows a code to paste below. If you register <code id="selfUrl"></code> as the redirect instead, login finishes by itself.</p>
+    <div class="row"><button id="fsLogin">Log in to Freesound</button> <input id="fsCode" placeholder="paste code" size="30"> <button id="fsFinish">Finish</button> <button id="fsLogout">Log out</button></div>
+    <div id="fsAuthState" class="small"></div>
+  </div>
+  <div class="set-col">
+    <h3>SK12</h3>
+    <label>Pad notes <select id="padBase"><option value="52">52–67 (our unit)</option><option value="36">36–51</option></select></label>
+    <label class="small"><input type="checkbox" id="followHits" checked> Hitting a pad makes it the target</label>
+    <p class="small dim"><code>&lt;</code> and <code>&gt;</code> on the SK12 step through the list.</p>
+    <div id="midiPorts" class="small dim"></div>
+  </div>
+</div>
+
+<main>
+  <section id="left">
+    <nav class="tabs" id="sourceTabs">
+      <button data-src="freesound" class="on">Freesound</button>
+      <button data-src="github">GitHub</button>
+      <button data-src="local">Local folder</button>
+    </nav>
+
+    <div class="src-panel" id="src-freesound">
+      <div class="row">
+        <input id="fsQuery" class="grow" placeholder="Search Freesound (CC0 only)…   e.g. rhodes chord, vinyl crackle, kick" >
+        <button id="fsSearch" class="primary">Search</button>
+      </div>
+      <div class="row small">
+        <label>Length <select id="fsDur">
+          <option value="">any</option><option value="1">≤ 1 s</option><option value="2">≤ 2 s</option>
+          <option value="5" selected>≤ 5 s</option><option value="10">≤ 10 s</option><option value="30">≤ 30 s</option>
+        </select></label>
+        <label><input type="checkbox" id="fsSingle"> single hit</label>
+        <label>Key <select id="fsKeySel"><option value="">any</option></select></label>
+        <label>BPM <input type="number" id="fsBpmMin" placeholder="min" min="1" max="300"> – <input type="number" id="fsBpmMax" placeholder="max" min="1" max="300"></label>
+        <label>Sort <select id="fsSort">
+          <option value="score">best match</option><option value="downloads_desc">most downloaded</option>
+          <option value="rating_desc">best rated</option><option value="created_desc">newest</option>
+        </select></label>
+      </div>
+      <div class="small dim" id="fsInfo"></div>
+    </div>
+
+    <div class="src-panel" id="src-github" hidden>
+      <div class="row">
+        <select id="ghRepo" class="grow"><option value="">Loading repos…</option></select>
+        <input id="ghAdd" placeholder="owner/repo" size="16"><button id="ghAddBtn">Add</button>
+      </div>
+      <div id="ghLicence" class="small"></div>
+      <div class="row"><input id="ghFilter" class="grow" placeholder="Filter paths…   e.g. rhodes, kick, marimba"></div>
+      <div id="ghCrumbs" class="crumbs small"></div>
+      <div id="ghFolders" class="folders"></div>
+    </div>
+
+    <div class="src-panel" id="src-local" hidden>
+      <div id="dropZone" class="drop">Drop a folder of sounds here, or <label class="linkish">choose a folder<input type="file" id="localPick" webkitdirectory multiple hidden></label>. Files stay on this computer.</div>
+      <div id="localLicence" class="small"></div>
+      <div class="row"><input id="localFilter" class="grow" placeholder="Filter paths…"></div>
+      <div id="localCrumbs" class="crumbs small"></div>
+      <div id="localFolders" class="folders"></div>
+    </div>
+
+    <nav class="tabs list-tabs">
+      <button data-view="results" class="on">Results <span id="resCount"></span></button>
+      <button data-view="shortlist">Shortlist <span id="slCount"></span></button>
+    </nav>
+    <div id="list" tabindex="-1"></div>
+  </section>
+
+  <section id="mid">
+    <div id="current"><div class="empty dim">Pick a source and a sound. ↑ ↓ to move and hear, <b>S</b> to shortlist, <b>Enter</b> to put it on the target pad.</div></div>
+  </section>
+
+  <section id="right">
+    <div class="row">
+      <input id="kitName" class="grow" value="New kit" title="Kit name">
+      <button id="exportBtn" class="primary">Export kit zip</button>
+    </div>
+    <div class="row small">
+      <label class="linkish">Open kit zip<input type="file" id="openKit" accept=".zip" hidden></label>
+      <button id="newKit" class="danger">New kit</button>
+      <label title="Raise or lower each file's level so it peaks at -1 dBFS, written as 24-bit WAV. Recorded in sources.json."><input type="checkbox" id="normalise" checked> normalise files</label>
+      <label><input type="checkbox" id="allowNonCC0"> allow non-CC0 (not for shipping)</label>
+    </div>
+    <div id="kitMsg" class="small"></div>
+    <div id="pads"></div>
+    <div id="padDetail"></div>
+  </section>
+</main>
+
+<footer class="small dim">
+  <b>↑ ↓</b> move + hear · <b>Space</b> again · <b>Esc</b> stop · <b>S</b> shortlist · <b>Enter</b> put on target pad · <b>[ ]</b> change target pad · <b>← →</b> results / shortlist · <b>/</b> search ·
+  Drag a sound or an audio file onto a pad.
+</footer>
+
+<dialog id="textDialog"><form method="dialog"><pre id="textBody"></pre><button>Close</button></form></dialog>
+
+<script type="module" src="browser.js"></script>
+</body>
+</html>
