@@ -2,6 +2,16 @@
 const svg = (body, vb = '0 0 64 64') => `<svg viewBox="${vb}" aria-hidden="true">${body}</svg>`;
 
 export const ICONS = {
+  // Scene: night garden (a flower opening under the moon, with fireflies)
+  garden: svg('<circle cx="32" cy="32" r="30" fill="#23285a"/><circle cx="46" cy="16" r="7" fill="#fff6d8"/>'
+    + '<path d="M32 60 Q32 46 32 38" stroke="#3d7a5a" stroke-width="3.5" fill="none" stroke-linecap="round"/><ellipse cx="25" cy="50" rx="7" ry="3" fill="#4f8f6a" transform="rotate(25 25 50)"/>'
+    + '<g transform="translate(32 32)"><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#ff8fab"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#ffafcc" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#ff8fab" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#ffafcc" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5" ry="9" fill="#ff8fab" transform="rotate(288)"/><circle r="5" fill="#fff3a0"/></g>'
+    + '<circle cx="14" cy="22" r="2.5" fill="#fff6a0"/><circle cx="52" cy="40" r="2.2" fill="#fff6a0"/><circle cx="18" cy="40" r="1.8" fill="#fff6a0"/>'),
+  // Scene: underwater band (a smiling fish singing among bubbles)
+  sea: svg('<circle cx="32" cy="32" r="30" fill="#1e7fb8"/><path d="M4 50 Q32 44 60 50 L60 58 Q32 66 4 58 Z" fill="#d9c08f"/>'
+    + '<path d="M14 32 L4 24 L4 40 Z" fill="#e07a52"/><ellipse cx="28" cy="32" rx="16" ry="12" fill="#ff9f6e"/><path d="M22 22 Q28 14 34 21" fill="#e07a52"/>'
+    + '<circle cx="36" cy="28" r="4" fill="#fff"/><circle cx="37" cy="28" r="2.2" fill="#1b1418"/><ellipse cx="42" cy="35" rx="3" ry="4" fill="#5a2430"/>'
+    + '<circle cx="50" cy="20" r="3.5" fill="none" stroke="#e6fbff" stroke-width="1.6"/><circle cx="54" cy="10" r="2.5" fill="none" stroke="#e6fbff" stroke-width="1.4"/><circle cx="46" cy="12" r="1.8" fill="none" stroke="#e6fbff" stroke-width="1.2"/>'),
   // Scene: dinosaur valley (a friendly green dinosaur in front of a little volcano)
   dino: svg('<circle cx="42" cy="42" r="38" fill="#ffd9a8"/><path d="M52 40 L62 18 L72 40 Z" fill="#a88b7a"/><circle cx="62" cy="14" r="5" fill="#fff" fill-opacity="0.85"/>'
     + '<path d="M8 62 Q4 54 14 50 Q22 56 26 58 Z" fill="#3f8f4a"/><ellipse cx="36" cy="58" rx="18" ry="13" fill="#5cb85c"/><ellipse cx="40" cy="62" rx="9" ry="6" fill="#d8f0c0"/>'

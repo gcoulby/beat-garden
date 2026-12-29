@@ -24,7 +24,7 @@ Then open, in Chrome or Edge:
 - `index.html`, `app/`: her app. `engine.js` handles audio, `sequencer.js` runs the lookahead clock, `pond.js` draws the scene, and `main.js` wires them together.
 - `scenes/index.json`: the scenes, in order.
 - `scenes/<scene>/`: `scene.json` (its sounds), `recipe.mjs` (how the kits are built), `characters/` (built kits with `CREDITS.md`), `projects/` (the demo beats) and `sfx/`.
-- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js` and `app/dino.js` draw each scene. `app/moles.js` is the Mole band game.
+- `app/scene-view.js`: what every scene picture shares (pad grid, marks on pads, one animal per pad). `app/pond.js`, `app/shop.js`, `app/den.js`, `app/koi.js`, `app/dino.js`, `app/garden.js` and `app/sea.js` draw each scene. `app/moles.js` is the Mole band game.
 - `tools/`: grown-up tools, not part of her app. `tools/kit-builder/` rebuilds a scene's kits from `recipe.mjs`:
   `FREESOUND_KEY=... node tools/kit-builder/build.mjs scenes/frog-pond/recipe.mjs` (downloads are cached in `scratch/`, which is ignored).
 - `docs/sk12-hardware.md`: what our SK12 really sends.
@@ -122,6 +122,39 @@ A long-necked dinosaur sways to the beat, and the volcano puffs on the first bea
 | 4 Roar band (the extra) | boom bap; three friendly roars (pitched up), egg crack | marimba | double bass | marimba | 92 |
 
 Build the kits with `node tools/kit-builder/build.mjs scenes/dino-valley/recipe.mjs`.
+
+### Night garden
+
+There are 16 flower buds on stems under the moon, one in each pad's colour. A hit opens that bud into a flower at once and lets a firefly go. The more she plays, the fuller the garden gets: flowers stay open longer, and the fireflies gather and glow on the beat. Left alone, it dozes. The flowers fold up, the fireflies drift off, and now and then the owl in the tree hoots softly. The key is B minor (D major pentatonic). The four beats are the koi pond's, moved up to B minor.
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Moon harp | Virtuosity lo-fi; side stick, snap, shaker, crickets | folk harp | Sneakybass | harp | 82 |
+| 2 Firefly kalimba | Big Rusty brushes; woodblock, twig, shaker, crickets | kalimba | double bass | kalimba | 92 |
+| 3 Music box | lo-fi kick, brushes, ride; side stick, wind chimes, shaker, crickets | FM piano | Sneakybass | music box | 70 |
+| 4 Owl brushes (the extra) | Big Rusty brushes; owl hoot, twig, shaker, night wood | Pianet electric piano | double bass | vibes | 86 |
+
+The kalimba comes from ttptp (Freesound pack 5736) plus dvdfu's C6. The music box is folkman's 16 chromatic notes (pack 4540). All are CC0, and every note was measured within 0.15 semitone of its name. This kalimba is in tune, unlike the VCSL one. Build the kits with `node tools/kit-builder/build.mjs scenes/night-garden/recipe.mjs`.
+
+### Underwater band
+
+A band of sea creatures sits on the seabed, one player per pad, each in its pad's colour:
+
+- bottom row: octopus drummers;
+- second row: clams and crabs on percussion;
+- third row: the fish choir;
+- top row: two baby whales on bass and two jellyfish on melody.
+
+A hit wakes that player at once. Kelp sways to the beat, light ripples down from the surface, and a big whale glides past at the back, singing whenever the bass plays. Left alone, the band dozes and the whale sings softly now and then. The key is G minor (Bb major pentatonic). The four beats are the koi pond's, moved down to G minor.
+
+| Sound | Drums and pads 5–8 | Chords | Bass | Lead (keys mode) | Tempo |
+|---|---|---|---|---|---|
+| 1 Deep blue | Virtuosity lo-fi; side stick, drop, shaker, deep sea | Pianet electric piano | Sneakybass | vibes | 86 |
+| 2 Coral mallets | Big Rusty; claves, plink, shaker, deep sea | marimba | double bass | vibes | 96 |
+| 3 Whale bass | Big Rusty brushes; side stick, whale song, shaker, deep sea | FM piano | Sneakybass (round, dark) | hand chimes | 74 |
+| 4 Bubble band (the extra) | boom bap; bubbles, drop, plink, splash | marimba | double bass | tuned water drops | 94 |
+
+The whale is taure's "Whalesong" (Freesound 361423, CC0). The part used sings on Bb, so it sits in key without pitching. Build the kits with `node tools/kit-builder/build.mjs scenes/underwater-band/recipe.mjs`.
 
 ### Mole band (a grid game)
 

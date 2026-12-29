@@ -1,0 +1,18 @@
+[
+  {
+    "file": "whale.wav",
+    "processing": "cut from 4.200 s for 2.2 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "Whalesong.wav",
+        "author": "taure",
+        "source": "freesound",
+        "freesound_id": 361423,
+        "url": "https://freesound.org/people/taure/sounds/361423/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

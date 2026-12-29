@@ -1,0 +1,18 @@
+[
+  {
+    "file": "hoot.wav",
+    "processing": "cut from 1.400 s for 1.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit",
+    "sources": [
+      {
+        "title": "owl.wav",
+        "author": "Anthousai",
+        "source": "freesound",
+        "freesound_id": 398734,
+        "url": "https://freesound.org/people/Anthousai/sounds/398734/",
+        "licence": "CC0-1.0",
+        "licence_check": "Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.",
+        "quality": "preview (preview-hq-ogg.ogg)"
+      }
+    ]
+  }
+]

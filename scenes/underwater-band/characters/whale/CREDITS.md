@@ -1,0 +1,143 @@
+# Whale bass: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - k_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/kick_24/kick/kick/k_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 2 Brush**: cut from 0.000 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sn_b_vl6_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/snare_14/brush/top/sn_b_vl6_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 3 Brush hat**: cut from 0.000 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - ht_cl_b_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/hihat_14/cl_brush/cl/ht_cl_b_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 4 Ride**: cut from 0.000 s for 1.2 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - rd_b_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/karoryfer.big-rusty-drums/blob/main/Samples/ride_22/brush/cl/rd_b_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/karoryfer.big-rusty-drums/LICENSE reads as CC0.
+- **Pad 5 Side stick**: cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_crossstick_vl12.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 6 Whale**: cut from 4.200 s for 2.2 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Whalesong.wav by taure (https://freesound.org/people/taure/sounds/361423/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Deep sea**: cut from 70.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Underwater Ambience by Kinoton (https://freesound.org/people/Kinoton/sounds/393819/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Gm9**: G2 from FMPiano_G#2_vl2.wav (-1.01 st); F3 from FMPiano_E3_vl2.wav (+0.99 st); Bb3 from FMPiano_G#3_vl2.wav (+1.99 st); D4 from FMPiano_E4_vl2.wav (-2.01 st); A4 from FMPiano_G#4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_G#2_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%232_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Ebmaj9**: Eb2 from FMPiano_E2_vl2.wav (-1.02 st); G3 from FMPiano_G#3_vl2.wav (-1.01 st); Bb3 from FMPiano_G#3_vl2.wav (+1.99 st); D4 from FMPiano_E4_vl2.wav (-2.01 st); F4 from FMPiano_E4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_E2_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E2_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 Cm9**: C2 from FMPiano_C2_vl2.wav (-0.01 st); Eb3 from FMPiano_E3_vl2.wav (-1.01 st); G3 from FMPiano_G#3_vl2.wav (-1.01 st); Bb3 from FMPiano_C4_vl2.wav (-2.01 st); D4 from FMPiano_C4_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_C2_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C2_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_C4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 F6/9**: F2 from FMPiano_E2_vl2.wav (+0.98 st); A3 from FMPiano_G#3_vl2.wav (+0.99 st); C4 from FMPiano_C4_vl2.wav (-0.01 st); D4 from FMPiano_E4_vl2.wav (-2.01 st); G4 from FMPiano_G#4_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - FMPiano_E2_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E2_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_C4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_E4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - FMPiano_G#4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass G**: G1 from sneakybass_g2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_g2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 14 Bass Eb**: Eb2 from sneakybass_eb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_eb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_eb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 Bb2**: Bb2 from FMPiano_G#2_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#2_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%232_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 C3**: C3 from FMPiano_C3_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C3_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 D3**: D3 from FMPiano_C3_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C3_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 F3**: F3 from FMPiano_E3_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E3_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 G3**: G3 from FMPiano_G#3_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 Bb3**: Bb3 from FMPiano_G#3_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#3_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%233_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 C4**: C4 from FMPiano_C4_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 D4**: D4 from FMPiano_C4_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 F4**: F4 from FMPiano_E4_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E4_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 G4**: G4 from FMPiano_G#4_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 Bb4**: Bb4 from FMPiano_G#4_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#4_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%234_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 C5**: C5 from FMPiano_C5_vl2.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 D5**: D5 from FMPiano_C5_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_C5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 F5**: F5 from FMPiano_E5_vl2.wav (+0.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_E5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_E5_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 G5**: G5 from FMPiano_G#5_vl2.wav (-1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 Bb5**: Bb5 from FMPiano_G#5_vl2.wav (+1.99 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - FMPiano_G#5_vl2.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Electrophones/TX81Z/FM%20Piano/FMPiano_G%235_vl2.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 Bb1**: Bb1 from sneakybass_bb2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_bb2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 2 C2**: C2 from sneakybass_c3_finger_rr1.wav (+0.18 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 3 D2**: D2 from sneakybass_d3_finger_rr1.wav (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 4 F2**: F2 from sneakybass_f3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_f3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 5 G2**: G2 from sneakybass_g3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 6 Bb2**: Bb2 from sneakybass_bb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_bb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 7 C3**: C3 from sneakybass_c4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 8 D3**: D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 9 F3**: F3 from sneakybass_f4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_f4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 10 G3**: G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 11 Bb3**: Bb3 from sneakybass_bb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_bb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 12 C4**: C4 from sneakybass_c5_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 13 D3**: D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 14 F3**: F3 from sneakybass_f4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_f4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_f4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 15 G3**: G3 from sneakybass_g4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_g4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 16 Bb3**: Bb3 from sneakybass_bb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_bb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_bb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "lead" 1 Bb3**: Bb3 from sus_C3_r01_main.wav (-2.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 C4**: C4 from sus_C3_r01_main.wav (-0.14 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 D4**: D4 from sus_D3_r01_main.wav (-0.15 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 F4**: F4 from sus_E3_r01_main.wav (+1.12 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E3_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 G4**: G4 from sus_F#3_r01_main.wav (+1.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 Bb4**: Bb4 from sus_A#3_r01_main.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A#3_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A%233_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 C5**: C5 from sus_C4_r01_main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 D5**: D5 from sus_D4_r01_main.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 F5**: F5 from sus_E4_r01_main.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 G5**: G5 from sus_F#4_r01_main.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 Bb5**: Bb5 from sus_A4_r01_main.wav (+0.81 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 C6**: C6 from sus_C5_r01_main.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_C5_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C5_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 D5**: D5 from sus_D4_r01_main.wav (+0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_D4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_D4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 F5**: F5 from sus_E4_r01_main.wav (+0.97 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_E4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 G5**: G5 from sus_F#4_r01_main.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_F#4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 Bb5**: Bb5 from sus_A4_r01_main.wav (+0.81 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sus_A4_r01_main.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_A4_r01_main.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

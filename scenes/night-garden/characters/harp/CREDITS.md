@@ -1,0 +1,146 @@
+# Moon harp: sources and licences
+
+Every source below is CC0. Pads were rendered by tools/kit-builder from these files.
+
+- **Pad 1 Kick**: cut from 0.007 s for 0.8 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_kick_snoff_vl4_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/kick/lofi_kick_snoff_vl4_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 2 Snare**: cut from 0.008 s for 0.7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_center_vl30.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_center_vl30.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 3 Hat**: cut from 0.006 s for 0.35 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_closed_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_closed_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 4 Open hat**: cut from 0.006 s for 1 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_hh_open_vl3_rr1.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/hh/lofi_hh_open_vl3_rr1.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 5 Side stick**: cut from 0.006 s for 0.4 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - lofi_snare_crossstick_vl12.flac by sfzinstruments (https://github.com/sfzinstruments/virtuosity_drums/blob/master/Samples/lofi/snare/lofi_snare_crossstick_vl12.flac): CC0-1.0, original. Licence file sfzinstruments/virtuosity_drums/LICENSE reads as CC0.
+- **Pad 6 Snap**: cut from 0.000 s for 0.5 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Snap lofi.wav by Sami_Kullström (https://freesound.org/people/Sami_Kullstr%C3%B6m/sounds/523178/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 7 Shaker**: cut from 0.000 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Mid_ShakerDouble_Down_rr1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerDouble_Down_rr1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 8 Crickets**: cut from 1.000 s for 7 s; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - Night crickets by Vrymaa (https://freesound.org/people/Vrymaa/sounds/734642/): CC0-1.0, preview (preview-hq-ogg.ogg). Freesound reports http://creativecommons.org/publicdomain/zero/1.0/ for this sound.
+- **Pad 9 Bm9**: B3 from EWHarp_Normal_A#2_v3_RR1.wav (+0.93 st); D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); A4 from EWHarp_Normal_A#3_v3_RR1.wav (-1.09 st); C#5 from EWHarp_Normal_C4_v3_RR1.wav (+1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - EWHarp_Normal_A#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_D3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_F#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_A#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_C4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C4_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 10 Gmaj9**: G3 from EWHarp_Normal_F#2_v3_RR1.wav (+0.92 st); B3 from EWHarp_Normal_C3_v3_RR1.wav (-0.99 st); D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); A4 from EWHarp_Normal_G#3_v3_RR1.wav (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - EWHarp_Normal_F#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_C3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_D3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_F#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_G#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 11 Em9**: E3 from EWHarp_Normal_E2_v3_RR1.wav (-0.1 st); G3 from EWHarp_Normal_G#2_v3_RR1.wav (-1.1 st); B3 from EWHarp_Normal_A#2_v3_RR1.wav (+0.93 st); D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - EWHarp_Normal_E2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E2_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_G#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_A#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_D3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_F#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 12 A6/9**: A3 from EWHarp_Normal_G#2_v3_RR1.wav (+0.9 st); C#4 from EWHarp_Normal_D3_v3_RR1.wav (-1.03 st); E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); B4 from EWHarp_Normal_A#3_v3_RR1.wav (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - EWHarp_Normal_G#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_D3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_E3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_F#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+  - EWHarp_Normal_A#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Pad 13 Bass B**: B1 from sneakybass_b2_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_b2_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b2_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 14 Bass G**: G2 from sneakybass_g3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit
+  - sneakybass_g3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_g3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Pad 15 Call**: phrase played live from the "lead" keys set
+- **Pad 16 Answer**: phrase played live from the "lead" keys set
+- **Keys "keys" 1 D3**: D3 from EWHarp_Normal_D2_v3_RR1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D2_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 2 E3**: E3 from EWHarp_Normal_E2_v3_RR1.wav (-0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_E2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E2_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 3 F#3**: F#3 from EWHarp_Normal_F#2_v3_RR1.wav (-0.08 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_F#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 4 A3**: A3 from EWHarp_Normal_G#2_v3_RR1.wav (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_G#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 5 B3**: B3 from EWHarp_Normal_A#2_v3_RR1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_A#2_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 6 D4**: D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 7 E4**: E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_E3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 8 F#4**: F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_F#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 9 A4**: A4 from EWHarp_Normal_G#3_v3_RR1.wav (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_G#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 10 B4**: B4 from EWHarp_Normal_A#3_v3_RR1.wav (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_A#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 11 D5**: D5 from EWHarp_Normal_D4_v3_RR1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D4_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 12 E5**: E5 from EWHarp_Normal_E4_v3_RR1.wav (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_E4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E4_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 13 F#5**: F#5 from EWHarp_Normal_F#4_v3_RR1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_F#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 14 A5**: A5 from EWHarp_Normal_G#4_v3_RR1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_G#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 15 B5**: B5 from EWHarp_Normal_A#4_v3_RR1.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_A#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "keys" 16 D6**: D6 from EWHarp_Normal_D5_v3_RR1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D5_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D5_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "bass" 1 D2**: D2 from sneakybass_d3_finger_rr1.wav (+0.1 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 2 E2**: E2 from sneakybass_e3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 3 F#2**: F#2 from sneakybass_gb3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 4 A2**: A2 from sneakybass_a3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 5 B2**: B2 from sneakybass_b3_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b3_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b3_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 6 D3**: D3 from sneakybass_d4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_d4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_d4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 7 E3**: E3 from sneakybass_e4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_e4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_e4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 8 F#3**: F#3 from sneakybass_gb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 9 A3**: A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 10 B3**: B3 from sneakybass_b4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 11 D4**: D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 12 E4**: E4 from sneakybass_c5_finger_rr1.wav (+4 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 13 F#3**: F#3 from sneakybass_gb4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_gb4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_gb4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 14 A3**: A3 from sneakybass_a4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_a4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_a4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 15 B3**: B3 from sneakybass_b4_finger_rr1.wav; peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_b4_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_b4_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "bass" 16 D4**: D4 from sneakybass_c5_finger_rr1.wav (+2 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - sneakybass_c5_finger_rr1.wav by sfzinstruments (https://github.com/sfzinstruments/karoryfer.sneakybass/blob/main/Samples/finger/sneakybass_c5_finger_rr1.wav): CC0-1.0, original. Licence file sfzinstruments/karoryfer.sneakybass/LICENSE reads as CC0.
+- **Keys "lead" 1 D4**: D4 from EWHarp_Normal_D3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 2 E4**: E4 from EWHarp_Normal_E3_v3_RR1.wav (-0.06 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_E3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 3 F#4**: F#4 from EWHarp_Normal_F#3_v3_RR1.wav (-0.03 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_F#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 4 A4**: A4 from EWHarp_Normal_G#3_v3_RR1.wav (+0.9 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_G#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 5 B4**: B4 from EWHarp_Normal_A#3_v3_RR1.wav (+0.91 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_A#3_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 6 D5**: D5 from EWHarp_Normal_D4_v3_RR1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D4_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 7 E5**: E5 from EWHarp_Normal_E4_v3_RR1.wav (+0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_E4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E4_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 8 F#5**: F#5 from EWHarp_Normal_F#4_v3_RR1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_F#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 9 A5**: A5 from EWHarp_Normal_G#4_v3_RR1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_G#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 10 B5**: B5 from EWHarp_Normal_A#4_v3_RR1.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_A#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 11 D6**: D6 from EWHarp_Normal_D5_v3_RR1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D5_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D5_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 12 E6**: E6 from EWHarp_Normal_E5_v3_RR1.wav (-0.01 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_E5_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E5_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 13 F#5**: F#5 from EWHarp_Normal_F#4_v3_RR1.wav (-0.05 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_F#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 14 A5**: A5 from EWHarp_Normal_G#4_v3_RR1.wav (+0.93 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_G#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 15 B5**: B5 from EWHarp_Normal_A#4_v3_RR1.wav (+0.95 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_A#4_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%234_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.
+- **Keys "lead" 16 D6**: D6 from EWHarp_Normal_D5_v3_RR1.wav (-0.04 st); peak-normalised to -1 dBFS; 48 kHz 16-bit mono
+  - EWHarp_Normal_D5_v3_RR1.wav by sgossner (https://github.com/sgossner/VCSL/blob/master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D5_v3_RR1.wav): CC0-1.0, original. Licence file sgossner/VCSL/LICENSE reads as CC0.

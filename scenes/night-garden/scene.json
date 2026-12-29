@@ -1,0 +1,15 @@
+{
+  "id": "night-garden",
+  "name": "Night garden",
+  "look": "night",
+  "icon": "garden",
+  "characters": [
+    { "id": "harp", "name": "Moon harp", "kit": "characters/harp/kit.json", "project": "projects/moon-harp.json", "colour": "#cdb4db" },
+    { "id": "kalimba", "name": "Firefly kalimba", "kit": "characters/kalimba/kit.json", "project": "projects/firefly-kalimba.json", "colour": "#ffd166" },
+    { "id": "musicbox", "name": "Music box", "kit": "characters/musicbox/kit.json", "project": "projects/music-box.json", "colour": "#ff8fab" },
+    { "id": "owls", "name": "Owl brushes", "kit": "characters/owls/kit.json", "project": "projects/owl-brushes.json", "colour": "#80ed99" }
+  ],
+  "sfx": {
+    "hoot": "sfx/hoot.wav"
+  }
+}

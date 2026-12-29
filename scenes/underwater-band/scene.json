@@ -1,0 +1,15 @@
+{
+  "id": "underwater-band",
+  "name": "Underwater band",
+  "look": "day",
+  "icon": "sea",
+  "characters": [
+    { "id": "deep", "name": "Deep blue", "kit": "characters/deep/kit.json", "project": "projects/deep-blue.json", "colour": "#5e60ce" },
+    { "id": "mallets", "name": "Coral mallets", "kit": "characters/mallets/kit.json", "project": "projects/coral-mallets.json", "colour": "#ff8f9e" },
+    { "id": "whale", "name": "Whale bass", "kit": "characters/whale/kit.json", "project": "projects/whale-bass.json", "colour": "#48cae4" },
+    { "id": "bubbles", "name": "Bubble band", "kit": "characters/bubbles/kit.json", "project": "projects/bubble-band.json", "colour": "#ffd166" }
+  ],
+  "sfx": {
+    "whale": "sfx/whale.wav"
+  }
+}
